@@ -8,7 +8,7 @@ interface Props { app: AppMeta; locale: Locale; eager?: boolean }
 const { app, locale, eager = false } = Astro.props;
 ---
 <a class="app-card" href={localizedPath(locale, `/${app.slug}/`)} style={`--accent: ${app.accent}`}>
-  <AppIcon app={app} locale={locale} size={112} loading={eager ? 'eager' : 'lazy'} />
+  <AppIcon app={app} locale={locale} size={112} loading={eager ? 'eager' : 'lazy'} morph />
   <span class="app-card__body">
     <span class="app-card__name" translate="no">{app.name}</span>
     <span class="app-card__tagline">{app.tagline[locale]}</span>

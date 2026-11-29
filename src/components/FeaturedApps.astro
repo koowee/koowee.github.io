@@ -1,0 +1,127 @@
+---
+import AppIcon from './AppIcon.astro';
+import { localizedPath, t, type Locale } from '../lib/i18n.ts';
+import type { AppMeta } from '../lib/apps-core.ts';
+interface Props { apps: AppMeta[]; locale: Locale }
+const { apps, locale } = Astro.props;
+const statusKey = (app: AppMeta) =>
+  app.status === 'released' ? (app.platforms.includes('Garmin') ? 'onConnectIq' : 'onAppStore')
+  : app.status === 'beta' ? 'beta' : app.status === 'closed-beta' ? 'closedBeta' : 'comingSoon';
+---
+{apps.length > 0 && (
+  <section
+    class="feature"
+    aria-roledescription="carousel"
+    aria-label={t(locale, 'featuredApps')}
+    style={`--fa: ${apps[0].accent}`}
+    data-feature
+  >
+    <div class="feature__slides" aria-live="off">
+      {apps.map((app, i) => {
+        const href = localizedPath(locale, `/${app.slug}/`);
+        const primary = app.status === 'released' && app.appStoreUrl
+          ? { href: app.appStoreUrl, label: t(locale, app.platforms.includes('Garmin') ? 'downloadOnConnectIq' : 'downloadOnAppStore') }
+          : app.status === 'beta' && app.testFlightUrl
+            ? { href: app.testFlightUrl, label: t(locale, 'joinBeta') }
+            : undefined;
+        return (
+          <article
+            class="feature__slide"
+            aria-roledescription="slide"
+            aria-label={`${i + 1} / ${apps.length}`}
+            data-accent={app.accent}
+            data-active={i === 0 ? '' : undefined}
+            inert={i === 0 ? undefined : true}
+          >
+            <div class="feature__text">
+              <p class="feature__eyebrow">{t(locale, 'featured')} · {t(locale, statusKey(app))}</p>
+              <h2 class="feature__name" translate="no">{app.name}</h2>
+              <p class="feature__tagline">{app.tagline[locale]}</p>
+              <p class="feature__platforms">{app.platforms.join(' · ')}</p>
+              <p class="feature__actions">
+                {primary && <a class="button button--primary" href={primary.href}>{primary.label}</a>}
+                <a class:list={['button', primary ? 'button--ghost' : 'button--primary']} href={href}>
+                  {t(locale, 'learnMore')}<span class="visually-hidden">: {app.name}</span>
+                </a>
+              </p>
+            </div>
+            <a class="feature__icon" href={href} tabindex="-1" aria-hidden="true">
+              <AppIcon app={app} locale={locale} size={220} loading={i === 0 ? 'eager' : 'lazy'} />
+            </a>
+          </article>
+        );
+      })}
+    </div>
+    {apps.length > 1 && (
+      <div class="feature__controls" hidden>
+        <div class="feature__dots">
+          {apps.map((app, i) => (
+            <button type="button" class="feature__dot" aria-label={app.name} aria-current={i === 0 ? 'true' : undefined} data-index={i}></button>
+          ))}
+        </div>
+        <button type="button" class="feature__pause" aria-label={t(locale, 'pauseRotation')} data-pause={t(locale, 'pauseRotation')} data-play={t(locale, 'playRotation')}>
+          <svg class="icon-pause" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><rect x="3" y="2" width="3.5" height="12" rx="1" /><rect x="9.5" y="2" width="3.5" height="12" rx="1" /></svg>
+          <svg class="icon-play" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M4 2.5v11a1 1 0 0 0 1.5.86l9-5.5a1 1 0 0 0 0-1.72l-9-5.5A1 1 0 0 0 4 2.5z" /></svg>
+        </button>
+      </div>
+    )}
+  </section>
+)}
+
+<script>
+  // Rotates the featured apps. The active dot's fill animation (CSS) sets the pace:
+  // when it ends, the next app shows. Pausing pauses that animation.
+  for (const root of document.querySelectorAll<HTMLElement>('[data-feature]')) {
+    const slides = [...root.querySelectorAll<HTMLElement>('.feature__slide')];
+    const dots = [...root.querySelectorAll<HTMLButtonElement>('.feature__dot')];
+    const pauseButton = root.querySelector<HTMLButtonElement>('.feature__pause');
+    const live = root.querySelector<HTMLElement>('.feature__slides');
+    const controls = root.querySelector<HTMLElement>('.feature__controls');
+    if (slides.length < 2 || !pauseButton || !live || !controls) continue;
+    controls.hidden = false;
+
+    let current = 0;
+    let userPaused = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let hovered = false;
+    let focused = false;
+
+    const render = () => {
+      const paused = userPaused || hovered || focused || document.hidden;
+      root.classList.toggle('is-paused', paused);
+      root.classList.toggle('is-stopped', userPaused);
+      live.setAttribute('aria-live', userPaused ? 'polite' : 'off');
+      pauseButton.setAttribute('aria-label', userPaused ? pauseButton.dataset.play! : pauseButton.dataset.pause!);
+      pauseButton.setAttribute('aria-pressed', String(userPaused));
+    };
+
+    const show = (index: number) => {
+      current = (index + slides.length) % slides.length;
+      slides.forEach((slide, i) => {
+        const active = i === current;
+        slide.toggleAttribute('data-active', active);
+        slide.inert = !active;
+      });
+      dots.forEach((dot, i) => {
+        if (i === current) dot.setAttribute('aria-current', 'true');
+        else dot.removeAttribute('aria-current');
+        // Restart the fill animation on the new active dot.
+        dot.classList.remove('is-running');
+      });
+      void dots[current].offsetWidth;
+      dots[current].classList.add('is-running');
+      root.style.setProperty('--fa', slides[current].dataset.accent!);
+    };
+
+    dots.forEach((dot, i) => dot.addEventListener('click', () => show(i)));
+    dots.forEach((dot) => dot.addEventListener('animationend', () => show(current + 1)));
+    pauseButton.addEventListener('click', () => { userPaused = !userPaused; render(); });
+    root.addEventListener('pointerenter', () => { hovered = true; render(); });
+    root.addEventListener('pointerleave', () => { hovered = false; render(); });
+    root.addEventListener('focusin', () => { focused = true; render(); });
+    root.addEventListener('focusout', (e) => { if (!root.contains(e.relatedTarget as Node)) { focused = false; render(); } });
+    document.addEventListener('visibilitychange', render);
+
+    show(0);
+    render();
+  }
+</script>

@@ -19,6 +19,7 @@ const apps = defineCollection({
       order: z.number().int(),
       iconStyle: z.enum(['ios', 'mac']).default('ios'),
       guide: z.boolean().default(false),
+      featured: z.number().int().positive().optional(),
     }),
 });
 

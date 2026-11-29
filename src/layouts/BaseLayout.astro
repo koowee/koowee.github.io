@@ -27,6 +27,7 @@ const indexable = !path.endsWith('.html');
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="/fonts/unbounded-latin.woff2" as="font" type="font/woff2" crossorigin />
     {indexable && (
       <>
         <link rel="canonical" href={site + currentPath} />
@@ -36,7 +37,7 @@ const indexable = !path.endsWith('.html');
       </>
     )}
   </head>
-  <body style={accent ? `--accent: ${accent}` : undefined}>
+  <body class:list={{ 'has-accent': !!accent }} style={accent ? `--accent: ${accent}` : undefined}>
     <a class="skip-link" href="#main">{t(locale, 'skipToContent')}</a>
     <Header locale={locale} currentPath={currentPath} />
     <main id="main" tabindex="-1">
