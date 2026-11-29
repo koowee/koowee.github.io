@@ -19,10 +19,12 @@ const ORDER = ['cadence', 'kirjanpainaja', 'repovahti', 'hilpertti', 'braining',
 const RELEASED = new Set(['keli', 'hetki']);
 // Apps in open beta show "Open beta" and link to TestFlight on their own page.
 const BETA = new Set(['cadence', 'repovahti', 'lataamo', 'braining']);
+// Invitation only: the badge shows, the TestFlight link never does.
+const CLOSED_BETA = new Set(['kirjanpainaja']);
 
 const HOME = {
-  en: { dir: '', prefix: '/', hero: 'Apps for iPhone, iPad, Mac and Garmin watches', status: 'Coming soon', released: 'On Connect IQ Store', beta: 'Open beta' },
-  fi: { dir: 'fi', prefix: '/fi/', hero: 'Sovelluksia iPhonelle, iPadille, Macille ja Garmin-kelloihin', status: 'Tulossa', released: 'Connect IQ -kaupassa', beta: 'Avoin beta' },
+  en: { dir: '', prefix: '/', hero: 'Apps for iPhone, iPad, Mac and Garmin watches', status: 'Coming soon', released: 'On Connect IQ Store', beta: 'Open beta', closedBeta: 'Closed beta' },
+  fi: { dir: 'fi', prefix: '/fi/', hero: 'Sovelluksia iPhonelle, iPadille, Macille ja Garmin-kelloihin', status: 'Tulossa', released: 'Connect IQ -kaupassa', beta: 'Avoin beta', closedBeta: 'Suljettu beta' },
 };
 const PLATFORM_TAGS: Record<string, string> = {
   cadence: 'iPhone · iPad',
@@ -46,8 +48,9 @@ test('home lists all apps in order', () => {
     for (const slug of ORDER) {
       const card = html.slice(html.indexOf(`href="${h.prefix}${slug}/"`), html.indexOf('</a>', html.indexOf(`href="${h.prefix}${slug}/"`)));
       assert.ok(card.includes(PLATFORM_TAGS[slug]), `${slug} platforms`);
-      assert.ok(card.includes(RELEASED.has(slug) ? h.released : BETA.has(slug) ? h.beta : h.status), `${slug} status`);
+      assert.ok(card.includes(RELEASED.has(slug) ? h.released : BETA.has(slug) ? h.beta : CLOSED_BETA.has(slug) ? h.closedBeta : h.status), `${slug} status`);
       if (BETA.has(slug)) assert.ok(readPage(`${h.dir ? h.dir + '/' : ''}${slug}`).includes('href="https://testflight.apple.com/join/'), `${slug} TestFlight link`);
+      if (CLOSED_BETA.has(slug)) assert.ok(!readPage(`${h.dir ? h.dir + '/' : ''}${slug}`).includes('testflight.apple.com/join/'), `${slug} has no TestFlight link`);
     }
   }
 });

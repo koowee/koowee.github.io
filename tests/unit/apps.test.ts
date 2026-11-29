@@ -36,6 +36,12 @@ test('beta requires testFlightUrl', () => {
   assert.deepEqual(validateContent([{ ...cadence, status: 'beta', testFlightUrl: 'https://testflight.apple.com/join/x' }], allIds, dates), []);
 });
 
+test('closed beta has no public TestFlight link', () => {
+  assert.deepEqual(validateContent([{ ...cadence, status: 'closed-beta' }], allIds, dates), []);
+  const errors = validateContent([{ ...cadence, status: 'closed-beta', testFlightUrl: 'https://testflight.apple.com/join/x' }], allIds, dates);
+  assert.ok(errors.some((e) => e.includes('closed-beta')), errors.join('\n'));
+});
+
 test('privacy needs lastUpdated', () => {
   const errors = validateContent([cadence], allIds, { ...dates, 'cadence/en/privacy': undefined });
   assert.ok(errors.some((e) => e.includes('lastUpdated')), errors.join('\n'));

@@ -15,6 +15,12 @@ iPhone- ja iPad-sovellusta varten valitse sama tallennuskansio Tiedostoissa. Ska
 ## Usein kysyttyä
 
 <details>
+<summary>Voiko Kirjanpainajaa jo kokeilla?</summary>
+
+Kirjanpainaja on suljetussa beta-testissä ennen App Store -julkaisua. Testiversio jaetaan vain kutsutuille testaajille TestFlightin kautta, eikä siihen ole vielä avointa linkkiä.
+</details>
+
+<details>
 <summary>Missä kirjanpitoni on tallessa?</summary>
 
 Tietokanta on sovelluksen omassa säilössä Macillasi, ja kuitit ovat tallennuskansiossasi. Tietokannan varmuuskopiot tallentuvat samaan kansioon kohtaan *Kirjanpainaja/Varmuuskopiot*, katso Asetukset → Varmuuskopiot.
