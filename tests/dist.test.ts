@@ -18,9 +18,9 @@ const ORDER = ['cadence', 'kirjanpainaja', 'repovahti', 'hilpertti', 'braining',
 // Released apps show their store badge instead of "Coming soon".
 const RELEASED = new Set(['keli', 'hetki']);
 // Apps in open beta show "Open beta" and link to TestFlight on their own page.
-const BETA = new Set(['cadence', 'repovahti', 'lataamo', 'braining']);
+const BETA = new Set(['cadence', 'repovahti', 'lataamo']);
 // Invitation only: the badge shows, the TestFlight link never does.
-const CLOSED_BETA = new Set(['kirjanpainaja']);
+const CLOSED_BETA = new Set(['kirjanpainaja', 'braining']);
 
 const HOME = {
   en: { dir: '', prefix: '/', hero: 'Apps for iPhone, iPad, Mac and Garmin watches', status: 'Coming soon', released: 'On Connect IQ Store', beta: 'Open beta', closedBeta: 'Closed beta' },

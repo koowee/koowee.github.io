@@ -107,9 +107,9 @@ Yes. When a reminder arrives, long-press the notification on iPhone or iPad, or 
 </details>
 
 <details>
-<summary>How do I join the beta?</summary>
+<summary>Can I try Braining yet?</summary>
 
-Braining is in open beta before its App Store release. Install the free [TestFlight](https://apps.apple.com/app/testflight/id899247664) app from the App Store on your iPhone and your Mac, then open the [beta link](https://testflight.apple.com/join/NVhBfxAf) on each of them. Updates to the test version arrive through TestFlight. To send feedback, take a screenshot in the app and choose Share Beta Feedback, or send an email to the address below.
+Braining is in a closed beta before its App Store release. The test version goes to invited testers through TestFlight, and there is no open link yet. As a tester, you can send feedback by taking a screenshot in the app and choosing Share Beta Feedback, or by sending an email to the address below.
 </details>
 
 <details>
