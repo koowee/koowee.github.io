@@ -11,7 +11,7 @@ const apps = defineCollection({
       name: z.string(),
       tagline: z.object({ en: z.string(), fi: z.string() }),
       platforms: z.array(z.enum(PLATFORMS)).min(1),
-      status: z.enum(['coming-soon', 'beta', 'released']),
+      status: z.enum(['coming-soon', 'closed-beta', 'beta', 'released']),
       appStoreUrl: z.url().optional(),
       testFlightUrl: z.url().optional(),
       accent: z.string().regex(/^#[0-9a-fA-F]{6}$/),

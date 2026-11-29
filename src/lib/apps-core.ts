@@ -13,7 +13,7 @@ export type AppMeta = {
   name: string;
   tagline: { en: string; fi: string };
   platforms: Platform[];
-  status: 'coming-soon' | 'beta' | 'released';
+  status: 'coming-soon' | 'closed-beta' | 'beta' | 'released';
   appStoreUrl?: string;
   /** Public TestFlight link; required while status is "beta". */
   testFlightUrl?: string;
@@ -51,6 +51,10 @@ export function validateContent(
     }
     if (app.status === 'beta' && !app.testFlightUrl) {
       errors.push(`${app.slug}: status "beta" needs a testFlightUrl`);
+    }
+    // A closed beta is invitation only: its TestFlight link is never published.
+    if (app.status === 'closed-beta' && app.testFlightUrl) {
+      errors.push(`${app.slug}: status "closed-beta" must not have a testFlightUrl`);
     }
   }
   return errors;

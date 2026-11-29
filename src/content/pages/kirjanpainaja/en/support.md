@@ -15,6 +15,12 @@ To use the iPhone or iPad app, choose the same storage folder in Files. Receipts
 ## Frequently asked questions
 
 <details>
+<summary>Can I try Kirjanpainaja yet?</summary>
+
+Kirjanpainaja is in a closed beta before its App Store release. The test version goes to invited testers through TestFlight, and there is no open link yet.
+</details>
+
+<details>
 <summary>Where is my bookkeeping stored?</summary>
 
 The database is stored in the app's own container on your Mac, and receipts are in your storage folder. Backups of the database go to *Kirjanpainaja/Varmuuskopiot* in the same folder; see Asetukset → Varmuuskopiot.
