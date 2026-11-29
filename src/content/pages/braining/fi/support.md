@@ -107,9 +107,9 @@ Voit. Kun muistutus tulee, paina ilmoitusta pitkään iPhonella tai iPadilla tai
 </details>
 
 <details>
-<summary>Miten pääsen testaamaan betaa?</summary>
+<summary>Voiko Brainingia jo kokeilla?</summary>
 
-Braining on avoimessa beta-testissä ennen App Store -julkaisua. Asenna ilmainen [TestFlight](https://apps.apple.com/app/testflight/id899247664) App Storesta iPhoneen ja Maciin, ja avaa sitten [beta-linkki](https://testflight.apple.com/join/NVhBfxAf) kummallakin laitteella. Testiversio päivittyy TestFlightin kautta. Palautetta voit lähettää ottamalla sovelluksessa kuvakaappauksen ja valitsemalla Jaa beta-palaute, tai sähköpostilla alla olevaan osoitteeseen.
+Braining on suljetussa beta-testissä ennen App Store -julkaisua. Testiversio jaetaan vain kutsutuille testaajille TestFlightin kautta, eikä siihen ole vielä avointa linkkiä. Testaajana voit lähettää palautetta ottamalla sovelluksessa kuvakaappauksen ja valitsemalla Jaa beta-palaute, tai sähköpostilla alla olevaan osoitteeseen.
 </details>
 
 <details>

@@ -10,8 +10,7 @@
     "iPad",
     "Mac"
   ],
-  "status": "beta",
-  "testFlightUrl": "https://testflight.apple.com/join/NVhBfxAf",
+  "status": "closed-beta",
   "accent": "#7b6cff",
   "icon": "../../assets/icons/braining.png",
   "order": 5,
