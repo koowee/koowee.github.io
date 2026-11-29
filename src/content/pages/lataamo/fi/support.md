@@ -31,25 +31,25 @@ Kaikki operaattorit eivät julkaise hintojaan avoimessa datassa. Näytetty hinta
 <details>
 <summary>Miten pitkän matkan tauot ja lataukset lasketaan?</summary>
 
-Anna kohde kartan hakuun tai paina karttaa pitkään kohteen kohdalla ja valitse "Reitti tänne". Tauot-tavassa Lataamo ehdottaa kahvi- ja ruokatauot asetuksissa valitsemiesi kellonaikojen mukaan pikalatureille, joiden lähellä on kahvila tai ravintola, ja lisää latauspysähdyksen, jos akku ei muuten riittäisi. Nopein-tavassa se etsii latauspysähdykset, joilla olet perillä mahdollisimman aikaisin, ja suosii latureita, joiden lähellä on kahvila. Latausajat ovat arvioita, jotka perustuvat akun kokoon ja suurimpaan latausnopeuteen asetuksissa.
+Anna kohde kartan hakuun tai paina karttaa pitkään kohteen kohdalla ja valitse ”Reitti tänne”. Tauot-tavassa Lataamo ehdottaa kahvi- ja ruokatauot asetuksissa valitsemiesi kellonaikojen mukaan pikalatureille, joiden lähellä on kahvila tai ravintola, ja lisää latauspysähdyksen, jos akku ei muuten riittäisi. Nopein-tavassa se etsii latauspysähdykset, joilla olet perillä mahdollisimman aikaisin, ja suosii latureita, joiden lähellä on kahvila. Latausajat ovat arvioita, jotka perustuvat akun kokoon ja suurimpaan latausnopeuteen asetuksissa.
 </details>
 
 <details>
 <summary>Voiko reitin avata Google Mapsissa?</summary>
 
-Voi. Kun reitti on laskettu, napauta reitin tiedoissa "Avaa Google Mapsissa". Google Maps saa kohteen ja ehdotetut latauspaikat välietappeina samassa järjestyksessä (enintään yhdeksän), ja navigointi toimii myös CarPlayssä. Jos lähdet nykyisestä sijainnista, Google Maps aloittaa puhelimen sen hetken sijainnista. Jos haluat myös asemien Navigoi-napin ja Sirin avaavan Google Mapsin, valitse Asetuksista Navigointisovellus: Google Maps.
+Voi. Kun reitti on laskettu, napauta reitin tiedoissa ”Avaa Google Mapsissa”. Google Maps saa kohteen ja ehdotetut latauspaikat välietappeina samassa järjestyksessä (enintään yhdeksän), ja navigointi toimii myös CarPlayssä. Jos lähdet nykyisestä sijainnista, Google Maps aloittaa puhelimen sen hetken sijainnista. Jos haluat myös asemien Navigoi-napin ja Sirin avaavan Google Mapsin, valitse Asetuksista Navigointisovellus: Google Maps.
 </details>
 
 <details>
 <summary>Mistä akun varaus tulee?</summary>
 
-Jos kirjaudut Volvoon tai BMW:hen / MINIin, Lataamo lukee varauksen ja toimintamatkan autosta. Muuten annat lähtövarauksen itse reitin tiedoissa, ja Lataamo arvioi kulutuksen valitsemasi automallin (Asetukset → Auto) mukaan. Kirjautuminen vaatii omat valmistajan kehittäjätunnukset, ja se on vapaaehtoinen lisäominaisuus. Tunnusten hankkiminen on neuvottu [ohjeessa](/fi/lataamo/guide/). Tunnukset poistetaan auton asetusten napilla "Poista tunnukset".
+Jos kirjaudut Volvoon tai BMW:hen / MINIin, Lataamo lukee varauksen ja toimintamatkan autosta. Muuten annat lähtövarauksen itse reitin tiedoissa, ja Lataamo arvioi kulutuksen valitsemasi automallin (Asetukset → Auto) mukaan. Kirjautuminen vaatii omat valmistajan kehittäjätunnukset, ja se on vapaaehtoinen lisäominaisuus. Tunnusten hankkiminen on neuvottu [ohjeessa](/fi/lataamo/guide/). Tunnukset poistetaan auton asetusten napilla ”Poista tunnukset”.
 </details>
 
 <details>
 <summary>Miten kysyn Siriltä?</summary>
 
-Sano "Lähin vapaa laturi Lataamo", niin Siri kertoo lähimmän vapaan laturin ajomatkan mukaan. Suosikkiryhmää varten sano "Lataamo onko vapaata", niin Siri kysyy "Mikä ryhmä?", ja vastaat ryhmän nimellä. Asemaa voi hakea sanomalla "Etsi asema Lataamo".
+Sano ”Lähin vapaa laturi Lataamo”, niin Siri kertoo lähimmän vapaan laturin ajomatkan mukaan. Suosikkiryhmää varten sano ”Lataamo onko vapaata”, niin Siri kysyy ”Mikä ryhmä?”, ja vastaat ryhmän nimellä. Asemaa voi hakea sanomalla ”Etsi asema Lataamo”.
 </details>
 
 <details>

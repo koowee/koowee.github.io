@@ -43,7 +43,7 @@ The estimate is a guide, not a statistical probability and not a promise. The au
 
 **Best time** is the night's best hour. **Good window** means the hours at or above your alert threshold, the same window as in the notifications. If the good window is just that one best hour, the card says it once.
 
-"Tonight" moves on to the coming night at 4 am local time. After that the card still shows **Rest of the night** if some of the night is left.
+“Tonight” moves on to the coming night at 4 am local time. After that the card still shows **Rest of the night** if some of the night is left.
 
 When clouds take a clear share of tonight's chance, the app checks the cloud forecast 30 and 60 km away in eight directions. If somewhere has a clearly better chance, the card shows for example *Clearer 30 km north: 55% at 22–01*. Tap it for driving directions in Maps. The search works in the Nordic countries, which the Finnish Meteorological Institute's forecast covers.
 
@@ -197,7 +197,7 @@ The colour depends on which gas glows and at what height.
 
 #### Eye and camera
 
-A faint aurora often looks like a grey-white cloud to the eye, because the eye can't see colour in the dark. A camera collects light for longer and shows the green. If you can see stars through the "cloud", it may be the aurora.
+A faint aurora often looks like a grey-white cloud to the eye, because the eye can't see colour in the dark. A camera collects light for longer and shows the green. If you can see stars through the “cloud”, it may be the aurora.
 
 #### When it happens
 

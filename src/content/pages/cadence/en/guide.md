@@ -90,7 +90,7 @@ Strava connects with your own API keys. Strava also says which bike a ride was o
 **How to set up Strava:**
 
 1. Open [strava.com/settings/api](https://www.strava.com/settings/api) and sign in.
-2. Create an app. You can make up the name and website, but the name may not contain the word "Strava".
+2. Create an app. You can make up the name and website, but the name may not contain the word “Strava”.
 3. Type `localhost` in the **Authorization Callback Domain** field.
 4. Copy the **Client ID** and **Client Secret** into Cadence and tap **Save keys**.
 5. Tap **Connect Strava** and approve.

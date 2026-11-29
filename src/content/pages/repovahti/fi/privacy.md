@@ -10,7 +10,7 @@ Repovahdissa ei ole tilejä eikä omia palvelimia. Paikkasi ja asetuksesi pysyv�
 ## Käsiteltävät tiedot
 
 - Paikat, joita haet tai tallennat suosikeiksi, sekä asetuksesi.
-- Sijaintisi, vain jos valitset "käytä nykyistä sijaintia" tai kytket päälle "Ilmoita myös nykyisestä sijainnista". iOS kysyy luvan ensin. Ilman jälkimmäistä sovellus käyttää sijaintia vain sovellusta käyttäessäsi. Sen kanssa ja luvalla "Aina" iOS kertoo sovellukselle taustalla, kun olet siirtynyt selvästi, jotta ilmoitukset tulevat siitä paikasta, jossa olet. Laitteelle tallennetaan vain viimeisin sijainti, ja se poistetaan, kun kytket toiminnon pois. Sijaintihistoriaa ei tallenneta.
+- Sijaintisi, vain jos valitset ”käytä nykyistä sijaintia” tai kytket päälle ”Ilmoita myös nykyisestä sijainnista”. iOS kysyy luvan ensin. Ilman jälkimmäistä sovellus käyttää sijaintia vain sovellusta käyttäessäsi. Sen kanssa ja luvalla ”Aina” iOS kertoo sovellukselle taustalla, kun olet siirtynyt selvästi, jotta ilmoitukset tulevat siitä paikasta, jossa olet. Laitteelle tallennetaan vain viimeisin sijainti, ja se poistetaan, kun kytket toiminnon pois. Sijaintihistoriaa ei tallenneta.
 - Valinnainen havaintoloki, jos otat sen käyttöön: näitkö revontulet ja sen hetken arvio.
 
 ## Missä tiedot säilyvät

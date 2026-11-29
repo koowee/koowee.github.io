@@ -10,7 +10,7 @@ Repovahti has no accounts and no servers of our own. Your places and settings st
 ## Data the app handles
 
 - The places you search for or save as favourites, and your settings.
-- Your location, only if you choose "use current location" or turn on "Also alert for current location". iOS asks for permission first. Without the latter the app uses your location only while you use the app. With it and the permission "Always", iOS tells the app in the background when you have moved a fair distance, so the alerts come for where you are. Only the latest location is stored on the device, and it is deleted when you turn the setting off. No location history is kept.
+- Your location, only if you choose “use current location” or turn on “Also alert for current location”. iOS asks for permission first. Without the latter the app uses your location only while you use the app. With it and the permission “Always”, iOS tells the app in the background when you have moved a fair distance, so the alerts come for where you are. Only the latest location is stored on the device, and it is deleted when you turn the setting off. No location history is kept.
 - The optional sighting log, if you turn it on: whether you saw auroras, with the estimate at that moment.
 
 ## Where it is stored

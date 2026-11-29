@@ -25,17 +25,17 @@ A wrong answer is never punished: Hilpertti helps kindly and the task can be tri
 
 - **Maze.** The child leads an animal with a finger through a hedge maze to its treat. The maze grows from 4 × 4 to 7 × 7.
 - **Colours.** Things are sorted into baskets of the same colour. Higher levels have more colours and close shades, like red and orange.
-- **Numbers.** "How many ducks?" The child can tap the animals while Hilpertti counts them aloud, then picks the right number.
+- **Numbers.** “How many ducks?” The child can tap the animals while Hilpertti counts them aloud, then picks the right number.
 - **Odd one out.** Find the one picture that differs: first another thing, then another colour, and finally a small detail.
 - **Colouring.** Colour Hilpertti, the collected friends or six landscapes with a brush and an eraser in 16 colours. A picture is kept, so the child can come back to it.
 - **Strings.** Follow a tangled string with a finger from an animal to its food.
 - **Differences.** Find the differences between two pictures, two to five of them.
 - **Pairs.** Take each animal to its pair: its baby, its food or its home. Every other round has the farm animals.
 - **Memory.** Turn two cards at a time and find the pairs, 6 to 12 cards.
-- **Sounds.** "Who says this?" The child taps the animal that makes the sound, like a cow, a pig or a duck.
+- **Sounds.** “Who says this?” The child taps the animal that makes the sound, like a cow, a pig or a duck.
 - **Draw.** Trace a big letter or number with a finger, stroke by stroke. A finished letter is named with a word and a picture, and a number gives that many stars. The letters follow the app's language.
 - **Puzzle.** Real jigsaw pieces, 4 to 12 of them. On levels 1–2 the finished picture shows faintly where the pieces go.
-- **Balloons.** "Pop number five!" Pop the right balloon. The numbers grow by level from up to nine to up to twenty.
+- **Balloons.** “Pop number five!” Pop the right balloon. The numbers grow by level from up to nine to up to twenty.
 - **Repeat.** The friends hop and play their notes one after another, and the child taps them in the same order. A right sequence grows by one friend at a time.
 
 ## Parent section

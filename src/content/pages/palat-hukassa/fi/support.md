@@ -19,7 +19,7 @@ Kyllä. Jokainen aloitettu palapeli tallentuu itsestään ja jatkuu täsmälleen
 <details>
 <summary>Mitä osto avaa?</summary>
 
-Yksi aihe on ilmainen. Yhdellä kertaostolla aukeavat kaikki aiheet, myös myöhemmissä päivityksissä tulevat. Osto tehdään vanhempien osiossa tarkistuksen takana, jota pieni lapsi ei pääse ohi. Jos asennat sovelluksen uudelleen tai käytät toista laitetta, valitse siellä "Palauta osto".
+Yksi aihe on ilmainen. Yhdellä kertaostolla aukeavat kaikki aiheet, myös myöhemmissä päivityksissä tulevat. Osto tehdään vanhempien osiossa tarkistuksen takana, jota pieni lapsi ei pääse ohi. Jos asennat sovelluksen uudelleen tai käytät toista laitetta, valitse siellä ”Palauta osto”.
 </details>
 
 <details>

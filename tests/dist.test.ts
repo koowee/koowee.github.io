@@ -40,8 +40,10 @@ const PLATFORM_TAGS: Record<string, string> = {
 
 test('home lists all apps in order', () => {
   for (const h of Object.values(HOME)) {
-    const html = readPage(h.dir);
-    assert.ok(html.includes(h.hero), `hero in ${h.dir || 'en'}`);
+    const page = readPage(h.dir);
+    assert.ok(page.includes(h.hero), `hero in ${h.dir || 'en'}`);
+    // The featured carousel links to some apps first; the order check is for the full list.
+    const html = page.slice(page.indexOf('class="app-grid"'));
     const positions = ORDER.map((slug) => html.indexOf(`href="${h.prefix}${slug}/"`));
     assert.ok(positions.every((p) => p >= 0), `all app links in ${h.dir || 'en'}: ${positions}`);
     assert.deepEqual([...positions].sort((a, b) => a - b), positions, 'cards in order');
@@ -52,6 +54,20 @@ test('home lists all apps in order', () => {
       if (BETA.has(slug)) assert.ok(readPage(`${h.dir ? h.dir + '/' : ''}${slug}`).includes('href="https://testflight.apple.com/join/'), `${slug} TestFlight link`);
       if (CLOSED_BETA.has(slug)) assert.ok(!readPage(`${h.dir ? h.dir + '/' : ''}${slug}`).includes('testflight.apple.com/join/'), `${slug} has no TestFlight link`);
     }
+  }
+});
+
+const FEATURED = ['cadence', 'repovahti', 'lataamo', 'braining'];
+
+test('home features apps in their featured order', () => {
+  for (const h of Object.values(HOME)) {
+    const page = readPage(h.dir);
+    const feature = page.slice(page.indexOf('data-feature'), page.indexOf('class="app-grid"'));
+    const positions = FEATURED.map((slug) => feature.indexOf(`href="${h.prefix}${slug}/"`));
+    assert.ok(positions.every((p) => p >= 0), `featured links in ${h.dir || 'en'}: ${positions}`);
+    assert.deepEqual([...positions].sort((a, b) => a - b), positions, 'featured in order');
+    // Only the first slide is reachable before the script runs.
+    assert.equal((feature.match(/<article[^>]*\binert\b/g) ?? []).length, FEATURED.length - 1, 'other slides inert');
   }
 });
 
@@ -141,6 +157,7 @@ test('internal links resolve and end with /', () => {
     const html = readFileSync(join(DIST, file), 'utf8');
     for (const [, href] of html.matchAll(/href="(\/[^"]*)"/g)) {
       if (href === '/favicon.svg' || href.startsWith('/_astro/')) continue;
+      if (href.startsWith('/fonts/')) { assert.ok(existsSync(join(DIST, href)), `${file}: ${href} exists`); continue; }
       const [path, anchor] = href.split('#');
       assert.ok(path.endsWith('/'), `${file}: ${href} ends with /`);
       assert.ok(existsSync(join(DIST, toFile(path))), `${file}: ${href} resolves`);

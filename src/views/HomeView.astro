@@ -2,23 +2,42 @@
 import { getEntry, render } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import AppCard from '../components/AppCard.astro';
+import FeaturedApps from '../components/FeaturedApps.astro';
 import { getApps } from '../lib/apps.ts';
 import { t, type Locale } from '../lib/i18n.ts';
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const apps = await getApps();
+const featured = apps.filter((a) => a.featured).sort((a, b) => a.featured! - b.featured!);
 const about = await getEntry('site', `${locale}/about`);
 const { Content: About } = about ? await render(about) : { Content: null };
 ---
 <BaseLayout locale={locale} title="Valkama Apps" description={t(locale, 'hero')} path="/">
   <section class="hero">
-    <h1>Valkama Apps</h1>
+    <div class="hero__sky" aria-hidden="true">
+      <div class="hero__stars"></div>
+      <svg class="hero__fells" viewBox="0 0 1440 220" preserveAspectRatio="none">
+        <defs>
+          <linearGradient id="ridge" x1="0" x2="1">
+            <stop offset="0" stop-color="#3ee8a0" stop-opacity="0" />
+            <stop offset="0.3" stop-color="#3ee8a0" stop-opacity="0.7" />
+            <stop offset="0.7" stop-color="#8c5cff" stop-opacity="0.6" />
+            <stop offset="1" stop-color="#8c5cff" stop-opacity="0" />
+          </linearGradient>
+        </defs>
+        <path d="M0 150 L90 128 L170 140 L300 70 L360 96 L420 84 L560 150 L640 132 L760 46 L830 82 L880 70 L1010 140 L1100 118 L1200 64 L1280 100 L1440 120 L1440 220 L0 220Z" fill="#141821" />
+        <path d="M0 185 L200 160 L330 176 L480 150 L640 178 L820 156 L980 180 L1160 158 L1300 176 L1440 166 L1440 220 L0 220Z" fill="#0b0d12" />
+        <path d="M0 150 L90 128 L170 140 L300 70 L360 96 L420 84 L560 150 L640 132 L760 46 L830 82 L880 70 L1010 140 L1100 118 L1200 64 L1280 100 L1440 120" fill="none" stroke="url(#ridge)" stroke-width="1.5" stroke-linejoin="round" vector-effect="non-scaling-stroke" />
+      </svg>
+    </div>
+    <h1 translate="no">Valkama <span class="hero__accent">Apps</span></h1>
     <p class="hero__lead">{t(locale, 'hero')}</p>
   </section>
+  <FeaturedApps apps={featured} locale={locale} />
   <section class="apps" aria-labelledby="apps-title">
-    <h2 id="apps-title" class="visually-hidden">{t(locale, 'apps')}</h2>
+    <h2 id="apps-title" class="section-title">{t(locale, 'allApps')}</h2>
     <ul class="app-grid" role="list">
-      {apps.map((app) => <li><AppCard app={app} locale={locale} /></li>)}
+      {apps.map((app, i) => <li><AppCard app={app} locale={locale} eager={i < 3} /></li>)}
     </ul>
   </section>
   {About && (
@@ -28,3 +47,18 @@ const { Content: About } = about ? await render(about) : { Content: null };
     </section>
   )}
 </BaseLayout>
+
+<script>
+  // A soft glow in the card's own colour follows the mouse.
+  if (matchMedia('(pointer: fine)').matches) {
+    for (const grid of document.querySelectorAll<HTMLElement>('.app-grid')) {
+      grid.addEventListener('pointermove', (e) => {
+        const card = (e.target as Element).closest<HTMLElement>('.app-card');
+        if (!card) return;
+        const r = card.getBoundingClientRect();
+        card.style.setProperty('--mx', `${e.clientX - r.left}px`);
+        card.style.setProperty('--my', `${e.clientY - r.top}px`);
+      });
+    }
+  }
+</script>

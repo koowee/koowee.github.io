@@ -22,6 +22,8 @@ export type AppMeta = {
   iconStyle?: 'ios' | 'mac';
   /** The app has a user guide page (`/<slug>/guide/`). */
   guide?: boolean;
+  /** Position in the front page's rotating feature (1 = first); left out = not featured. */
+  featured?: number;
   order: number;
 };
 

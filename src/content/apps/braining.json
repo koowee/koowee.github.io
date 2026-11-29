@@ -14,5 +14,6 @@
   "accent": "#7b6cff",
   "icon": "../../assets/icons/braining.png",
   "order": 5,
-  "iconStyle": "ios"
+  "iconStyle": "ios",
+  "featured": 4
 }

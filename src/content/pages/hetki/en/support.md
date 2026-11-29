@@ -5,7 +5,7 @@ description: "Answers to common questions about the Hetki watch face and how to 
 ## Frequently asked questions
 
 <details>
-<summary>The subdials show "–". Why?</summary>
+<summary>The subdials show “–”. Why?</summary>
 
 Hetki has not fetched the weather yet, or the latest weather is over 6 hours old. The first update can take up to an hour after you choose the face. The phone needs a connection and the Garmin Connect app running. Weather older than 2 hours is shown in grey.
 </details>

@@ -32,7 +32,7 @@ Kirjanpainaja ei ole vero- tai kirjanpitoneuvontaa. Tarkista luvut ennen ilmoitt
 
 Vanhan Excel-pohjan vuoden voi tuoda **Tuonti**-sivulla painikkeella **Tuo Excel-työkirja…**. Ennen tallennusta näet esikatselun, ja tuonnin voi perua.
 
-Muulla ohjelmalla tai omalla taulukolla pidetyt vanhat vuodet voi tuoda **historiaksi** painikkeella **Tuo vanha vuosi taulukosta…** (CSV tai Excel). Valitse, mikä sarake on päivä, selite, summa, ALV ja kategoria tai tili, ja anna jokaiselle tiedoston kategorialle sovelluksen kategoria. Valinnat muistetaan seuraavaa tiedostoa varten. Esikatselussa näet rivit sekä vuoden tulot, menot ja tuloksen osioittain. Historiavuosi näkyy Analyysissä ja vuosivertailussa merkinnällä "(historia)", mutta siitä ei tehdä veroilmoituksia, sitä ei lukita eikä siihen voi kirjata. Alkuperäinen tiedosto tallentuu vuoden Vanhat aineistot -kansioon. Historian voi perua Tuonti-sivulla.
+Muulla ohjelmalla tai omalla taulukolla pidetyt vanhat vuodet voi tuoda **historiaksi** painikkeella **Tuo vanha vuosi taulukosta…** (CSV tai Excel). Valitse, mikä sarake on päivä, selite, summa, ALV ja kategoria tai tili, ja anna jokaiselle tiedoston kategorialle sovelluksen kategoria. Valinnat muistetaan seuraavaa tiedostoa varten. Esikatselussa näet rivit sekä vuoden tulot, menot ja tuloksen osioittain. Historiavuosi näkyy Analyysissä ja vuosivertailussa merkinnällä ”(historia)”, mutta siitä ei tehdä veroilmoituksia, sitä ei lukita eikä siihen voi kirjata. Alkuperäinen tiedosto tallentuu vuoden Vanhat aineistot -kansioon. Historian voi perua Tuonti-sivulla.
 
 ## Vuoden kulku
 

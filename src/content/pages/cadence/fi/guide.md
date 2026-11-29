@@ -90,7 +90,7 @@ Strava yhdistetään omilla API-avaimilla. Stravasta tulee myös tieto ajon pyö
 **Näin otat Stravan käyttöön:**
 
 1. Avaa [strava.com/settings/api](https://www.strava.com/settings/api) ja kirjaudu.
-2. Luo sovellus. Nimen ja sivuston voi keksiä itse, mutta nimessä ei saa olla sanaa "Strava".
+2. Luo sovellus. Nimen ja sivuston voi keksiä itse, mutta nimessä ei saa olla sanaa ”Strava”.
 3. Kirjoita **Authorization Callback Domain** -kenttään `localhost`.
 4. Kopioi **Client ID** ja **Client Secret** Cadenceen ja paina **Tallenna avaimet**.
 5. Paina **Yhdistä Strava** ja hyväksy.

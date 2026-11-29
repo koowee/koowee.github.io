@@ -14,5 +14,6 @@
   "accent": "#3ddc84",
   "icon": "../../assets/icons/lataamo.png",
   "order": 6,
-  "iconStyle": "ios"
+  "iconStyle": "ios",
+  "featured": 3
 }
