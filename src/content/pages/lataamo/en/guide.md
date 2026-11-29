@@ -50,8 +50,8 @@ The keys and the sign-in are stored only in the phone's keychain. They go nowher
 ## If something doesn't work
 
 - **You're left on a koowee.github.io page after signing in:** tap **Palaa Lataamoon** (Back to Lataamo) on that page.
-- **Volvo says "invalid redirect_uri":** check that the redirect address in the portal is exactly `https://koowee.github.io/lataamo/volvo/`.
-- **Volvo says "invalid scope":** check that both scopes are selected. If Volvo doesn't allow `offline_access`, Lataamo signs in without it, but the sign-in expires sooner. The Volvo credentials screen shows how long it lasts.
+- **Volvo says “invalid redirect_uri”:** check that the redirect address in the portal is exactly `https://koowee.github.io/lataamo/volvo/`.
+- **Volvo says “invalid scope”:** check that both scopes are selected. If Volvo doesn't allow `offline_access`, Lataamo signs in without it, but the sign-in expires sooner. The Volvo credentials screen shows how long it lasts.
 - **Lataamo asks you to sign in to Volvo again:** Volvo asks for a new sign-in from time to time. Tap the orange row and sign in again.
 - **The car doesn't show:** make sure the car is linked to the same Volvo ID in the Volvo Cars app.
 

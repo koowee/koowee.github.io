@@ -5,6 +5,6 @@ interface Props { locale: Locale; currentPath: string }
 const { locale, currentPath } = Astro.props;
 ---
 <header class="site-header">
-  <a class="wordmark" href={localizedPath(locale, '/')}>Valkama Apps</a>
+  <a class="wordmark" translate="no" href={localizedPath(locale, '/')}>Valkama Apps</a>
   <LangSwitch locale={locale} currentPath={currentPath} />
 </header>

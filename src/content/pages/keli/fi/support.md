@@ -7,13 +7,13 @@ description: "Vastauksia usein kysyttyihin kysymyksiin Kelistä ja yhteystiedot.
 <details>
 <summary>Miten lisään omat paikkani?</summary>
 
-Avaa puhelimessa Garmin Connect IQ -sovellus, etsi Keli omista sovelluksistasi ja avaa sen asetukset. Anna jokaiselle paikalle näyttönimi ja joko paikan nimi (esimerkiksi "Levi, Kittilä") tai koordinaatit. Paikkoja voi lisätä viisi.
+Avaa puhelimessa Garmin Connect IQ -sovellus, etsi Keli omista sovelluksistasi ja avaa sen asetukset. Anna jokaiselle paikalle näyttönimi ja joko paikan nimi (esimerkiksi ”Levi, Kittilä”) tai koordinaatit. Paikkoja voi lisätä viisi.
 </details>
 
 <details>
 <summary>Miksi paikkaa ei löydy?</summary>
 
-Keli hakee nimen Open-Meteon paikkahausta. Lisää kunta pilkun jälkeen, esimerkiksi "Levi, Kittilä", tai anna koordinaatit.
+Keli hakee nimen Open-Meteon paikkahausta. Lisää kunta pilkun jälkeen, esimerkiksi ”Levi, Kittilä”, tai anna koordinaatit.
 </details>
 
 <details>

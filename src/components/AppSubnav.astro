@@ -12,6 +12,6 @@ const links: { kind: PageKind; label: string; href: string }[] = [
 ---
 <nav class="app-subnav" aria-label={app.name}>
   {links.map((l) => (
-    <a href={l.href} aria-current={l.kind === current ? 'page' : undefined}>{l.label}</a>
+    <a href={l.href} aria-current={l.kind === current ? 'page' : undefined} translate={l.kind === 'intro' ? 'no' : undefined}>{l.label}</a>
   ))}
 </nav>

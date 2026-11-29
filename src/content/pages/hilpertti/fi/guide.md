@@ -25,17 +25,17 @@ Väärä vastaus ei koskaan rankaise: Hilpertti neuvoo ystävällisesti ja teht�
 
 - **Labyrintti.** Lapsi vie sormella eläimen pensaslabyrintin läpi sen herkun luo. Labyrintti kasvaa 4 × 4 ruudusta 7 × 7 ruutuun.
 - **Värit.** Tavarat lajitellaan samanvärisiin koreihin. Ylemmillä tasoilla on enemmän värejä ja lähekkäisiä sävyjä, kuten punainen ja oranssi.
-- **Numerot.** "Montako ankkaa?" Lapsi voi napauttaa eläimiä, ja Hilpertti laskee ne ääneen. Sitten valitaan oikea numero.
+- **Numerot.** ”Montako ankkaa?” Lapsi voi napauttaa eläimiä, ja Hilpertti laskee ne ääneen. Sitten valitaan oikea numero.
 - **Erilainen.** Kuvista etsitään se yksi, joka on erilainen: ensin toinen esine, sitten toinen väri ja lopulta pieni yksityiskohta.
 - **Väritys.** Hilpertin, kerättyjen ystävien tai kuuden maiseman värittäminen siveltimellä ja pyyhekumilla, 16 värillä. Kuva säilyy, ja siihen voi palata myöhemmin.
 - **Langat.** Sormella seurataan sotkeutunutta lankaa eläimestä sen ruokaan.
 - **Erot.** Kahdesta kuvasta etsitään erot, kahdesta viiteen.
 - **Parit.** Eläin viedään sen pariin: poikaseen, ruokaan tai kotiin. Joka toinen kierros on maatilan eläinten kierros.
 - **Muisti.** Muistipeli, jossa käännetään kaksi korttia kerrallaan ja etsitään parit, 6–12 korttia.
-- **Äänet.** "Kuka sanoo näin?" Lapsi napauttaa eläintä, joka ääntelee niin, kuten lehmä, possu tai ankka.
+- **Äänet.** ”Kuka sanoo näin?” Lapsi napauttaa eläintä, joka ääntelee niin, kuten lehmä, possu tai ankka.
 - **Piirrä.** Iso kirjain tai numero piirretään sormella vetojen järjestyksessä. Valmis kirjain nimetään sanalla ja kuvalla, ja numerosta saa niin monta tähteä. Kirjaimet seuraavat sovelluksen kieltä.
 - **Palapeli.** Oikeat palapelin palat, 4–12 palaa. Tasoilla 1–2 valmis kuva näkyy haaleana palojen paikoilla.
-- **Ilmapallot.** "Poksauta numero viisi!" Oikea ilmapallo poksautetaan. Numerot kasvavat tasoittain yhdeksästä kahteenkymmeneen.
+- **Ilmapallot.** ”Poksauta numero viisi!” Oikea ilmapallo poksautetaan. Numerot kasvavat tasoittain yhdeksästä kahteenkymmeneen.
 - **Toista.** Ystävät hyppivät ja soittavat sävelensä vuorotellen, ja lapsi napauttaa ne samassa järjestyksessä. Oikea sarja kasvaa yhdellä ystävällä kerrallaan.
 
 ## Vanhempien osio

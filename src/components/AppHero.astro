@@ -12,8 +12,8 @@ const { app, locale, heading, compact = false } = Astro.props;
 <header class:list={['app-hero', { 'app-hero--compact': compact }]}>
   <AppIcon app={app} locale={locale} size={compact ? 88 : 168} loading="eager" />
   {heading
-    ? <><p class="app-hero__eyebrow">{app.name}</p><h1>{heading}</h1></>
-    : <h1>{app.name}</h1>}
+    ? <><p class="app-hero__eyebrow" translate="no">{app.name}</p><h1>{heading}</h1></>
+    : <h1 translate="no">{app.name}</h1>}
   {!compact && (
     <>
       <p class="app-hero__tagline">{app.tagline[locale]}</p>

@@ -18,7 +18,7 @@ const { Content: About } = about ? await render(about) : { Content: null };
   <section class="apps" aria-labelledby="apps-title">
     <h2 id="apps-title" class="visually-hidden">{t(locale, 'apps')}</h2>
     <ul class="app-grid" role="list">
-      {apps.map((app) => <li><AppCard app={app} locale={locale} /></li>)}
+      {apps.map((app, i) => <li><AppCard app={app} locale={locale} eager={i < 4} /></li>)}
     </ul>
   </section>
   {About && (

@@ -5,7 +5,7 @@ description: "Vastauksia yleisiin kysymyksiin Hetki-kellotaulusta ja ohjeet avun
 ## Usein kysyttyä
 
 <details>
-<summary>Alakelloissa näkyy "–". Miksi?</summary>
+<summary>Alakelloissa näkyy ”–”. Miksi?</summary>
 
 Hetki ei ole vielä hakenut säätä, tai viimeisin sää on yli 6 tuntia vanha. Ensimmäinen haku voi kestää tunnin taulun valinnasta. Puhelimessa pitää olla yhteys ja Garmin Connect -sovellus käynnissä. Yli 2 tuntia vanha sää näkyy harmaana.
 </details>

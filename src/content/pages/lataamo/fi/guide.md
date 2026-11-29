@@ -50,8 +50,8 @@ Avaimet ja kirjautuminen tallennetaan vain puhelimen avainnippuun. Ne eivät lä
 ## Jos jokin ei toimi
 
 - **Kirjautumisen jälkeen jäät sivulle koowee.github.io:** paina sivulla **Palaa Lataamoon**.
-- **Volvo sanoo "invalid redirect_uri":** tarkista, että paluuosoite on portaalissa täsmälleen `https://koowee.github.io/lataamo/volvo/`.
-- **Volvo sanoo "invalid scope":** tarkista, että molemmat oikeudet on valittu. Jos Volvo ei salli pidempää kirjautumista (`offline_access`), Lataamo kirjautuu ilman sitä, mutta kirjautuminen vanhenee nopeammin. Volvon tunnukset -näkymä kertoo, kuinka kauan kirjautuminen on voimassa.
+- **Volvo sanoo ”invalid redirect_uri”:** tarkista, että paluuosoite on portaalissa täsmälleen `https://koowee.github.io/lataamo/volvo/`.
+- **Volvo sanoo ”invalid scope”:** tarkista, että molemmat oikeudet on valittu. Jos Volvo ei salli pidempää kirjautumista (`offline_access`), Lataamo kirjautuu ilman sitä, mutta kirjautuminen vanhenee nopeammin. Volvon tunnukset -näkymä kertoo, kuinka kauan kirjautuminen on voimassa.
 - **Lataamo pyytää kirjautumaan Volvoon uudelleen:** Volvo vaatii uuden kirjautumisen ajoittain. Paina oranssia riviä ja kirjaudu uudelleen.
 - **Auto ei näy:** varmista, että auto on liitetty samaan Volvo ID:hen Volvo Cars -sovelluksessa.
 

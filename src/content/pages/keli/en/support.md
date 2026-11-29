@@ -7,13 +7,13 @@ description: "Answers to common questions about Keli and how to get help."
 <details>
 <summary>How do I add my own places?</summary>
 
-Open the Garmin Connect IQ app on your phone, find Keli under your apps and open its settings. Give each place a display name and either a place name (for example "Levi, Kittilä") or coordinates. You can add up to five places.
+Open the Garmin Connect IQ app on your phone, find Keli under your apps and open its settings. Give each place a display name and either a place name (for example “Levi, Kittilä”) or coordinates. You can add up to five places.
 </details>
 
 <details>
 <summary>Why does a place say it was not found?</summary>
 
-Keli looks the name up in Open-Meteo's place search. Add the municipality after a comma, such as "Levi, Kittilä", or enter coordinates instead.
+Keli looks the name up in Open-Meteo's place search. Add the municipality after a comma, such as “Levi, Kittilä”, or enter coordinates instead.
 </details>
 
 <details>

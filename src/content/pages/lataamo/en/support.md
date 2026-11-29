@@ -17,7 +17,7 @@ Lataamo shows every charger that its operator has reported to the open data. Not
 </details>
 
 <details>
-<summary>How up to date is "free"?</summary>
+<summary>How up to date is “free”?</summary>
 
 Lataamo fetches the charger statuses when you open the app or pull the list down, and about once a minute on the Kartta (Map) tab. Many operators only report a change, so an old timestamp often just means nothing has changed. If a free charger's status is older than half an hour, the app says so.
 </details>
@@ -31,31 +31,31 @@ Not every operator publishes its prices in the open data. The price shown is the
 <details>
 <summary>How are breaks and charging stops worked out on a long trip?</summary>
 
-Type a destination in the map's search, or press and hold the map at the destination and choose "Reitti tänne" (Route here). With Breaks, Lataamo suggests coffee and meal breaks at the times you choose in the settings, at fast chargers with a café or restaurant nearby, and adds a charging stop when the battery wouldn't last otherwise. With Fastest, it looks for the charging stops that get you there earliest and favours chargers with a café nearby. Charging times are estimates based on the battery size and the top charging power in the settings.
+Type a destination in the map's search, or press and hold the map at the destination and choose “Reitti tänne” (Route here). With Breaks, Lataamo suggests coffee and meal breaks at the times you choose in the settings, at fast chargers with a café or restaurant nearby, and adds a charging stop when the battery wouldn't last otherwise. With Fastest, it looks for the charging stops that get you there earliest and favours chargers with a café nearby. Charging times are estimates based on the battery size and the top charging power in the settings.
 </details>
 
 <details>
 <summary>Can I open the route in Google Maps?</summary>
 
-Yes. Once the route is worked out, tap "Open in Google Maps" in the route details. Google Maps gets the destination and the suggested charging stops as waypoints in the same order (up to nine), and navigation also works in CarPlay. If you start from your current location, Google Maps starts from where the phone is at that moment. To have the chargers' Navigate button and Siri open Google Maps too, choose Google Maps as the navigation app in the settings.
+Yes. Once the route is worked out, tap “Open in Google Maps” in the route details. Google Maps gets the destination and the suggested charging stops as waypoints in the same order (up to nine), and navigation also works in CarPlay. If you start from your current location, Google Maps starts from where the phone is at that moment. To have the chargers' Navigate button and Siri open Google Maps too, choose Google Maps as the navigation app in the settings.
 </details>
 
 <details>
 <summary>Where does the battery level come from?</summary>
 
-If you sign in to Volvo or BMW / MINI, Lataamo reads the level and range from the car. Otherwise you enter the starting charge in the route details, and Lataamo estimates the use from the car model you pick (Asetukset → Auto). The sign-in needs your own developer credentials from the maker and is an optional extra. The [guide](/lataamo/guide/) explains how to get them. Remove them with "Poista tunnukset" (Remove credentials) in the car's settings.
+If you sign in to Volvo or BMW / MINI, Lataamo reads the level and range from the car. Otherwise you enter the starting charge in the route details, and Lataamo estimates the use from the car model you pick (Asetukset → Auto). The sign-in needs your own developer credentials from the maker and is an optional extra. The [guide](/lataamo/guide/) explains how to get them. Remove them with “Poista tunnukset” (Remove credentials) in the car's settings.
 </details>
 
 <details>
 <summary>How do I ask Siri?</summary>
 
-Siri works in Finnish. Say "Lähin vapaa laturi Lataamo" and Siri tells you the nearest free charger by road. For a group of favourites, say "Lataamo onko vapaata"; Siri asks "Mikä ryhmä?" and you answer with the group's name. To look up a station, say "Etsi asema Lataamo".
+Siri works in Finnish. Say “Lähin vapaa laturi Lataamo” and Siri tells you the nearest free charger by road. For a group of favourites, say “Lataamo onko vapaata”; Siri asks “Mikä ryhmä?” and you answer with the group's name. To look up a station, say “Etsi asema Lataamo”.
 </details>
 
 <details>
 <summary>Why doesn't the widget update right away?</summary>
 
-iOS decides when widgets refresh, usually about every 15 minutes. Tap the round button in the widget's top corner to get the chargers' status right away. The widget shows how old its data is, and an orange count means the charger's own "free" report is old. When it can't get a location of its own, it uses the one the app last used, for up to a week.
+iOS decides when widgets refresh, usually about every 15 minutes. Tap the round button in the widget's top corner to get the chargers' status right away. The widget shows how old its data is, and an orange count means the charger's own “free” report is old. When it can't get a location of its own, it uses the one the app last used, for up to a week.
 </details>
 
 <details>

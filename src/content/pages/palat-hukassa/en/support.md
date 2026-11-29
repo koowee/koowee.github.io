@@ -19,7 +19,7 @@ Yes. Every puzzle the child has started is saved automatically and continues exa
 <details>
 <summary>What does the purchase unlock?</summary>
 
-One theme is free. A single one-time purchase unlocks every theme, now and in later updates. The purchase is made in the parent section, behind a check that small children can't pass. If you reinstall the app or use another device, choose "Restore purchase" there.
+One theme is free. A single one-time purchase unlocks every theme, now and in later updates. The purchase is made in the parent section, behind a check that small children can't pass. If you reinstall the app or use another device, choose “Restore purchase” there.
 </details>
 
 <details>
