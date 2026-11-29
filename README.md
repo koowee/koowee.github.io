@@ -37,6 +37,7 @@ The build fails if an app is missing any of its six text files, if a privacy pag
 1. Add `src/content/apps/<slug>.json`. Copy an existing file and change the values:
    - `order` sets the app's place on the home page.
    - `iconStyle` is `"mac"` for a macOS icon that already has its own shape, and `"ios"` otherwise.
+   - `featured` (optional) puts the app in the rotating feature at the top of the home page; the number sets its turn (1 shows first).
 2. Add the icon as `src/assets/icons/<slug>.png`.
 3. Add the six Markdown files under `src/content/pages/<slug>/`.
 4. Run `npm test`.
