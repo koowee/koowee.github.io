@@ -57,7 +57,7 @@ Yes. Notes are Markdown. On iPhone and iPad, the **Aa** menu above the keyboard 
 
 Yes, up to 20 per note. On iPhone and iPad, tap the picture button above the keyboard or **Lisää kuva** (Add picture) below the text, and choose the camera, your photos or files. With **Piirrä** (Draw) you can draw on an empty page, and the drawing is saved to the note as a picture. You can also paste a copied image. On the Mac, drag an image into the editor, paste it with ⌘V or choose **Muotoile → Lisää kuva…** (⇧⌘I).
 
-Pictures show as thumbnails below the text. Tap or click one to see it large, and remove it with a long press, or a Control-click on the Mac. Pictures are saved when you save the note, and sync to your other devices. Braining shrinks them (longest side 2048 pixels) and removes location data before saving.
+A picture added from the picture button above the keyboard, pasted, or dragged in on the Mac goes into the text on a line of its own at the cursor. **Lisää kuva** below the text adds it as a thumbnail below the text, where pictures whose line you delete from the text also show. Tap or click a picture to see it large, and remove it with a long press, or a Control-click on the Mac. On iPhone and iPad you can draw over a picture: open it and tap **Piirrä** (Draw). The drawn picture replaces the original, and undo brings the original back. Pictures are saved when you save the note, and sync to your other devices. Braining shrinks them (longest side 2048 pixels) and removes location data before saving.
 </details>
 
 <details>

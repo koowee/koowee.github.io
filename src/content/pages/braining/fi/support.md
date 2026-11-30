@@ -57,7 +57,7 @@ Voit. Teksti on Markdownia. iPhonella ja iPadilla näppäimistön yläpuolen **A
 
 Voit, enintään 20 kuvaa muistiinpanoa kohden. iPhonella ja iPadilla paina kuvanappia näppäimistön yläpuolella tai **Lisää kuva** tekstin alla ja valitse kamera, kuvat tai tiedostot. Valinnalla **Piirrä** voit piirtää tyhjälle sivulle, ja piirros tallentuu muistiinpanoon kuvana. Voit myös liittää kopioidun kuvan. Macilla vedä kuva editoriin, liitä se ⌘V:llä tai valitse **Muotoile → Lisää kuva…** (⇧⌘I).
 
-Kuvat näkyvät pikkukuvina tekstin alla. Napauta tai klikkaa kuvaa nähdäksesi sen isona, ja poista se painamalla sitä pitkään tai Macilla Ctrl-klikkaamalla. Kuvat tallentuvat, kun tallennat muistiinpanon, ja synkronoituvat muille laitteillesi. Braining pienentää kuvat (pisin sivu 2048 pikseliä) ja poistaa niistä sijaintitiedot ennen tallennusta.
+Näppäimistön kuvanapista, liittämällä tai Macilla vetämällä lisätty kuva tulee tekstin sekaan omalle rivilleen kursorin kohtaan. **Lisää kuva** tekstin alla lisää kuvan pikkukuvaksi tekstin alle, ja siellä näkyvät myös kuvat, joiden rivin poistat tekstistä. Napauta tai klikkaa kuvaa nähdäksesi sen isona, ja poista se painamalla sitä pitkään tai Macilla Ctrl-klikkaamalla. iPhonella ja iPadilla voit piirtää kuvan päälle: avaa kuva ja paina **Piirrä**. Piirretty kuva korvaa alkuperäisen, ja kumoaminen palauttaa alkuperäisen. Kuvat tallentuvat, kun tallennat muistiinpanon, ja synkronoituvat muille laitteillesi. Braining pienentää kuvat (pisin sivu 2048 pikseliä) ja poistaa niistä sijaintitiedot ennen tallennusta.
 </details>
 
 <details>
