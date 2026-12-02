@@ -49,7 +49,7 @@ Yes. You can write a new note, or edit an existing one, on your iPhone, iPad or 
 <details>
 <summary>Can I format text?</summary>
 
-Yes. Notes are Markdown. On iPhone and iPad, the **Aa** menu above the keyboard has bold, italic, strikethrough, heading, bulleted list and numbered list, and the button next to it adds a checkbox. On the Mac, the same commands are in the **Muotoile** (Format) menu and in the buttons above the editor, with the shortcuts ⌘B, ⌘I, ⇧⌘X, ⌥⌘2, ⇧⌘8, ⇧⌘7 and ⇧⌘L. The same command again removes the formatting. Formatting shows in the text as marks, such as `**bold**` or `- [ ] task`.
+Yes. Notes are Markdown. On iPhone and iPad, the **Aa** menu above the keyboard has bold, italic, strikethrough, highlight, heading, bulleted list and numbered list, and the button next to it adds a checkbox. On the Mac, the same commands are in the **Muotoile** (Format) menu and in the buttons above the editor, with the shortcuts ⌘B, ⌘I, ⇧⌘X, ⇧⌘H, ⌥⌘2, ⇧⌘8, ⇧⌘7 and ⇧⌘L. The same command again removes the formatting. Formatting shows in the text as marks, such as `**bold**`, `==highlight==` or `- [ ] task`. Highlighted text shows on a yellow background.
 </details>
 
 <details>
