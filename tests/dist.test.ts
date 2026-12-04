@@ -18,9 +18,9 @@ const ORDER = ['cadence', 'kirjanpainaja', 'repovahti', 'hilpertti', 'braining',
 // Released apps show their store badge instead of "Coming soon".
 const RELEASED = new Set(['keli', 'hetki']);
 // Apps in open beta show "Open beta" and link to TestFlight on their own page.
-const BETA = new Set(['cadence', 'repovahti', 'lataamo']);
+const BETA = new Set(['cadence', 'repovahti']);
 // Invitation only: the badge shows, the TestFlight link never does.
-const CLOSED_BETA = new Set(['kirjanpainaja', 'braining']);
+const CLOSED_BETA = new Set(['kirjanpainaja', 'braining', 'lataamo']);
 
 const HOME = {
   en: { dir: '', prefix: '/', hero: 'Apps for iPhone, iPad, Mac and Garmin watches', status: 'Coming soon', released: 'On Connect IQ Store', beta: 'Open beta', closedBeta: 'Closed beta' },
@@ -382,6 +382,14 @@ test('braining pages say the iPhone can transcribe by itself when turned on', ()
   for (const p of ['braining', 'fi/braining', 'braining/privacy', 'fi/braining/privacy']) assert.match(text(p), /iPhone/, p);
   assert.match(text('braining/privacy'), /transcribes its own recordings on the device/);
   assert.match(text('fi/braining/privacy'), /litteroi omat äänitteensä laitteella/);
+});
+
+test('lataamo is a closed beta: no page of it carries a TestFlight join link', () => {
+  for (const p of ['lataamo', 'lataamo/support', 'lataamo/guide', 'fi/lataamo', 'fi/lataamo/support', 'fi/lataamo/guide']) {
+    assert.ok(!readPage(p).includes('testflight.apple.com/join/'), p);
+  }
+  assert.match(readPage('lataamo/support'), /closed beta/);
+  assert.match(readPage('fi/lataamo/support'), /suljetussa beta-testissä/);
 });
 
 test('lataamo pages credit the data source and say where the location goes', () => {
