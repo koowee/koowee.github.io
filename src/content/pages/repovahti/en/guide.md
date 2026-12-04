@@ -41,11 +41,11 @@ The estimate is a guide, not a statistical probability and not a promise. The au
 
 ### Tonight
 
-**Best time** is the night's best hour. **Good window** means the hours at or above your alert threshold, the same window as in the notifications. If the good window is just that one best hour, the card says it once.
+**Best time** is the night's best hour. If several hours have the same estimate, the one nearest 11 pm is chosen, because the aurora is most likely around midnight. **Good window** means the hours at or above your alert threshold, the same window as in the notifications. If the good window is just that one best hour, the card says it once.
 
 “Tonight” moves on to the coming night at 4 am local time. After that the card still shows **Rest of the night** if some of the night is left.
 
-When clouds take a clear share of tonight's chance, the app checks the cloud forecast 30 and 60 km away in eight directions. If somewhere has a clearly better chance, the card shows for example *Clearer 30 km north: 55% at 22–01*. The direction and distance are measured as the crow flies. Tap it to open the spot in Maps. The app does not know whether a road leads there, so check the map yourself. The search works in the area that the Finnish Meteorological Institute's cloud forecast covers.
+When clouds take a clear share of tonight's chance, the app checks the cloud forecast 30 and 60 km away in eight directions. If somewhere has a clearly better chance, at least 50%, the card shows for example *Clearer 30 km north: 55% at 22–01*. The direction and distance are measured as the crow flies. Tap it to open the spot in Maps. The app does not know whether a road leads there, so check the map yourself. The search works in the area that the Finnish Meteorological Institute's cloud forecast covers.
 
 ### Next nights
 
@@ -86,7 +86,7 @@ The solar wind values come from NOAA's measurements between the Earth and the Su
 
 ### Sky camera
 
-When a Finnish Meteorological Institute all-sky camera within 300 km has a fresh image, it is shown on the Right now card. If there is no fresh image, nothing is shown for the camera. A camera within 150 km is shown as a round thumbnail. A farther one is shown as a link, because its sky says less about the sky at your place. Tap to see the image full screen, and pinch or double-tap to zoom. The time the image was taken is read from the clock time the camera prints on it.
+When a Finnish Meteorological Institute all-sky camera within 300 km has a fresh image, at most an hour old, it is shown on the Right now card. If there is no fresh image, nothing is shown for the camera. A camera within 150 km is shown as a round thumbnail. A farther one is shown as a link, because its sky says less about the sky at your place. Tap to see the image full screen, and pinch or double-tap to zoom. The time the image was taken is read from the clock time the camera prints on it.
 
 The cameras are in Kilpisjärvi, Kevo, Muonio and Helsinki, and they take images only when it is dark. In December 2026 only the Helsinki camera delivers fresh images: the three cameras in Lapland have not taken images since April 2026.
 
@@ -127,7 +127,7 @@ This needs the location permission **Always**. iOS then wakes the app after you 
 
 While you stay put, the forecast updates when a Repovahti widget updates (about every half hour), in iOS background refresh or when you open the app. Add a Repovahti widget to your Home or Lock Screen so the alerts follow the evening's forecast.
 
-Within 30 km of one of your favourites, the alert comes only for the favourite, so you don't get the same alert twice. A location more than a day old gets no alerts. When you move more than 30 km, the new place may alert again the same evening. Turning the setting off deletes the saved location.
+Within 30 km of one of your favourites, the alert comes only for the favourite, so you don't get the same alert twice. A location more than a day old gets no alerts. When you move more than 30 km, the new place may alert again the same evening. Turning the setting off deletes the saved location. The setting also turns off if you block Repovahti's notifications in the device's settings.
 
 **Check favourites now** fetches the favourites' forecast and schedules their notifications again. It also sends a test notification right away if a favourite's night reaches the alert threshold. No test notification is sent for a place the cloud forecast does not cover. If the advance alert time has already passed, the advance alert may also arrive right away.
 
