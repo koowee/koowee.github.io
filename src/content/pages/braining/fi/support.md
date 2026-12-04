@@ -49,7 +49,7 @@ Voit. Voit kirjoittaa uuden muistiinpanon tai muokata vanhaa iPhonella, iPadilla
 <details>
 <summary>Voinko muotoilla tekstiä?</summary>
 
-Voit. Teksti on Markdownia. iPhonella ja iPadilla näppäimistön yläpuolen **Aa**-valikossa ovat lihavointi, kursivointi, yliviivaus, otsikko, luettelo ja numeroitu luettelo, ja viereinen nappi lisää rastiruudun. Macilla samat löytyvät **Muotoile**-valikosta ja editorin yläpuolen napeista, ja pikanäppäimet ovat ⌘B, ⌘I, ⇧⌘X, ⌥⌘2, ⇧⌘8, ⇧⌘7 ja ⇧⌘L. Sama komento uudestaan poistaa muotoilun. Muotoilu näkyy tekstissä merkkeinä, kuten `**lihava**` tai `- [ ] tehtävä`.
+Voit. Teksti on Markdownia. iPhonella ja iPadilla näppäimistön yläpuolen **Aa**-valikossa ovat lihavointi, kursivointi, yliviivaus, korostus, otsikko, luettelo ja numeroitu luettelo, ja viereinen nappi lisää rastiruudun. Macilla samat löytyvät **Muotoile**-valikosta ja editorin yläpuolen napeista, ja pikanäppäimet ovat ⌘B, ⌘I, ⇧⌘X, ⇧⌘H, ⌥⌘2, ⇧⌘8, ⇧⌘7 ja ⇧⌘L. Sama komento uudestaan poistaa muotoilun. Muotoilu näkyy tekstissä merkkeinä, kuten `**lihava**`, `==korostus==` tai `- [ ] tehtävä`. Korostettu teksti näkyy keltaisella taustalla.
 </details>
 
 <details>
