@@ -13,13 +13,13 @@ description: "Brainingin käyttöönotto, vastauksia usein kysyttyihin kysymyksi
 <details>
 <summary>Miksi äänitteestäni ei ole vielä tullut muistiinpanoa?</summary>
 
-Jos et ole ottanut litterointia käyttöön iPhonella, litterointi tehdään Brainingin Mac-sovelluksessa, joten Braining pitää olla auki Macilla samalla iCloud-tilillä. Jos litterointi on iPhonella päällä, iPhone litteroi vain, kun Braining on auki, joten lukitusnäytöltä tehty äänite odottaa, kunnes avaat sovelluksen seuraavan kerran tai Mac ehtii ensin. Myös iCloudin synkronointi voi kestää hetken. Macin **Äänijono** näyttää, mitä kullekin äänitteelle tapahtuu, ja **Yritä uudelleen** yrittää uudestaan.
+Jos et ole ottanut litterointia käyttöön iPhonella, litterointi tehdään Brainingin Mac-sovelluksessa, joten Braining pitää olla auki Macilla samalla iCloud-tilillä. Jos litterointi on iPhonella päällä, iPhone litteroi vain, kun Braining on auki, joten lukitusnäytöltä tehty äänite odottaa, kunnes avaat sovelluksen seuraavan kerran tai Mac ehtii ensin. Litterointi tarvitsee iCloudin: laitteen pitää olla kirjautunut iCloudiin, iCloudissa pitää olla vapaata tilaa, ja verkkoyhteys tarvitaan. Myös iCloudin synkronointi voi kestää hetken. Macin **Äänijono** näyttää, mitä kullekin äänitteelle tapahtuu, ja **Yritä uudelleen** yrittää uudestaan.
 </details>
 
 <details>
 <summary>Litteroiko iPhone itse?</summary>
 
-Vain jos otat sen käyttöön. Uudemmissa iPhoneissa ja iPadeissa Braining tarjoaa kerran **Litteroi iPhonella** -valintaa. Voit ottaa sen käyttöön tai pois myöhemmin synkronointivalikon asetuksella **Litteroi tällä laitteella**. Vanhemmissa laitteissa valintaa ei näy.
+Vain jos otat sen käyttöön. Uudemmissa iPhoneissa ja iPadeissa Braining tarjoaa kerran **Litteroi iPhonella** -valintaa Puhetallennus-välilehdellä ja muistiinpanolistan yläreunassa. Voit ottaa sen käyttöön tai pois myöhemmin synkronointivalikon asetuksella **Litteroi tällä laitteella**. Vanhemmissa laitteissa valintaa ei näy.
 
 Kun litterointi on päällä, laite lataa kerran 627 Mt:n puhemallin, vain Wi-Fi-yhteydellä, ja litteroi omat äänitteensä itse laitteella, kun Braining on auki. Kun puhelin on lukittu, tehdyt äänitteet odottavat, kunnes avaat sovelluksen seuraavan kerran. Mac litteroi edelleen ne, joihin iPhone ei ehdi, eikä sama äänite tule litteroiduksi kahdesti. Kunnes malli on ladattu, äänitteet odottavat Macia kuten ennenkin. Litterointi tällä laitteella vaatii, että iCloud-synkronointi on käytössä, koska laitteet sopivat iCloudin kautta, kuka äänitteen litteroi.
 
@@ -127,11 +127,42 @@ Valitse **Vie Markdownina**. Braining tallentaa jokaisen muistiinpanon tavallise
 <details>
 <summary>Voinko käyttää Brainingia ilman synkronointia?</summary>
 
-Voit. Valitse asetuksista **Pidä vain tällä laitteella**, niin muistiinpanot pysyvät vain siinä laitteessa. **Ota synkronointi käyttöön** lähettää ne taas iCloudiin.
+Voit kirjoittaa ja äänittää ilman iCloudia. Jos laite ei ole kirjautunut iCloudiin, muistiinpanot pysyvät vain siinä laitteessa. Litterointi tarvitsee kuitenkin iCloud-synkronoinnin, joten äänitteet odottavat, kunnes se on käytössä.
+
+Erillistä asetusta synkronoinnin sammuttamiseen ei ole. Jos poistat Brainingin iCloud-tiedot tai vaihdat iCloud-tiliä, Braining kysyy, lähetetäänkö muistiinpanot uudelleen iCloudiin vai valitsetko **Pidä vain tällä laitteella**. Sen jälkeen **Ota synkronointi käyttöön** lähettää ne taas iCloudiin.
 </details>
 
 <details>
 <summary>Miten saan yhteyden?</summary>
 
 Lähetä sähköpostia alla olevaan osoitteeseen. Kerro mielellään laitteesi ja järjestelmäversiosi, jos jokin ei toimi.
+</details>
+
+## Avoimen lähdekoodin lisenssit
+
+Braining käyttää seuraavia avoimen lähdekoodin osia. Kiitos niiden tekijöille.
+
+<details>
+<summary>Näytä osat ja lisenssit</summary>
+
+**MIT-lisenssi**
+
+- WhisperKit ([argmax-oss-swift](https://github.com/argmaxinc/argmax-oss-swift)): Copyright (c) 2024 argmax, inc.
+- Whisper-puhemalli ([openai/whisper](https://github.com/openai/whisper), Core ML -muunnos [argmaxinc/whisperkit-coreml](https://huggingface.co/argmaxinc/whisperkit-coreml)): Copyright (c) 2022 OpenAI
+- [yyjson](https://github.com/ibireme/yyjson): Copyright (c) 2020 YaoYuan
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+**Apache-lisenssi 2.0**
+
+- [swift-transformers](https://github.com/huggingface/swift-transformers) ja [swift-jinja](https://github.com/huggingface/swift-jinja): Hugging Face
+- [swift-collections](https://github.com/apple/swift-collections) ja [swift-argument-parser](https://github.com/apple/swift-argument-parser): Apple Inc. and the Swift project authors
+- [swift-crypto](https://github.com/apple/swift-crypto): Copyright 2019 The SwiftCrypto Project ([NOTICE](https://github.com/apple/swift-crypto/blob/4.5.2/NOTICE.txt))
+- [swift-asn1](https://github.com/apple/swift-asn1): Copyright 2022 The SwiftASN1 Project ([NOTICE](https://github.com/apple/swift-asn1/blob/1.7.3/NOTICE.txt))
+
+Lisenssin koko teksti: [apache.org/licenses/LICENSE-2.0](https://www.apache.org/licenses/LICENSE-2.0). Osat jaetaan lisenssin mukaisesti "AS IS", ilman takuuta.
 </details>

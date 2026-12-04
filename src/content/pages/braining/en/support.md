@@ -13,13 +13,13 @@ description: "Getting started with Braining, answers to common questions and how
 <details>
 <summary>Why hasn't my recording become a note yet?</summary>
 
-Unless you have turned on transcription on your iPhone, transcription happens in the Braining Mac app, so Braining needs to be open on a Mac signed in to the same iCloud account. If it is turned on, the iPhone transcribes only while Braining is open, so a recording made from the lock screen waits until you next open the app, or until the Mac takes it. iCloud can also take a moment to sync. On the Mac, **Äänijono** (Audio queue) shows what is happening to each recording, and **Yritä uudelleen** (Try again) retries.
+Unless you have turned on transcription on your iPhone, transcription happens in the Braining Mac app, so Braining needs to be open on a Mac signed in to the same iCloud account. If it is turned on, the iPhone transcribes only while Braining is open, so a recording made from the lock screen waits until you next open the app, or until the Mac takes it. Transcription needs iCloud: the device must be signed in to iCloud, iCloud must have free space, and a network connection is needed. iCloud can also take a moment to sync. On the Mac, **Äänijono** (Audio queue) shows what is happening to each recording, and **Yritä uudelleen** (Try again) retries.
 </details>
 
 <details>
 <summary>Does the iPhone transcribe by itself?</summary>
 
-Only if you turn it on. On newer iPhones and iPads, Braining offers **Litteroi iPhonella** (Transcribe on the iPhone) once. You can turn it on or off later with **Litteroi tällä laitteella** (Transcribe on this device) in the sync menu. Older devices do not show the option.
+Only if you turn it on. On newer iPhones and iPads, Braining offers **Litteroi iPhonella** (Transcribe on the iPhone) once, on the Puhetallennus (Recording) tab and at the top of the notes list. You can turn it on or off later with **Litteroi tällä laitteella** (Transcribe on this device) in the sync menu. Older devices do not show the option.
 
 When it is on, the device downloads a speech model of 627 MB once, over Wi-Fi only, and transcribes its own recordings on the device while Braining is open. Recordings made while the phone is locked wait until you next open the app. The Mac still transcribes anything the iPhone has not got to, and the two never transcribe the same recording twice. Until the model has downloaded, recordings wait for the Mac as before. Transcription on the device needs iCloud sync to be on, because your devices agree through iCloud on which of them transcribes a recording.
 
@@ -127,11 +127,42 @@ Choose **Vie Markdownina** (Export as Markdown). Braining saves each note as an 
 <details>
 <summary>Can I use Braining without syncing?</summary>
 
-Yes. In the settings, choose **Pidä vain tällä laitteella** (Keep only on this device), and your notes stay on that device. **Ota synkronointi käyttöön** (Turn on sync) sends them to iCloud again.
+You can write and record without iCloud. If the device is not signed in to iCloud, your notes stay on that device. Transcription needs iCloud sync, though, so recordings wait until it is in use.
+
+There is no separate setting for turning sync off. If you delete Braining's iCloud data or change the iCloud account, Braining asks whether to send your notes to iCloud again or to choose **Pidä vain tällä laitteella** (Keep only on this device). After that, **Ota synkronointi käyttöön** (Turn on sync) sends them to iCloud again.
 </details>
 
 <details>
 <summary>How do I contact you?</summary>
 
 Send an email to the address below. Please mention your device and system version if something is not working.
+</details>
+
+## Open-source licences
+
+Braining uses the following open-source components. Thank you to their authors.
+
+<details>
+<summary>Show the components and licences</summary>
+
+**MIT License**
+
+- WhisperKit ([argmax-oss-swift](https://github.com/argmaxinc/argmax-oss-swift)): Copyright (c) 2024 argmax, inc.
+- The Whisper speech model ([openai/whisper](https://github.com/openai/whisper), Core ML conversion [argmaxinc/whisperkit-coreml](https://huggingface.co/argmaxinc/whisperkit-coreml)): Copyright (c) 2022 OpenAI
+- [yyjson](https://github.com/ibireme/yyjson): Copyright (c) 2020 YaoYuan
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+**Apache License 2.0**
+
+- [swift-transformers](https://github.com/huggingface/swift-transformers) and [swift-jinja](https://github.com/huggingface/swift-jinja): Hugging Face
+- [swift-collections](https://github.com/apple/swift-collections) and [swift-argument-parser](https://github.com/apple/swift-argument-parser): Apple Inc. and the Swift project authors
+- [swift-crypto](https://github.com/apple/swift-crypto): Copyright 2019 The SwiftCrypto Project ([NOTICE](https://github.com/apple/swift-crypto/blob/4.5.2/NOTICE.txt))
+- [swift-asn1](https://github.com/apple/swift-asn1): Copyright 2022 The SwiftASN1 Project ([NOTICE](https://github.com/apple/swift-asn1/blob/1.7.3/NOTICE.txt))
+
+The full text of the licence: [apache.org/licenses/LICENSE-2.0](https://www.apache.org/licenses/LICENSE-2.0). The components are distributed under the licence "AS IS", without warranty.
 </details>

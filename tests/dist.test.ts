@@ -375,6 +375,18 @@ test('braining support says reminders follow the notes to every device', () => {
   assert.doesNotMatch(readPage('fi/braining/support'), /tallenna se siellä/);
 });
 
+// Apps#982: the model's source is named, the licences are listed, and no setting that does not exist is advised.
+test('braining pages name the model source, list the licences and describe sync as the app has it', () => {
+  for (const p of ['braining/privacy', 'fi/braining/privacy']) assert.match(readPage(p), /Hugging Face/, p);
+  for (const p of ['braining/support', 'fi/braining/support']) {
+    const page = readPage(p);
+    assert.match(page, /Apache/, `${p} licences`);
+    assert.match(page, /Copyright \(c\) 2024 argmax, inc\./, `${p} WhisperKit notice`);
+  }
+  assert.doesNotMatch(readPage('braining/support'), /In the settings, choose/);
+  assert.doesNotMatch(readPage('fi/braining/support'), /Valitse asetuksista/);
+});
+
 test('braining pages say the iPhone can transcribe by itself when turned on', () => {
   assert.match(text('braining/support'), /Does the iPhone transcribe by itself\?/);
   assert.match(text('fi/braining/support'), /Litteroiko iPhone itse\?/);
