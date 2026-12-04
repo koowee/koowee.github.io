@@ -25,7 +25,7 @@ Lataamo fetches the charger statuses when you open the app or pull the list down
 <details>
 <summary>Why is a price missing or different from the operator's app?</summary>
 
-Not every operator publishes its prices in the open data. The price shown is the one for paying without a membership; member prices in the operator's own app can be lower.
+Not every operator publishes its prices in the open data. The price shown is the one for paying without a membership; member prices in the operator's own app can be lower. If the price changes with the time of day, Lataamo shows the price that applies right now and says in the station details that the price varies. A fee that starts later is shown as “0,36 €/min 60 min jälkeen” (after 60 minutes).
 </details>
 
 <details>
@@ -43,7 +43,7 @@ Yes. Once the route is worked out, tap “Open in Google Maps” in the route de
 <details>
 <summary>Where does the battery level come from?</summary>
 
-If you sign in to Volvo or BMW / MINI, Lataamo reads the level and range from the car. Otherwise you enter the starting charge in the route details, and Lataamo estimates the use from the car model you pick (Asetukset → Auto). The sign-in needs your own developer credentials from the maker and is an optional extra. The [guide](/lataamo/guide/) explains how to get them. Remove them with “Poista tunnukset” (Remove credentials) in the car's settings.
+If you sign in to Volvo or BMW / MINI, Lataamo reads the level and range from the car. Otherwise you enter the starting charge in the route details, and Lataamo estimates the use from the car model you pick (Asetukset → Auto). For the ready-made car models, the battery size and charging power are the figures the makers publish, and the range is an estimate: 80 % of the WLTP figure. You can change the figures yourself. The sign-in needs your own developer credentials from the maker and is an optional extra. The [guide](/lataamo/guide/) explains how to get them. Remove them with “Poista tunnukset” (Remove credentials) in the car's settings.
 </details>
 
 <details>

@@ -404,6 +404,13 @@ test('lataamo is a closed beta: no page of it carries a TestFlight join link', (
   assert.match(readPage('fi/lataamo/support'), /suljetussa beta-testissä/);
 });
 
+test('lataamo support says which price is shown and where the car figures come from', () => {
+  assert.match(readPage('lataamo/support'), /price that applies right now/);
+  assert.match(readPage('fi/lataamo/support'), /tämän hetken hinnan/);
+  assert.match(readPage('lataamo/support'), /80 % of the WLTP/);
+  assert.match(readPage('fi/lataamo/support'), /80 % WLTP-lukemasta/);
+});
+
 test('lataamo pages credit the data source and say where the location goes', () => {
   assert.match(readPage('lataamo'), /Fintraffic \/ digitraffic\.fi, license CC 4\.0 BY/);
   assert.match(readPage('fi/lataamo'), /Fintraffic \/ digitraffic\.fi, lisenssi CC 4\.0 BY/);

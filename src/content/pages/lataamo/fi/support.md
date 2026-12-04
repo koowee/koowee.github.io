@@ -25,7 +25,7 @@ Lataamo hakee latureiden tilat, kun avaat sovelluksen tai vedät listaa alas, ja
 <details>
 <summary>Miksi hinta puuttuu tai on eri kuin operaattorin sovelluksessa?</summary>
 
-Kaikki operaattorit eivät julkaise hintojaan avoimessa datassa. Näytetty hinta on hinta ilman jäsenyyttä; operaattorin oman sovelluksen jäsenhinnat voivat olla edullisempia.
+Kaikki operaattorit eivät julkaise hintojaan avoimessa datassa. Näytetty hinta on hinta ilman jäsenyyttä; operaattorin oman sovelluksen jäsenhinnat voivat olla edullisempia. Jos hinta vaihtelee kellonajan mukaan, Lataamo näyttää tämän hetken hinnan ja kertoo aseman tiedoissa, että hinta vaihtelee. Myöhemmin alkava maksu näkyy muodossa ”0,36 €/min 60 min jälkeen”.
 </details>
 
 <details>
@@ -43,7 +43,7 @@ Voi. Kun reitti on laskettu, napauta reitin tiedoissa ”Avaa Google Mapsissa”
 <details>
 <summary>Mistä akun varaus tulee?</summary>
 
-Jos kirjaudut Volvoon tai BMW:hen / MINIin, Lataamo lukee varauksen ja toimintamatkan autosta. Muuten annat lähtövarauksen itse reitin tiedoissa, ja Lataamo arvioi kulutuksen valitsemasi automallin (Asetukset → Auto) mukaan. Kirjautuminen vaatii omat valmistajan kehittäjätunnukset, ja se on vapaaehtoinen lisäominaisuus. Tunnusten hankkiminen on neuvottu [ohjeessa](/fi/lataamo/guide/). Tunnukset poistetaan auton asetusten napilla ”Poista tunnukset”.
+Jos kirjaudut Volvoon tai BMW:hen / MINIin, Lataamo lukee varauksen ja toimintamatkan autosta. Muuten annat lähtövarauksen itse reitin tiedoissa, ja Lataamo arvioi kulutuksen valitsemasi automallin (Asetukset → Auto) mukaan. Valmiiden automallien akun koko ja latausteho ovat valmistajien ilmoittamia lukuja, ja toimintamatka on arvio: 80 % WLTP-lukemasta. Voit muuttaa lukuja itse. Kirjautuminen vaatii omat valmistajan kehittäjätunnukset, ja se on vapaaehtoinen lisäominaisuus. Tunnusten hankkiminen on neuvottu [ohjeessa](/fi/lataamo/guide/). Tunnukset poistetaan auton asetusten napilla ”Poista tunnukset”.
 </details>
 
 <details>
