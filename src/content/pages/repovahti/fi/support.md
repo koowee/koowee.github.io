@@ -41,7 +41,7 @@ Toiminnon saat pois samasta kytkimestä, jolloin tallennettu sijainti poistetaan
 <details>
 <summary>Miksi taivaskameran kuvaa ei näy?</summary>
 
-Sovellus näyttää taivaskameran kuvan vain, kun enintään 300 km:n päässä olevalla Ilmatieteen laitoksen kameralla on tuore kuva. Muuten kamerasta ei näy mitään. Kamerat ovat Kilpisjärvellä, Kevossa, Muoniossa ja Helsingissä, ja ne kuvaavat vain pimeällä. Joulukuussa 2026 tuoreita kuvia tulee vain Helsingin kamerasta: Lapin kolme kameraa eivät ole kuvanneet huhtikuun 2026 jälkeen. Jos ne palaavat käyttöön, niiden kuvat näkyvät sovelluksessa taas.
+Sovellus näyttää taivaskameran kuvan vain, kun lähimmällä, enintään 300 km:n päässä olevalla Ilmatieteen laitoksen kameralla on tuore kuva. Muuten kamerasta ei näy mitään. Kamerat ovat Kilpisjärvellä, Kevossa, Muoniossa ja Helsingissä, ja ne kuvaavat vain pimeällä. Joulukuussa 2026 tuoreita kuvia tulee vain Helsingin kamerasta: Lapin kolme kameraa eivät ole kuvanneet huhtikuun 2026 jälkeen. Jos ne palaavat käyttöön, niiden kuvat näkyvät sovelluksessa taas.
 </details>
 
 <details>

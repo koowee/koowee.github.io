@@ -86,7 +86,7 @@ The solar wind values come from NOAA's measurements between the Earth and the Su
 
 ### Sky camera
 
-When a Finnish Meteorological Institute all-sky camera within 300 km has a fresh image, at most an hour old, it is shown on the Right now card. If there is no fresh image, nothing is shown for the camera. A camera within 150 km is shown as a round thumbnail. A farther one is shown as a link, because its sky says less about the sky at your place. Tap to see the image full screen, and pinch or double-tap to zoom. The time the image was taken is read from the clock time the camera prints on it.
+When the nearest Finnish Meteorological Institute all-sky camera, within 300 km, has a fresh image, at most an hour old, it is shown on the Right now card. If there is no fresh image, nothing is shown for the camera. A camera within 150 km is shown as a round thumbnail. A farther one is shown as a link, because its sky says less about the sky at your place. Tap to see the image full screen, and pinch or double-tap to zoom. The time the image was taken is read from the clock time the camera prints on it.
 
 The cameras are in Kilpisjärvi, Kevo, Muonio and Helsinki, and they take images only when it is dark. In December 2026 only the Helsinki camera delivers fresh images: the three cameras in Lapland have not taken images since April 2026.
 
@@ -129,7 +129,7 @@ While you stay put, the forecast updates when a Repovahti widget updates (about 
 
 Within 30 km of one of your favourites, the alert comes only for the favourite, so you don't get the same alert twice. A location more than a day old gets no alerts. When you move more than 30 km, the new place may alert again the same evening. Turning the setting off deletes the saved location. The setting also turns off if you block Repovahti's notifications in the device's settings.
 
-**Check favourites now** fetches the favourites' forecast and schedules their notifications again. It also sends a test notification right away if a favourite's night reaches the alert threshold. No test notification is sent for a place the cloud forecast does not cover. If the advance alert time has already passed, the advance alert may also arrive right away.
+**Check favourites now** fetches the favourites' forecast and schedules their notifications again. It also sends a test notification right away if a favourite's night reaches the alert threshold. No test notification is sent for a place without a cloud or Kp forecast. If the advance alert time has already passed, the advance alert may also arrive right away.
 
 The Favourites tab says at the top if notifications are off in the app or in the device settings. Tap its button to fix it.
 

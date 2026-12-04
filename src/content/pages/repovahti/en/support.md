@@ -41,7 +41,7 @@ Turn the feature off with the same switch, and the saved location is deleted. Yo
 <details>
 <summary>Why is the sky camera image missing?</summary>
 
-The app shows a sky camera image only when a Finnish Meteorological Institute camera within 300 km has a fresh image. Otherwise nothing is shown for the camera. The cameras are in Kilpisjärvi, Kevo, Muonio and Helsinki, and they take images only when it is dark. In December 2026 only the Helsinki camera delivers fresh images: the three cameras in Lapland have not taken images since April 2026. If they come back, their images will show in the app again.
+The app shows a sky camera image only when the nearest Finnish Meteorological Institute camera, within 300 km, has a fresh image. Otherwise nothing is shown for the camera. The cameras are in Kilpisjärvi, Kevo, Muonio and Helsinki, and they take images only when it is dark. In December 2026 only the Helsinki camera delivers fresh images: the three cameras in Lapland have not taken images since April 2026. If they come back, their images will show in the app again.
 </details>
 
 <details>

@@ -86,7 +86,7 @@ Aurinkotuulen arvot tulevat NOAA:n mittauksista Maan ja Auringon välissä. Kun 
 
 ### Taivaskamera
 
-Kun enintään 300 km:n päässä olevalla Ilmatieteen laitoksen taivaskameralla on tuore, enintään tunnin vanha kuva, se näkyy Juuri nyt -kortilla. Jos tuoretta kuvaa ei ole, kamerasta ei näy mitään. Enintään 150 km:n päässä oleva kamera näkyy pyöreänä pikkukuvana. Kauempana oleva näkyy linkkinä, koska sen taivas kertoo paikan taivaasta vähemmän. Napauta, niin kuva aukeaa koko ruudulle, ja sitä voi suurentaa nipistämällä tai kaksoisnapautuksella. Kuvan ottoaika luetaan kameran kuvaan merkitsemästä kellonajasta.
+Kun lähimmällä, enintään 300 km:n päässä olevalla Ilmatieteen laitoksen taivaskameralla on tuore, enintään tunnin vanha kuva, se näkyy Juuri nyt -kortilla. Jos tuoretta kuvaa ei ole, kamerasta ei näy mitään. Enintään 150 km:n päässä oleva kamera näkyy pyöreänä pikkukuvana. Kauempana oleva näkyy linkkinä, koska sen taivas kertoo paikan taivaasta vähemmän. Napauta, niin kuva aukeaa koko ruudulle, ja sitä voi suurentaa nipistämällä tai kaksoisnapautuksella. Kuvan ottoaika luetaan kameran kuvaan merkitsemästä kellonajasta.
 
 Kamerat ovat Kilpisjärvellä, Kevossa, Muoniossa ja Helsingissä, ja ne kuvaavat vain pimeällä. Joulukuussa 2026 tuoreita kuvia tulee vain Helsingin kamerasta: Lapin kolme kameraa eivät ole kuvanneet huhtikuun 2026 jälkeen.
 
@@ -129,7 +129,7 @@ Kun olet paikallaan, ennuste päivittyy Repovahdin widgetin päivittyessä (noin
 
 Jos olet alle 30 km:n päässä jostain suosikistasi, ilmoitus tulee vain suosikista, ettei samaa ilmoitusta tule kahdesti. Yli vuorokauden vanhasta sijainnista ei ilmoiteta. Kun siirryt yli 30 km, uusi paikka voi ilmoittaa samana iltana uudelleen. Kun kytket toiminnon pois, tallennettu sijainti poistetaan. Toiminto kytkeytyy pois myös, jos estät Repovahdin ilmoitukset laitteen asetuksista.
 
-**Tarkista suosikit nyt** hakee suosikkien ennusteen ja ajastaa niiden ilmoitukset uudelleen. Lisäksi se lähettää testi-ilmoituksen heti, jos jonkin suosikin tämä yö saavuttaa ilmoitusrajan. Paikasta, jota pilviennuste ei kata, testi-ilmoitusta ei lähetetä. Jos ennakkoilmoituksen aika on jo ohi, myös ennakkoilmoitus voi tulla heti.
+**Tarkista suosikit nyt** hakee suosikkien ennusteen ja ajastaa niiden ilmoitukset uudelleen. Lisäksi se lähettää testi-ilmoituksen heti, jos jonkin suosikin tämä yö saavuttaa ilmoitusrajan. Paikasta, jolle ei ole pilvi- tai Kp-ennustetta, testi-ilmoitusta ei lähetetä. Jos ennakkoilmoituksen aika on jo ohi, myös ennakkoilmoitus voi tulla heti.
 
 Suosikit-välilehti kertoo ylhäällä, jos ilmoitukset ovat pois päältä sovelluksessa tai laitteen asetuksissa. Napauta sen painiketta, niin pääset korjaamaan asian.
 
