@@ -33,7 +33,7 @@ If you turn on the **Muistutukset Muistutukset-appiin** (Reminders through the R
 ## Third-party services
 
 - **Transcription** runs on your own device with WhisperKit. By default the Mac transcribes recordings. If you turn on transcription on the iPhone or iPad, the device transcribes its own recordings on the device, and the Mac transcribes the rest. Your recordings are not sent anywhere to be transcribed, and no third-party service sees them.
-- The first time it transcribes, the device downloads the speech model from **Hugging Face** (huggingface.co, the WhisperKit models). On an iPhone or iPad the model is about 627 MB and is downloaded over Wi-Fi only. On a Mac the model is about 1.5 GB. No recordings or notes are sent with that download. Hugging Face sees your device's IP address during the download, as any web service does, and its own privacy policy applies.
+- The first time it transcribes, the device downloads the speech model from **Hugging Face** (huggingface.co, the WhisperKit models). On an iPhone or iPad the model is about 627 MB and is downloaded over Wi-Fi only. On a Mac the model is about 1.6 GB. No recordings or notes are sent with that download. Hugging Face sees your device's IP address during the download, as any web service does, and its own privacy policy applies.
 - Each recording stores which device and speech model transcribed it.
 - **iCloud (CloudKit)** syncs the data between your devices. Apple's privacy policy applies to it.
 

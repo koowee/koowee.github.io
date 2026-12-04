@@ -33,7 +33,7 @@ Jos otat käyttöön asetuksen **Muistutukset Muistutukset-appiin**, Braining lu
 ## Ulkopuoliset palvelut
 
 - **Litterointi** tehdään omalla laitteellasi WhisperKitillä. Oletuksena Mac litteroi äänitteet. Jos otat litteroinnin käyttöön iPhonella tai iPadilla, laite litteroi omat äänitteensä laitteella ja Mac litteroi loput. Äänitteitäsi ei lähetetä minnekään litteroitavaksi, eikä mikään kolmannen osapuolen palvelu näe niitä.
-- Ensimmäisellä litterointikerralla laite lataa puhemallin **Hugging Face** -palvelusta (huggingface.co, WhisperKitin mallit). iPhonella ja iPadilla malli on noin 627 Mt, ja se ladataan vain Wi-Fi-yhteydellä. Macilla malli on noin 1,5 Gt. Latauksen mukana ei lähetetä äänitteitä eikä muistiinpanoja. Hugging Face näkee latauksessa laitteesi IP-osoitteen, kuten mikä tahansa verkkopalvelu, ja siihen sovelletaan Hugging Facen tietosuojakäytäntöä.
+- Ensimmäisellä litterointikerralla laite lataa puhemallin **Hugging Face** -palvelusta (huggingface.co, WhisperKitin mallit). iPhonella ja iPadilla malli on noin 627 Mt, ja se ladataan vain Wi-Fi-yhteydellä. Macilla malli on noin 1,6 Gt. Latauksen mukana ei lähetetä äänitteitä eikä muistiinpanoja. Hugging Face näkee latauksessa laitteesi IP-osoitteen, kuten mikä tahansa verkkopalvelu, ja siihen sovelletaan Hugging Facen tietosuojakäytäntöä.
 - Jokaiseen äänitteeseen tallentuu, mikä laite ja mikä puhemalli sen litteroi.
 - **iCloud (CloudKit)** synkronoi tiedot laitteidesi välillä. Siihen sovelletaan Applen tietosuojakäytäntöä.
 
