@@ -66,7 +66,7 @@ In the chart, the bars are the hourly estimate and the dashed line is the cloud 
 Four factors are computed for each hour, and the estimate is their product: activity, clear sky, darkness and moonlight.
 
 - **Activity** comes from NOAA's Kp forecast and how close the place is to the auroral oval. For the current and next hour it also uses the R-index of the nearest Finnish Meteorological Institute magnetometer, if one is within 300 km, and NOAA's real-time OVATION model. A southward solar wind Bz raises the Kp of these hours.
-- **Clear sky** is 100 % minus cloud cover from the Finnish Meteorological Institute's forecast, which reaches about 9 days ahead and covers roughly Finland, Scandinavia, the Baltic countries and nearby areas. Farther away 50 % cloud is assumed, so the estimate is at most about 48 % and no alerts are sent for the place. Cloud is counted by layer: the largest of low, middle and half of high cloud, at most the total, because thin high cloud hides less.
+- **Clear sky** is 100 % minus cloud cover from the Finnish Meteorological Institute's forecast, which reaches about 9 days ahead and covers roughly Finland, Scandinavia, the Baltic countries and nearby areas. Farther away 50 % cloud is assumed, so the estimate is at most about 48 % and no alerts are sent for the place. The estimate uses total cloud cover less half of the part that is high cloud only, because thin high cloud hides less. Low and middle cloud count in full.
 - **Darkness** comes from the Sun's elevation: it is fully dark when the Sun is more than 12 degrees below the horizon.
 - **Moonlight**: a bright moon hides a faint aurora. Moonlight is computed from the moon's phase and elevation, and it lowers the estimate by up to 30 %, most when activity is low.
 
