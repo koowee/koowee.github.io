@@ -59,9 +59,9 @@ iOS decides when widgets refresh, usually about every 15 minutes. Tap the round 
 </details>
 
 <details>
-<summary>How do I join the beta?</summary>
+<summary>Can I try Lataamo yet?</summary>
 
-Lataamo is in open beta before its App Store release. Install the free [TestFlight](https://apps.apple.com/app/testflight/id899247664) app from the App Store on your iPhone, then open the [beta link](https://testflight.apple.com/join/rGHTGfPe) on that iPhone. Updates to the test version arrive through TestFlight. To send feedback, take a screenshot in the app and choose Share Beta Feedback, or send an email to the address below.
+Lataamo is in a closed beta before its App Store release. The test version goes to invited testers through TestFlight, and there is no open link. If you are already a tester, updates arrive through TestFlight, and you can send feedback by taking a screenshot in the app and choosing Share Beta Feedback, or by email to the address below.
 </details>
 
 <details>
