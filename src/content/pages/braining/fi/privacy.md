@@ -1,7 +1,7 @@
 ---
 title: "Brainingin tietosuojaseloste"
 description: "Miten Braining käsittelee tietojasi: ei tilejä eikä Brainingin omia palvelimia, ja muistiinpanot ja äänitteet synkronoituvat oman iCloud-tilisi yksityisessä tietokannassa."
-lastUpdated: 2026-11-26
+lastUpdated: 2026-12-04
 ---
 ## Lyhyesti
 
@@ -9,9 +9,9 @@ Brainingissa ei ole tilejä eikä omia palvelimia. Muistiinpanosi ja äänittees
 
 ## Käsiteltävät tiedot
 
-- Äänitteet, jotka teet iPhonella tai Macilla. Laite pyytää mikrofonin käyttöoikeutta vain niiden äänittämiseen.
+- Äänitteet, jotka teet iPhonella, iPadilla tai Macilla. Laite pyytää mikrofonin käyttöoikeutta vain niiden äänittämiseen.
 - Muistiinpanosi: otsikko, teksti, litterointi, kategoria, tagit, määräpäivä ja muistutus.
-- Kuvat ja piirrokset, jotka lisäät muistiinpanoihin. Braining pienentää ne ja poistaa niistä sijainti- ja muut metatiedot ennen tallennusta. iPhone pyytää kameran käyttöoikeutta vain, kun otat kuvan muistiinpanoon, ja kuvakirjastostasi Braining saa vain ne kuvat, jotka valitset.
+- Kuvat ja piirrokset, jotka lisäät muistiinpanoihin. Braining pienentää ne ja poistaa niistä sijainti- ja muut metatiedot ennen tallennusta. iPhone pyytää kameran käyttöoikeutta vain, kun otat kuvan muistiinpanoon, ja kuvakirjastostasi Braining saa vain ne kuvat, jotka valitset. Jos tallennat muistiinpanon kuvan jakovalikosta Kuviin, iPhone pyytää luvan lisätä kuvan kuvakirjastoosi. Braining ei lue kuvakirjastoasi.
 - Kategorialuettelosi.
 
 Muistutukset käyttävät laitteesi ilmoituksia. Sovellus pyytää niihin luvan, kun tallennat ensimmäisen muistutuksen tai kun ensimmäinen muistutus tulee toiselta laitteeltasi.
@@ -33,7 +33,7 @@ Jos otat käyttöön asetuksen **Muistutukset Muistutukset-appiin**, Braining lu
 ## Ulkopuoliset palvelut
 
 - **Litterointi** tehdään omalla laitteellasi WhisperKitillä. Oletuksena Mac litteroi äänitteet. Jos otat litteroinnin käyttöön iPhonella tai iPadilla, laite litteroi omat äänitteensä laitteella ja Mac litteroi loput. Äänitteitäsi ei lähetetä minnekään litteroitavaksi, eikä mikään kolmannen osapuolen palvelu näe niitä.
-- Ensimmäisellä litterointikerralla laite lataa puhemallin internetistä (iPhonella ja iPadilla noin 627 Mt, vain Wi-Fi-yhteydellä). Latauksen mukana ei lähetetä äänitteitä eikä muistiinpanoja.
+- Ensimmäisellä litterointikerralla laite lataa puhemallin **Hugging Face** -palvelusta (huggingface.co, WhisperKitin mallit). iPhonella ja iPadilla malli on noin 627 Mt, ja se ladataan vain Wi-Fi-yhteydellä. Macilla malli on tätä suurempi. Latauksen mukana ei lähetetä äänitteitä eikä muistiinpanoja. Hugging Face näkee latauksessa laitteesi IP-osoitteen, kuten mikä tahansa verkkopalvelu, ja siihen sovelletaan Hugging Facen tietosuojakäytäntöä.
 - Jokaiseen äänitteeseen tallentuu, mikä laite ja mikä puhemalli sen litteroi.
 - **iCloud (CloudKit)** synkronoi tiedot laitteidesi välillä. Siihen sovelletaan Applen tietosuojakäytäntöä.
 
@@ -45,6 +45,6 @@ Brainingia ei ole suunnattu lapsille, eikä se tietoisesti kerää lasten tietoj
 
 ## Oikeutesi ja yhteystiedot
 
-Voit katsoa, muuttaa, viedä Markdown-tiedostoiksi ja poistaa tietojasi milloin tahansa sovelluksessa. Brainingin iCloud-tiedot voit poistaa myös iCloudin asetuksista. Sovelluksen poistaminen laitteelta poistaa sen paikallisen kopion. Tietosuojaa koskevat kysymykset: [valkama.app@gmail.com](mailto:valkama.app@gmail.com).
+Voit katsoa, muuttaa, viedä Markdown-tiedostoiksi ja poistaa muistiinpanojasi ja niiden kuvia milloin tahansa sovelluksessa. Äänitteet poistuvat itsestään yllä kuvatulla tavalla: litterointia odottava äänite säilyy iCloudissa, kunnes jokin laitteistasi on litteroinut sen, eikä sitä voi poistaa sovelluksessa yksitellen. Äänitteet, joissa ei ollut puhetta, ja epäonnistuneet voit poistaa Macin Äänijonosta. Kaikki Brainingin iCloud-tiedot, myös äänitteet, voit poistaa iCloudin asetuksista. Sovelluksen poistaminen laitteelta poistaa sen paikallisen kopion. Tietosuojaa koskevat kysymykset: [valkama.app@gmail.com](mailto:valkama.app@gmail.com).
 
 Jos tämä seloste muuttuu, uusi versio julkaistaan tällä sivulla uudella päivämäärällä.
