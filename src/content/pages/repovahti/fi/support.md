@@ -7,6 +7,7 @@ description: "Repovahdin käyttöönotto, vastauksia usein kysyttyihin kysymyksi
 1. Hae paikka, käytä nykyistä sijaintiasi tai valitse jokin ehdotetuista revontulipaikoista.
 2. Merkitse seurattavat paikat tähdellä. Suosikeista lähetetään ilmoitukset.
 3. Salli ilmoitukset, niin kuulet, kun yö näyttää hyvältä. Rajan voi muuttaa asetuksista.
+4. Lisää koti- tai lukitusnäytölle Repovahti-widget. Se pitää ennusteen ja ilmoitukset ajan tasalla, vaikka et avaisi sovellusta.
 
 ## Usein kysyttyä
 
@@ -19,13 +20,28 @@ Arvio yhdistää NOAA:n Kp-ennusteen sekä Ilmatieteen laitoksen ja NOAA:n reaal
 <details>
 <summary>Miksi en saanut ilmoitusta?</summary>
 
-Ilmoitus lähetetään vain suosikeista ja vain, kun yön paras tunti ylittää rajasi (oletuksena 50 %). Tarkista, että Repovahdin ilmoitukset on sallittu iOS:n asetuksissa. Suosikit-välilehti kertoo ylhäällä, jos ne ovat pois päältä.
+Ilmoitus tulee suosikeista ja, jos olet kytkenyt sen päälle, nykyisestä sijainnistasi, kun yön paras tunti saavuttaa ilmoitusrajasi (oletuksena 65 %). Jos ilmoitus jäi tulematta, syy on yleensä jokin näistä:
+
+- **Ilmoitukset on estetty.** Tarkista, että Repovahdin ilmoitukset on sallittu iOS:n asetuksissa. Suosikit-välilehti kertoo ylhäällä, jos ne ovat pois päältä.
+- **Ennuste ei ollut päivittynyt.** Repovahdilla ei ole palvelinta. Ilmoitukset lasketaan puhelimessasi aina, kun sovellus, iOS:n taustapäivitys tai Repovahdin widget päivittää ennusteen. iOS päättää, milloin taustapäivitys ajetaan, ja harvoin avatulle sovellukselle se antaa niitä vähän. Virransäästötilassa tai taustapäivityksen ollessa pois päältä niitä ei tule lainkaan. Varmimmin ilmoitukset toimivat, kun lisäät koti- tai lukitusnäytölle Repovahti-widgetin tai avaat sovelluksen iltapäivällä.
+- **Ennuste muuttui myöhään.** Äkillinen myrsky voi jäädä huomaamatta, jos ennuste ei ehdi päivittyä puhelimessasi.
+- **Paikka on pilviennusteen alueen ulkopuolella.** Ilmoituksia tulee vain paikoista, jotka Ilmatieteen laitoksen pilviennuste kattaa (suunnilleen Suomi, Skandinavia, Baltia ja lähialueet). Kauempana, esimerkiksi Islannissa, Skotlannissa tai Pohjois-Amerikassa, sovellus näyttää arvion mutta ei lähetä ilmoituksia.
+
+Asetuksissa näkyy, milloin suosikit tarkistettiin viimeksi. **Tarkista suosikit nyt** hakee ennusteen heti ja lähettää testi-ilmoituksen, jos jonkin suosikin tämä yö saavuttaa rajan.
+</details>
+
+<details>
+<summary>Miksi sovellus pyytää sijaintilupaa Aina?</summary>
+
+Vain jos kytket päälle **Asetukset → Ilmoita myös nykyisestä sijainnista**. Silloin iOS kertoo sovellukselle taustalla, kun olet siirtynyt selvästi, ja saat ilmoitukset siitä paikasta, jossa olet, vaikka et avaisi sovellusta. Sijaintia ei seurata jatkuvasti, ja laitteelle tallennetaan vain viimeisin sijainti. Pilviennustetta varten Ilmatieteen laitokselle lähtee sijainti noin kilometrin tarkkuudella. Ilman tätä toimintoa sovellus ei pyydä Aina-lupaa, ja paikkahaun **Oma sijainti** lukee sijainnin vain kerran.
+
+Toiminnon saat pois samasta kytkimestä, jolloin tallennettu sijainti poistetaan. Luvan voit muuttaa iOS:n asetuksista: **Asetukset → Tietosuoja ja suojaus → Sijaintipalvelut → Repovahti**. Jos valitset siellä Appia käytettäessä, paikka päivittyy vain, kun avaat sovelluksen.
 </details>
 
 <details>
 <summary>Miksi taivaskameran kuvaa ei näy?</summary>
 
-Kuva tulee lähimmästä Ilmatieteen laitoksen taivaskamerasta, Kilpisjärveltä, Kevosta, Muoniosta tai Helsingistä, 300 km:n säteeltä. Kauempana olevilla paikoilla kuvaa ei ole. Kun uusin kuva on yli tunnin vanha, sen tilalla näkyy lyhyt huomautus.
+Sovellus näyttää taivaskameran kuvan vain, kun lähimmällä, enintään 300 km:n päässä olevalla Ilmatieteen laitoksen kameralla on tuore kuva. Muuten kamerasta ei näy mitään. Kamerat ovat Kilpisjärvellä, Kevossa, Muoniossa ja Helsingissä, ja ne kuvaavat vain pimeällä. Joulukuussa 2026 tuoreita kuvia tulee vain Helsingin kamerasta: Lapin kolme kameraa eivät ole kuvanneet huhtikuun 2026 jälkeen. Jos ne palaavat käyttöön, niiden kuvat näkyvät sovelluksessa taas.
 </details>
 
 <details>

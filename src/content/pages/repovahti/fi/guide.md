@@ -41,11 +41,11 @@ Arvio on suuntaa antava, ei tilastollinen todennäköisyys eikä lupaus. Revontu
 
 ### Tänä yönä
 
-**Paras aika** on yön paras tunti. **Hyvä aika** tarkoittaa tunteja, joilla arvio on vähintään ilmoitusrajasi, sama aika kuin ilmoituksessa. Jos hyvä aika on vain se yksi paras tunti, kortilla näkyy vain se.
+**Paras aika** on yön paras tunti. Jos usealla tunnilla on sama arvio, parhaaksi valitaan lähinnä kello 23:a oleva, koska revontulet ovat todennäköisimmillään puolenyön tienoilla. **Hyvä aika** tarkoittaa tunteja, joilla arvio on vähintään ilmoitusrajasi, sama aika kuin ilmoituksessa. Jos hyvä aika on vain se yksi paras tunti, kortilla näkyy vain se.
 
 Tänä yönä -kortti vaihtuu seuraavaan yöhön klo 4 paikallista aikaa. Sen jälkeen kortilla näkyy vielä **Loppuyö**, jos yötä on jäljellä.
 
-Kun pilvet vievät selvästi tämän yön mahdollisuudesta, sovellus katsoo pilviennusteen 30 ja 60 km:n päästä kahdeksaan suuntaan. Jos jossain on selvästi paremmat mahdollisuudet, kortilla näkyy esimerkiksi *Selkeämpää 30 km pohjoiseen: 55 % klo 22–01*. Napauttamalla saat ajo-ohjeet Kartoissa. Haku toimii Pohjoismaissa, joita Ilmatieteen laitoksen ennuste kattaa.
+Kun pilvet vievät selvästi tämän yön mahdollisuudesta, sovellus katsoo pilviennusteen 30 ja 60 km:n päästä kahdeksaan suuntaan. Jos jossain on selvästi paremmat mahdollisuudet, vähintään 50 %, kortilla näkyy esimerkiksi *Selkeämpää 30 km pohjoiseen: 55 % klo 22–01*. Suunta ja etäisyys on mitattu linnuntietä. Napauta, niin paikka aukeaa Kartoissa. Sovellus ei tiedä, pääseekö paikkaan tietä pitkin, joten katso se kartasta itse. Haku toimii alueella, jonka Ilmatieteen laitoksen pilviennuste kattaa.
 
 ### Seuraavat yöt
 
@@ -66,7 +66,7 @@ Kaaviossa palkit ovat tunnin arvio ja katkoviiva pilvisyys. Vihreä katkoviiva o
 Jokaiselle tunnille lasketaan neljä tekijää, ja arvio on niiden tulo: aktiivisuus, selkeys, pimeys ja kuunvalo.
 
 - **Aktiivisuus** tulee NOAA:n Kp-ennusteesta ja siitä, kuinka lähellä revontulivyöhykettä paikka on. Kuluvalle ja seuraavalle tunnille mukaan tulevat myös lähimmän Ilmatieteen laitoksen magnetometrin R-luku, jos asema on alle 300 km päässä, ja NOAA:n reaaliaikainen OVATION-malli. Etelään kääntynyt aurinkotuulen Bz nostaa näiden tuntien Kp:tä.
-- **Selkeys** on 100 % miinus pilvisyys Ilmatieteen laitoksen ennusteesta, joka ulottuu noin 9 vuorokauden päähän ja kattaa Pohjoismaat ja lähialueet (kauempana pilvisyydeksi oletetaan 50 %). Pilvet lasketaan kerroksittain: suurin luvuista matala, keskikorkea ja puolet korkeasta, enintään kokonaispilvisyys, koska ohut yläpilvi haittaa vähemmän.
+- **Selkeys** on 100 % miinus pilvisyys Ilmatieteen laitoksen ennusteesta, joka ulottuu noin 9 vuorokauden päähän ja kattaa suunnilleen Suomen, Skandinavian, Baltian ja lähialueet. Kauempana pilvisyydeksi oletetaan 50 %, jolloin arvio on enintään noin 48 % eikä paikasta lähetetä ilmoituksia. Pilvet lasketaan kerroksittain: suurin luvuista matala, keskikorkea ja puolet korkeasta, enintään kokonaispilvisyys, koska ohut yläpilvi haittaa vähemmän.
 - **Pimeys** lasketaan Auringon korkeudesta: täysin pimeää on, kun Aurinko on yli 12 astetta horisontin alapuolella.
 - **Kuunvalo**: kirkas kuu peittää heikot revontulet. Kuunvalo lasketaan kuun vaiheesta ja korkeudesta, ja se laskee arviota enintään 30 %, eniten heikolla aktiivisuudella.
 
@@ -86,7 +86,9 @@ Aurinkotuulen arvot tulevat NOAA:n mittauksista Maan ja Auringon välissä. Kun 
 
 ### Taivaskamera
 
-Kuva tulee lähimmästä Ilmatieteen laitoksen taivaskamerasta, Kilpisjärveltä, Kevosta, Muoniosta tai Helsingistä, enintään 300 km:n päästä. Enintään 150 km:n päässä oleva kamera näkyy pyöreänä pikkukuvana. Kauempana oleva näkyy linkkinä, koska sen taivas kertoo paikan taivaasta vähemmän. Napauta, niin kuva aukeaa koko ruudulle, ja sitä voi suurentaa nipistämällä tai kaksoisnapautuksella. Kuvan ottoaika luetaan kameran kuvaan merkitsemästä kellonajasta. Kun kuva on yli tunnin vanha, sen tilalla näkyy pimeään aikaan huomautus, ja vuorokautta vanhempaa kuvaa ei näytetä lainkaan.
+Kun lähimmällä, enintään 300 km:n päässä olevalla Ilmatieteen laitoksen taivaskameralla on tuore, enintään tunnin vanha kuva, se näkyy Juuri nyt -kortilla. Jos tuoretta kuvaa ei ole, kamerasta ei näy mitään. Enintään 150 km:n päässä oleva kamera näkyy pyöreänä pikkukuvana. Kauempana oleva näkyy linkkinä, koska sen taivas kertoo paikan taivaasta vähemmän. Napauta, niin kuva aukeaa koko ruudulle, ja sitä voi suurentaa nipistämällä tai kaksoisnapautuksella. Kuvan ottoaika luetaan kameran kuvaan merkitsemästä kellonajasta.
+
+Kamerat ovat Kilpisjärvellä, Kevossa, Muoniossa ja Helsingissä, ja ne kuvaavat vain pimeällä. Joulukuussa 2026 tuoreita kuvia tulee vain Helsingin kamerasta: Lapin kolme kameraa eivät ole kuvanneet huhtikuun 2026 jälkeen.
 
 ## Avaruussää
 
@@ -106,14 +108,16 @@ Käyrät ovat 10 minuutin keskiarvoja samoista NOAA:n mittauksista kuin Juuri ny
 
 ## Ilmoitukset
 
-Ilmoitukset tulevat suosikeista, kun yön paras tunti saavuttaa ilmoitusrajan (oletuksena 50 %). Rajan voi vaihtaa kohdassa **Asetukset → Ilmoitusraja**.
+Ilmoitukset tulevat suosikeista, kun yön paras tunti saavuttaa ilmoitusrajan (oletuksena 65 %). Rajan voi vaihtaa kohdassa **Asetukset → Ilmoitusraja**.
 
 - **Ennakkoilmoitus** tulee valitsemaasi kellonaikaan (klo 12, 14, 16 tai 18).
 - **Muistutus** tulee 15 minuuttia ennen hyvän ajan alkua.
 
-Ilmoitukset ajastetaan aina, kun ennuste päivittyy, joten ne tulevat, vaikka sovellus ei olisi auki.
+Ilmoitukset lasketaan puhelimessasi. Ne ajastetaan aina, kun sovellus, iOS:n taustapäivitys tai Repovahdin widget päivittää ennusteen, joten ne tulevat, vaikka sovellus ei olisi auki. Palvelinta ei ole, joten ilmoitus voi jäädä tulematta, jos ennuste ei ole päivittynyt sinä päivänä tai se muuttuu myöhään illalla.
 
-iOS päättää, milloin sovellus saa päivittää taustalla. Jos ennuste muuttuu myöhään illalla, ilmoitus voi jäädä tulematta. Avaa sovellus, niin ilmoitukset ajastetaan uudelleen. Asetuksissa näkyy, milloin suosikit tarkistettiin viimeksi.
+iOS päättää, milloin sovellus saa päivittää taustalla. Varmimmin ilmoitukset toimivat, kun lisäät koti- tai lukitusnäytölle jonkin Repovahti-widgetin (se päivittyy noin puolen tunnin välein) tai avaat sovelluksen iltapäivällä. Kun avaat sovelluksen, ilmoitukset ajastetaan uudelleen. Asetuksissa näkyy, milloin suosikit tarkistettiin viimeksi.
+
+Ilmoituksia tulee vain paikoista, jotka Ilmatieteen laitoksen pilviennuste kattaa. Kauempana olevasta paikasta näet arvion, mutta ilmoituksia siitä ei lähetetä.
 
 ### Nykyinen sijainti
 
@@ -123,9 +127,9 @@ Toiminto vaatii sijaintiluvan **Aina**. Silloin iOS herättää sovelluksen, kun
 
 Kun olet paikallaan, ennuste päivittyy Repovahdin widgetin päivittyessä (noin puolen tunnin välein), iOS:n taustapäivityksessä tai kun avaat sovelluksen. Lisää koti- tai lukitusnäytölle jokin Repovahti-widget, niin ilmoitukset seuraavat illan ennustetta.
 
-Jos olet alle 30 km:n päässä jostain suosikistasi, ilmoitus tulee vain suosikista, ettei samaa ilmoitusta tule kahdesti. Yli vuorokauden vanhasta sijainnista ei ilmoiteta. Kun siirryt yli 30 km, uusi paikka voi ilmoittaa samana iltana uudelleen. Kun kytket toiminnon pois, tallennettu sijainti poistetaan.
+Jos olet alle 30 km:n päässä jostain suosikistasi, ilmoitus tulee vain suosikista, ettei samaa ilmoitusta tule kahdesti. Yli vuorokauden vanhasta sijainnista ei ilmoiteta. Kun siirryt yli 30 km, uusi paikka voi ilmoittaa samana iltana uudelleen. Kun kytket toiminnon pois, tallennettu sijainti poistetaan. Toiminto kytkeytyy pois myös, jos estät Repovahdin ilmoitukset laitteen asetuksista.
 
-**Tarkista suosikit nyt** hakee suosikkien ennusteen ja ajastaa niiden ilmoitukset uudelleen. Lisäksi se lähettää testi-ilmoituksen heti, jos jonkin suosikin tämä yö saavuttaa ilmoitusrajan. Jos ennakkoilmoituksen aika on jo ohi, myös ennakkoilmoitus voi tulla heti.
+**Tarkista suosikit nyt** hakee suosikkien ennusteen ja ajastaa niiden ilmoitukset uudelleen. Lisäksi se lähettää testi-ilmoituksen heti, jos jonkin suosikin tämä yö saavuttaa ilmoitusrajan. Paikasta, jolle ei ole pilvi- tai Kp-ennustetta, testi-ilmoitusta ei lähetetä. Jos ennakkoilmoituksen aika on jo ohi, myös ennakkoilmoitus voi tulla heti.
 
 Suosikit-välilehti kertoo ylhäällä, jos ilmoitukset ovat pois päältä sovelluksessa tai laitteen asetuksissa. Napauta sen painiketta, niin pääset korjaamaan asian.
 
