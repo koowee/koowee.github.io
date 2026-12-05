@@ -24,7 +24,7 @@ The forecast refreshes every 15 minutes while the screen is open. Pull down to r
 
 ### Guide
 
-The **Guide** tab has short articles about the aurora, the solar wind, watching, taking photos with a phone and dressing for the cold. The same texts are at the end of this page under [Aurora guide](#aurora-guide).
+The **Guide** tab has short articles about the aurora, the solar wind, substorms, watching, taking photos with a phone and dressing for the cold. The same texts are at the end of this page under [Aurora guide](#aurora-guide).
 
 ## Reading the estimate
 
@@ -248,6 +248,28 @@ Bt is the total strength of the field. Bz can turn south at most as far as Bt, s
 When Bz has turned south and stays there, go out or keep the app open. The Right now card tells when the measured wind reaches the Earth.
 
 **Remember:** A southward Bz is the best short-term warning. One moment is not enough; Bz has to stay south.
+
+### Substorms and their signs
+
+The aurora does not shine evenly. The brightest displays are substorms: energy stored in the Earth's magnetic field is released at once, and a quiet arc turns into fast-moving aurora within minutes. Several substorms can come during one night.
+
+#### Loading
+
+When Bz turns south, energy starts to build up. The sky often shows a quiet, even arc that drifts slowly south. This phase usually lasts from half an hour to a couple of hours, and it is shorter when the solar wind is strong. This is a good time to go out.
+
+#### Breakup
+
+Just before the breakup the arc brightens, and bright spots like a string of beads can appear in it. When you see them, keep your eyes on the sky: within minutes the arc breaks up and the aurora spreads quickly across the sky. In southern Finland the beads can look like pillars on the northern horizon.
+
+#### The display and after
+
+The brightest phase usually lasts 15–30 minutes. After it the aurora dims and can pulsate in patches for an hour or more. If Bz stays south, the next substorm can break out a few hours later, so don't head home right away.
+
+#### What the app shows
+
+The moment of the breakup cannot be predicted. A Bz that stays south tells that loading is under way, and a sudden rise in the R-index tells that a substorm has already started near the closest station.
+
+**Remember:** A quiet arc drifting south tells that a display may be coming. Beads in the arc: the breakup is minutes away.
 
 ### When and where to look
 
