@@ -43,7 +43,7 @@ Yes. Once the route is worked out, tap “Open in Google Maps” in the route de
 <details>
 <summary>Where does the battery level come from?</summary>
 
-If you sign in to Volvo or BMW / MINI, Lataamo reads the level and range from the car. Otherwise you enter the starting charge in the route details, and Lataamo estimates the use from the car model you pick (Asetukset → Auto). For the ready-made car models, the battery size and charging power are the figures the makers publish, and the range is an estimate: 80 % of the WLTP figure. You can change the figures yourself. The sign-in needs your own developer credentials from the maker and is an optional extra. The [guide](/lataamo/guide/) explains how to get them. Remove them with “Poista tunnukset” (Remove credentials) in the car's settings.
+If you sign in to Volvo or BMW / MINI, Lataamo reads the level and range from the car. Otherwise you enter the starting charge in the route details, and Lataamo estimates the use from the car model you pick (Asetukset → Auto). For the ready-made car models, the battery size and charging power are the figures the makers publish, and the range is an estimate: 75 % of the WLTP figure. You can change the figures yourself. The sign-in needs your own developer credentials from the maker and is an optional extra. The [guide](/lataamo/guide/) explains how to get them. Remove them with “Poista tunnukset” (Remove credentials) in the car's settings.
 </details>
 
 <details>
