@@ -411,16 +411,25 @@ test('lataamo support says which price is shown and where the car figures come f
   assert.match(readPage('fi/lataamo/support'), /75 % WLTP-lukemasta/);
 });
 
-test('lataamo support says the winter estimate is on from October to April', () => {
-  assert.match(readPage('lataamo/support'), /From October to April Lataamo takes 20 % off/);
-  assert.match(readPage('fi/lataamo/support'), /Loka–huhtikuussa Lataamo vähentää toimintamatkasta 20 %/);
+test('lataamo support says the range goes down by the weather on the route, with the winter fallback', () => {
+  assert.match(readPage('lataamo/support'), /1 % for every degree/);
+  assert.match(readPage('fi/lataamo/support'), /1 % jokaista astetta/);
+  assert.match(readPage('lataamo/support'), /from October to April/);
+  assert.match(readPage('fi/lataamo/support'), /loka–huhtikuussa/);
+});
+
+test('lataamo privacy names the Finnish Meteorological Institute forecast request', () => {
+  assert.match(readPage('lataamo/privacy'), /Finnish Meteorological Institute/);
+  assert.match(readPage('fi/lataamo/privacy'), /Ilmatieteen laito/);
 });
 
 test('lataamo pages credit the data source and say where the location goes', () => {
   assert.match(readPage('lataamo'), /Fintraffic \/ digitraffic\.fi, license CC 4\.0 BY/);
   assert.match(readPage('fi/lataamo'), /Fintraffic \/ digitraffic\.fi, lisenssi CC 4\.0 BY/);
-  assert.match(readPage('lataamo/privacy'), /only leaves the phone to Apple(’|')s map services/);
-  assert.match(readPage('fi/lataamo/privacy'), /lähtee puhelimesta vain Applen karttapalveluun/);
+  assert.match(readPage('lataamo/privacy'), /leave the phone only for Apple(’|')s map services/);
+  assert.match(readPage('lataamo/privacy'), /The Institute gets three points of the route at about one kilometre(’|')s precision and the hours you are expected to be there/);
+  assert.match(readPage('fi/lataamo/privacy'), /lähtevät puhelimesta vain Applen karttapalveluun/);
+  assert.match(readPage('fi/lataamo/privacy'), /Ilmatieteen laitokselle lähtevät reitin kolme pistettä noin kilometrin tarkkuudella ja tunnit, joina olet niissä/);
   for (const p of ['lataamo/privacy', 'fi/lataamo/privacy']) assert.match(readPage(p), /Volvo ID/, p);
   for (const p of ['lataamo/privacy', 'fi/lataamo/privacy', 'lataamo/support', 'fi/lataamo/support']) {
     assert.match(readPage(p), /Google Maps/, p);
