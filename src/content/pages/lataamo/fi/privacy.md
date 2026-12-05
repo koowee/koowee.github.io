@@ -1,11 +1,11 @@
 ---
 title: "Lataamon tietosuojaseloste"
 description: "Miten Lataamo käsittelee tietojasi: ei tilejä, ei Lataamon omia palvelimia, ei mainoksia eikä seurantaa."
-lastUpdated: 2026-11-28
+lastUpdated: 2026-12-05
 ---
 ## Lyhyesti
 
-Lataamossa ei ole tilejä eikä omia palvelimia. Se käyttää sijaintiasi iPhonessa latureiden järjestämiseen etäisyyden mukaan. Sijainti lähtee puhelimesta vain Applen karttapalveluun, kun sovellus laskee ajomatkoja tai reittiä tai hakee paikkoja, ja Google Mapsiin vain, jos itse navigoit sillä. Emme näe tietojasi.
+Lataamossa ei ole tilejä eikä omia palvelimia. Se käyttää sijaintiasi iPhonessa latureiden järjestämiseen etäisyyden mukaan. Sijainti ja reitin pisteet lähtevät puhelimesta vain Applen karttapalveluun, kun sovellus laskee ajomatkoja tai reittiä tai hakee paikkoja, ja Ilmatieteen laitokselle sääennustetta varten, kun Talviarvio on Sään mukaan. Silloin reitin kolme pistettä lähtevät noin kilometrin tarkkuudella. Google Mapsiin tietoja menee vain, jos itse navigoit sillä. Emme näe tietojasi.
 
 ## Käsiteltävät tiedot
 
@@ -22,6 +22,7 @@ Kaikki pysyy iPhonessasi. Widget ja Siri lukevat samoja tietoja puhelimen sisäl
 ## Ulkopuoliset palvelut
 
 - **Digitraffic** (Fintraffic) tarjoaa avoimen latausdatan. Sovellus lataa samat julkiset listat jokaiselle käyttäjälle, eikä pyynnöissä ole sijaintia tai muita tietoja sinusta. Kuten missä tahansa internetpyynnössä, Fintrafficin palvelimet näkevät IP-osoitteesi. Siihen sovelletaan Fintrafficin tietosuojakäytäntöä.
+- **Ilmatieteen laitos** (avoin data, lisenssi CC BY 4.0) antaa sääennusteen. Kun Talviarvio on Sään mukaan eikä auton omaa toimintamatkaa ole käytössä, sovellus hakee ennusteen reitin kolmelle pisteelle: lähtöpaikalle, reitin keskikohdalle ja määränpäälle. Pisteet pyöristetään noin kilometrin tarkkuuteen (kaksi desimaalia). Pyynnössä ei ole tiliä, avainta eikä tunnistetta. Kuten missä tahansa internetpyynnössä, Ilmatieteen laitoksen palvelimet näkevät IP-osoitteesi. Siihen sovelletaan Ilmatieteen laitoksen tietosuojakäytäntöä.
 - **Applen karttapalvelut** (MapKit) laskevat ajomatkat latureille, matkan reitin ja taukopaikkojen kahvilat ja ravintolat sekä hakevat kirjoittamasi paikan tai kartalta valitsemasi paikan osoitteen. Näissä pyynnöissä Applelle lähtevät reitin alku- ja loppupiste, hakusana ja sijainnin lähialue tai kartalta valitun kohdan sijainti. Apple Kartat avautuu myös, kun pyydät reittiohjeet. Niihin sovelletaan Applen tietosuojakäytäntöä.
 - **Google Maps** (vapaaehtoinen): jos valitset asetuksista navigointisovellukseksi Google Mapsin, Navigoi-napit ja Siri avaavat reittiohjeet asemalle Google Mapsissa. Kun napautat reitillä ”Avaa Google Mapsissa”, reitin kohde ja latauspaikat (ja kirjoittamasi lähtöpaikka) avautuvat Google Mapsissa. Lataamo ei lähetä Googlelle mitään muuten. Google Mapsiin sovelletaan Googlen tietosuojakäytäntöä.
 - **Volvo Cars** (vapaaehtoinen): jos kirjaudut Volvo ID:llä, sovellus hakee auton akun tiedot suoraan Volvon rajapinnasta. Kirjautuminen palaa sovellukseen tämän sivuston kautta (koowee.github.io/lataamo/volvo), joka vain ohjaa sen eteenpäin eikä tallenna mitään. Volvon tietosuojakäytäntö koskee Volvo ID:tä ja auton tietoja. Voit kirjautua ulos Lataamon Volvo-asetuksista.

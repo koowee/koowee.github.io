@@ -1,11 +1,11 @@
 ---
 title: "Lataamo privacy policy"
 description: "How Lataamo handles your data: no accounts, no Lataamo servers, no ads and no tracking."
-lastUpdated: 2026-11-28
+lastUpdated: 2026-12-05
 ---
 ## Summary
 
-Lataamo has no accounts and no servers of its own. It uses your location on your iPhone to sort the chargers by distance. Your location only leaves the phone to Apple's map services, when the app works out driving distances or a route or searches for a place, and to Google Maps only if you navigate with it yourself. We never see your data.
+Lataamo has no accounts and no servers of its own. It uses your location on your iPhone to sort the chargers by distance. Your location and the points of a route only leave the phone to Apple's map services, when the app works out driving distances or a route or searches for a place, and to the Finnish Meteorological Institute for a weather forecast, when the winter estimate is set to “Sään mukaan”. Then three points of the route go, at about one kilometre's precision. Data goes to Google Maps only if you navigate with it yourself. We never see your data.
 
 ## Data the app handles
 
@@ -22,6 +22,7 @@ Everything stays on your iPhone. The widget and Siri read the same data inside t
 ## Third-party services
 
 - **Digitraffic** (Fintraffic) provides the open charger data. The app downloads the same public lists for every user, and the requests contain no location or other information about you. As with any internet request, Fintraffic's servers see your IP address. Fintraffic's privacy policy applies to it.
+- **Finnish Meteorological Institute** (Ilmatieteen laitos, open data, licence CC BY 4.0) provides the weather forecast. When the winter estimate is set to “Sään mukaan” and the car's own range is not in use, the app asks for the forecast at three points of the route: the start, the midpoint and the destination. The points are rounded to about one kilometre (two decimals). The request contains no account, key or identifier. As with any internet request, the Institute's servers see your IP address. The Institute's privacy policy applies to it.
 - **Apple's map services** (MapKit) work out driving distances to chargers, the trip's route and the cafés and restaurants at break stops, and look up a place you type or the address of a place you pick on the map. These requests send Apple the route's start and end points, the search text and the area near you, or the point picked on the map. Apple Maps also opens when you ask for directions. Apple's privacy policy applies to them.
 - **Google Maps** (optional): if you choose Google Maps as the navigation app in the settings, the Navigate buttons and Siri open directions to the charger in Google Maps. When you tap “Open in Google Maps” on a route, its destination and charging stops (and a start you typed) open in Google Maps. Lataamo sends Google nothing otherwise. Google's privacy policy applies to Google Maps.
 - **Volvo Cars** (optional): if you sign in with Volvo ID, the app reads your car's battery data straight from Volvo's API. The sign-in returns to the app through this site (koowee.github.io/lataamo/volvo), which only passes it on and stores nothing. Volvo's privacy policy applies to Volvo ID and your car's data. You can sign out in Lataamo's Volvo settings.
