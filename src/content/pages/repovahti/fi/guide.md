@@ -66,7 +66,7 @@ Kaaviossa palkit ovat tunnin arvio ja katkoviiva pilvisyys. Vihreä katkoviiva o
 Jokaiselle tunnille lasketaan neljä tekijää, ja arvio on niiden tulo: aktiivisuus, selkeys, pimeys ja kuunvalo.
 
 - **Aktiivisuus** tulee NOAA:n Kp-ennusteesta ja siitä, kuinka lähellä revontulivyöhykettä paikka on. Kuluvalle ja seuraavalle tunnille mukaan tulevat myös lähimmän Ilmatieteen laitoksen magnetometrin R-luku, jos asema on alle 300 km päässä, ja NOAA:n reaaliaikainen OVATION-malli. Etelään kääntynyt aurinkotuulen Bz nostaa näiden tuntien Kp:tä.
-- **Selkeys** on 100 % miinus pilvisyys Ilmatieteen laitoksen ennusteesta, joka ulottuu noin 9 vuorokauden päähän ja kattaa suunnilleen Suomen, Skandinavian, Baltian ja lähialueet. Kauempana pilvisyydeksi oletetaan 50 %, jolloin arvio on enintään noin 48 % eikä paikasta lähetetä ilmoituksia. Pilvet lasketaan kerroksittain: suurin luvuista matala, keskikorkea ja puolet korkeasta, enintään kokonaispilvisyys, koska ohut yläpilvi haittaa vähemmän.
+- **Selkeys** on 100 % miinus pilvisyys Ilmatieteen laitoksen ennusteesta, joka ulottuu noin 9 vuorokauden päähän ja kattaa suunnilleen Suomen, Skandinavian, Baltian ja lähialueet. Kauempana pilvisyydeksi oletetaan 50 %, jolloin arvio on enintään noin 48 % eikä paikasta lähetetä ilmoituksia. Laskennassa käytetään kokonaispilvisyyttä, josta vähennetään puolet pelkän yläpilven osuudesta, koska ohut yläpilvi haittaa vähemmän. Matala ja keskikorkea pilvi lasketaan kokonaan.
 - **Pimeys** lasketaan Auringon korkeudesta: täysin pimeää on, kun Aurinko on yli 12 astetta horisontin alapuolella.
 - **Kuunvalo**: kirkas kuu peittää heikot revontulet. Kuunvalo lasketaan kuun vaiheesta ja korkeudesta, ja se laskee arviota enintään 30 %, eniten heikolla aktiivisuudella.
 
