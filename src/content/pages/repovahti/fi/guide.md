@@ -24,7 +24,7 @@ Ennuste päivittyy 15 minuutin välein, kun näkymä on auki. Vedä alas, niin s
 
 ### Opas
 
-**Opas**-välilehdellä on lyhyitä artikkeleita revontulista, aurinkotuulesta, katselusta, kuvaamisesta puhelimella ja pukeutumisesta pakkasessa. Samat tekstit ovat tämän sivun lopussa kohdassa [Revontuliopas](#revontuliopas).
+**Opas**-välilehdellä on lyhyitä artikkeleita revontulista, aurinkotuulesta, alimyrskyistä, katselusta, kuvaamisesta puhelimella ja pukeutumisesta pakkasessa. Samat tekstit ovat tämän sivun lopussa kohdassa [Revontuliopas](#revontuliopas).
 
 ## Arvion lukeminen
 
@@ -248,6 +248,28 @@ Bt on kentän kokonaisvoimakkuus. Bz voi kääntyä etelään enintään Bt:n ve
 Kun Bz on kääntynyt etelään ja pysynyt siellä, kannattaa mennä ulos tai pitää sovellus auki. Juuri nyt -kortti kertoo, milloin mitattu tuuli on Maan kohdalla.
 
 **Muista:** Etelään kääntynyt Bz on paras pikavaroitus. Yksi hetki ei riitä, Bz:n pitää pysyä etelässä.
+
+### Alimyrsky ja sen merkit
+
+Revontulet eivät loista tasaisesti. Kirkkaimmat näytökset ovat alimyrskyjä: Maan magneettikenttään kertynyt energia purkautuu kerralla, ja rauhallinen kaari muuttuu muutamassa minuutissa nopeasti liikkuviksi revontuliksi. Saman yön aikana alimyrskyjä voi tulla useita.
+
+#### Lataus
+
+Kun Bz kääntyy etelään, energiaa alkaa kertyä. Taivaalla näkyy usein rauhallinen, tasainen kaari, joka siirtyy hitaasti etelää kohti. Vaihe kestää tavallisesti puolesta tunnista pariin tuntiin, ja voimakkaalla aurinkotuulella se on lyhyempi. Tämä on hyvä hetki lähteä ulos.
+
+#### Puhkeaminen
+
+Juuri ennen puhkeamista kaari kirkastuu, ja siihen voi ilmestyä helminauhan näköisiä kirkkaita kohtia. Kun näet ne, pidä katse taivaalla: muutamassa minuutissa kaari hajoaa ja revontulet leviävät nopeasti yli taivaan. Etelä-Suomessa helmet voivat näkyä pohjoisella taivaanrannalla pylväinä.
+
+#### Näytös ja sen jälkeen
+
+Kirkkain vaihe kestää tavallisesti 15–30 minuuttia. Sen jälkeen revontulet himmenevät ja voivat sykkiä laikkuina vielä tunnin tai pidempään. Jos Bz pysyy etelässä, seuraava alimyrsky voi puhjeta muutaman tunnin kuluttua, joten älä lähde heti kotiin.
+
+#### Mitä sovellus näyttää
+
+Puhkeamisen hetkeä ei voi ennustaa. Etelässä pysyvä Bz kertoo, että lataus on käynnissä, ja R-luvun äkillinen nousu kertoo, että alimyrsky on jo alkanut lähimmän aseman kohdalla.
+
+**Muista:** Etelää kohti siirtyvä rauhallinen kaari kertoo, että näytös voi olla tulossa. Helmet kaaressa: puhkeaminen on minuuttien päässä.
 
 ### Milloin ja mihin katsoa
 
