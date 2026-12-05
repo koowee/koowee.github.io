@@ -426,10 +426,10 @@ test('lataamo privacy names the Finnish Meteorological Institute forecast reques
 test('lataamo pages credit the data source and say where the location goes', () => {
   assert.match(readPage('lataamo'), /Fintraffic \/ digitraffic\.fi, license CC 4\.0 BY/);
   assert.match(readPage('fi/lataamo'), /Fintraffic \/ digitraffic\.fi, lisenssi CC 4\.0 BY/);
-  assert.match(readPage('lataamo/privacy'), /only leave the phone to Apple(’|')s map services/);
-  assert.match(readPage('lataamo/privacy'), /Finnish Meteorological Institute for a weather forecast/);
+  assert.match(readPage('lataamo/privacy'), /leave the phone only for Apple(’|')s map services/);
+  assert.match(readPage('lataamo/privacy'), /The Institute gets three points of the route at about one kilometre/);
   assert.match(readPage('fi/lataamo/privacy'), /lähtevät puhelimesta vain Applen karttapalveluun/);
-  assert.match(readPage('fi/lataamo/privacy'), /Ilmatieteen laitokselle sääennustetta varten/);
+  assert.match(readPage('fi/lataamo/privacy'), /Ilmatieteen laitokselle lähtee reitin kolme pistettä noin kilometrin tarkkuudella/);
   for (const p of ['lataamo/privacy', 'fi/lataamo/privacy']) assert.match(readPage(p), /Volvo ID/, p);
   for (const p of ['lataamo/privacy', 'fi/lataamo/privacy', 'lataamo/support', 'fi/lataamo/support']) {
     assert.match(readPage(p), /Google Maps/, p);

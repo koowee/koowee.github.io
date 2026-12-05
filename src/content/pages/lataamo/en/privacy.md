@@ -5,7 +5,7 @@ lastUpdated: 2026-12-05
 ---
 ## Summary
 
-Lataamo has no accounts and no servers of its own. It uses your location on your iPhone to sort the chargers by distance. Your location and the points of a route only leave the phone to Apple's map services, when the app works out driving distances or a route or searches for a place, and to the Finnish Meteorological Institute for a weather forecast, when the winter estimate is set to “Sään mukaan”. Then three points of the route go, at about one kilometre's precision. Data goes to Google Maps only if you navigate with it yourself. We never see your data.
+Lataamo has no accounts and no servers of its own. It uses your location on your iPhone to sort the chargers by distance. Your location and the points of a route leave the phone only for Apple's map services, when the app works out driving distances or a route or searches for a place, and for the Finnish Meteorological Institute, when the app reads the weather forecast for a route (the winter estimate is set to “Sään mukaan”, by the weather). The Institute gets three points of the route at about one kilometre's precision. Data goes to Google Maps only if you navigate with it yourself. We never see your data.
 
 ## Data the app handles
 

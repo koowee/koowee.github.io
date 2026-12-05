@@ -5,7 +5,7 @@ lastUpdated: 2026-12-05
 ---
 ## Lyhyesti
 
-Lataamossa ei ole tilejä eikä omia palvelimia. Se käyttää sijaintiasi iPhonessa latureiden järjestämiseen etäisyyden mukaan. Sijainti ja reitin pisteet lähtevät puhelimesta vain Applen karttapalveluun, kun sovellus laskee ajomatkoja tai reittiä tai hakee paikkoja, ja Ilmatieteen laitokselle sääennustetta varten, kun Talviarvio on Sään mukaan. Silloin reitin kolme pistettä lähtevät noin kilometrin tarkkuudella. Google Mapsiin tietoja menee vain, jos itse navigoit sillä. Emme näe tietojasi.
+Lataamossa ei ole tilejä eikä omia palvelimia. Se käyttää sijaintiasi iPhonessa latureiden järjestämiseen etäisyyden mukaan. Sijainti ja reitin pisteet lähtevät puhelimesta vain Applen karttapalveluun, kun sovellus laskee ajomatkoja tai reittiä tai hakee paikkoja, ja Ilmatieteen laitokselle, kun sovellus hakee reitin sääennusteen (Talviarvio on Sään mukaan). Ilmatieteen laitokselle lähtee reitin kolme pistettä noin kilometrin tarkkuudella. Google Mapsiin tietoja menee vain, jos itse navigoit sillä. Emme näe tietojasi.
 
 ## Käsiteltävät tiedot
 
