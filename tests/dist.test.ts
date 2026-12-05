@@ -411,6 +411,11 @@ test('lataamo support says which price is shown and where the car figures come f
   assert.match(readPage('fi/lataamo/support'), /75 % WLTP-lukemasta/);
 });
 
+test('lataamo support says the winter estimate is on from October to April', () => {
+  assert.match(readPage('lataamo/support'), /From October to April Lataamo takes 20 % off/);
+  assert.match(readPage('fi/lataamo/support'), /Loka–huhtikuussa Lataamo vähentää toimintamatkasta 20 %/);
+});
+
 test('lataamo pages credit the data source and say where the location goes', () => {
   assert.match(readPage('lataamo'), /Fintraffic \/ digitraffic\.fi, license CC 4\.0 BY/);
   assert.match(readPage('fi/lataamo'), /Fintraffic \/ digitraffic\.fi, lisenssi CC 4\.0 BY/);

@@ -43,7 +43,7 @@ Voi. Kun reitti on laskettu, napauta reitin tiedoissa ”Avaa Google Mapsissa”
 <details>
 <summary>Mistä akun varaus tulee?</summary>
 
-Jos kirjaudut Volvoon tai BMW:hen / MINIin, Lataamo lukee varauksen ja toimintamatkan autosta. Muuten annat lähtövarauksen itse reitin tiedoissa, ja Lataamo arvioi kulutuksen valitsemasi automallin (Asetukset → Auto) mukaan. Valmiiden automallien akun koko ja latausteho ovat valmistajien ilmoittamia lukuja, ja toimintamatka on arvio: 75 % WLTP-lukemasta. Voit muuttaa lukuja itse. Kirjautuminen vaatii omat valmistajan kehittäjätunnukset, ja se on vapaaehtoinen lisäominaisuus. Tunnusten hankkiminen on neuvottu [ohjeessa](/fi/lataamo/guide/). Tunnukset poistetaan auton asetusten napilla ”Poista tunnukset”.
+Jos kirjaudut Volvoon tai BMW:hen / MINIin, Lataamo lukee varauksen ja toimintamatkan autosta. Muuten annat lähtövarauksen itse reitin tiedoissa, ja Lataamo arvioi kulutuksen valitsemasi automallin (Asetukset → Auto) mukaan. Valmiiden automallien akun koko ja latausteho ovat valmistajien ilmoittamia lukuja, ja toimintamatka on arvio: 75 % WLTP-lukemasta. Loka–huhtikuussa Lataamo vähentää toimintamatkasta 20 % kylmän kelin takia (Asetukset → Auto → Talviarvio). Voit muuttaa lukuja ja talviarviota itse. Kirjautuminen vaatii omat valmistajan kehittäjätunnukset, ja se on vapaaehtoinen lisäominaisuus. Tunnusten hankkiminen on neuvottu [ohjeessa](/fi/lataamo/guide/). Tunnukset poistetaan auton asetusten napilla ”Poista tunnukset”.
 </details>
 
 <details>
