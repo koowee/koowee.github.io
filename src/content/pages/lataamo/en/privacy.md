@@ -5,11 +5,11 @@ lastUpdated: 2026-12-05
 ---
 ## Summary
 
-Lataamo has no accounts and no servers of its own. It uses your location on your iPhone to sort the chargers by distance. Your location and the points of a route leave the phone only for Apple's map services, when the app works out driving distances or a route or searches for a place, and for the Finnish Meteorological Institute, when the app reads the weather forecast for a route (the winter estimate is set to “Sään mukaan”, by the weather). The Institute gets three points of the route at about one kilometre's precision. Data goes to Google Maps only if you navigate with it yourself. We never see your data.
+Lataamo has no accounts and no servers of its own. It uses your location on your iPhone to sort the chargers by distance. Your location and the points of a route leave the phone only for Apple's map services, when the app works out driving distances or a route or searches for a place, and for the Finnish Meteorological Institute, when the app reads the weather forecast for a route (the winter estimate, Talviarvio, is set to “Sään mukaan”, meaning by the weather, and the car's own range is not in use). The Institute gets three points of the route at about one kilometre's precision. Data goes to Google Maps only if you navigate with it yourself. We never see your data.
 
 ## Data the app handles
 
-- Your location, while you use the app, if you allow it. It is used to find the nearest chargers and work out driving distances.
+- Your location, while you use the app, if you allow it. It is used to find the nearest chargers, to work out driving distances and routes, and to read the weather forecast for a route.
 - Your settings, such as the connector types you use, the battery size, your break preferences and your saved destinations.
 - If you sign in to Volvo: your own Volvo API keys, the sign-in tokens and your car's vehicle identification number (VIN), kept in the iPhone's keychain, and your car's battery level and range.
 - If you sign in to BMW or MINI: your own CarData Client ID, the sign-in tokens, your car's VIN and the id of Lataamo's data container, kept in the iPhone's keychain, and your car's battery level, range and last read.

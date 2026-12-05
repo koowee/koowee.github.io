@@ -5,11 +5,11 @@ lastUpdated: 2026-12-05
 ---
 ## Lyhyesti
 
-Lataamossa ei ole tilejä eikä omia palvelimia. Se käyttää sijaintiasi iPhonessa latureiden järjestämiseen etäisyyden mukaan. Sijainti ja reitin pisteet lähtevät puhelimesta vain Applen karttapalveluun, kun sovellus laskee ajomatkoja tai reittiä tai hakee paikkoja, ja Ilmatieteen laitokselle, kun sovellus hakee reitin sääennusteen (Talviarvio on Sään mukaan). Ilmatieteen laitokselle lähtee reitin kolme pistettä noin kilometrin tarkkuudella. Google Mapsiin tietoja menee vain, jos itse navigoit sillä. Emme näe tietojasi.
+Lataamossa ei ole tilejä eikä omia palvelimia. Se käyttää sijaintiasi iPhonessa latureiden järjestämiseen etäisyyden mukaan. Sijainti ja reitin pisteet lähtevät puhelimesta vain Applen karttapalveluun, kun sovellus laskee ajomatkoja tai reittiä tai hakee paikkoja, ja Ilmatieteen laitokselle, kun sovellus hakee reitin sääennusteen (Talviarvio on Sään mukaan eikä auton omaa toimintamatkaa ole käytössä). Ilmatieteen laitokselle lähtee reitin kolme pistettä noin kilometrin tarkkuudella. Google Mapsiin tietoja menee vain, jos itse navigoit sillä. Emme näe tietojasi.
 
 ## Käsiteltävät tiedot
 
-- Sijaintisi sovellusta käyttäessäsi, jos annat luvan. Sitä käytetään lähimpien latureiden etsimiseen ja ajomatkojen laskemiseen.
+- Sijaintisi sovellusta käyttäessäsi, jos annat luvan. Sitä käytetään lähimpien latureiden etsimiseen, ajomatkojen ja reittien laskemiseen ja reitin sääennusteen hakuun.
 - Asetuksesi, kuten käyttämäsi liitintyypit, akun koko, taukotoiveet ja tallentamasi kohteet.
 - Jos kirjaudut Volvoon: omat Volvo-API-avaimesi, kirjautumisen tunnisteet ja auton valmistenumero (VIN) iPhonen avainnippuun sekä auton akun varaus ja toimintamatka.
 - Jos kirjaudut BMW:hen tai MINIin: oma CarData Client ID, kirjautumisen tunnisteet, auton valmistenumero (VIN) ja Lataamon tietokontin tunniste iPhonen avainnippuun sekä auton akun varaus, toimintamatka ja viimeisin haku.
