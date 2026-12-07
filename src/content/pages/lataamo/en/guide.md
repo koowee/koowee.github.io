@@ -34,7 +34,7 @@ The Client ID and Client Secret are created only when the app is published. Open
 - **Purpose:** for example `Shows the car's battery level and range in Lataamo to estimate the charge left at chargers and at the destination.`
 - **Terms and conditions URL:** `https://koowee.github.io/lataamo/privacy/`
 
-Tap **View summary** and send the request. Publishing takes effect right away. After that the app's details show the **Client ID** and **Client Secret**. Keep them safe and don't share them with anyone.
+Tap **View summary** and send the request. Publishing takes effect right away. After that the app's details show the **Client ID** and **Client Secret**. Keep them safe and don't share them with anyone. If you haven't kept them and need them later, see [If you need the keys again later](#if-you-need-the-keys-again-later).
 
 Apps made before 2026, whose Client ID starts with `dc-`, work until 31 January 2027. After that you need a new app and new keys.
 
@@ -46,6 +46,17 @@ Apps made before 2026, whose Client ID starts with `dc-`, work until 31 January 
 4. The app returns to Lataamo, and the top of the Lähellä (Nearby) screen shows the car's charge and range.
 
 The keys and the sign-in are stored only in the phone's keychain. They go nowhere but to Volvo.
+
+## If you need the keys again later
+
+You need the keys again when you change phones, reinstall Lataamo or have removed the keys from the app, for example. If you didn't keep them, you can get them from Volvo's portal:
+
+1. Sign in at [developer.volvocars.com](https://developer.volvocars.com), click your name and open your app with its arrow on the **Your API applications** page.
+2. The **VCC API key** can always be seen: tap the eye icon under **VCC API key - Primary**, or copy the key with the icon next to it.
+3. **Client ID and Client Secret:** open **Application Client Details** (your app's name comes before it) and tap **Generate new client secret**. A window called **Your client credentials** opens with the Client ID and a new Client Secret. Copy both before you close the window.
+4. Paste the values in Lataamo under **Volvon tunnukset** (Volvo credentials), tap **Tallenna** (Save) and, if asked, sign in again with **Kirjaudu Volvoon** (Sign in to Volvo).
+
+The new Client Secret replaces the old one. Volvo recommends switching to the new one right away, so the old one may stop working. If you use the same Volvo app somewhere else, update the new Client Secret there too.
 
 ## If something doesn't work
 
