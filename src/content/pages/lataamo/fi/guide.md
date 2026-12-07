@@ -34,7 +34,7 @@ Client ID ja Client Secret syntyvät vasta, kun sovellus julkaistaan. Avaa sovel
 - **Purpose:** esimerkiksi `Shows the car's battery level and range in Lataamo to estimate the charge left at chargers and at the destination.`
 - **Terms and conditions URL:** `https://koowee.github.io/lataamo/privacy/`
 
-Paina **View summary** ja lähetä pyyntö. Julkaisu tulee voimaan heti. Sen jälkeen sovelluksen tiedoissa näkyvät **Client ID** ja **Client Secret**. Pidä ne tallessa, äläkä jaa niitä kenellekään.
+Paina **View summary** ja lähetä pyyntö. Julkaisu tulee voimaan heti. Sen jälkeen sovelluksen tiedoissa näkyvät **Client ID** ja **Client Secret**. Pidä ne tallessa, äläkä jaa niitä kenellekään. Jos ne eivät ole tallessa, kun tarvitset niitä myöhemmin, katso kohta [Jos tarvitset tunnukset myöhemmin uudelleen](#jos-tarvitset-tunnukset-myöhemmin-uudelleen).
 
 Vanhat ennen vuotta 2026 tehdyt sovellukset, joiden Client ID alkaa `dc-`, toimivat 31.1.2027 asti. Sen jälkeen tarvitaan uusi sovellus ja uudet tunnukset.
 
@@ -46,6 +46,17 @@ Vanhat ennen vuotta 2026 tehdyt sovellukset, joiden Client ID alkaa `dc-`, toimi
 4. Sovellus palaa Lataamoon, ja Lähellä-näkymän ylimpänä näkyy auton varaus ja toimintamatka.
 
 Avaimet ja kirjautuminen tallennetaan vain puhelimen avainnippuun. Ne eivät lähde muualle kuin Volvolle.
+
+## Jos tarvitset tunnukset myöhemmin uudelleen
+
+Tunnuksia tarvitaan uudelleen esimerkiksi, kun vaihdat puhelinta, asennat Lataamon uudelleen tai olet poistanut tunnukset sovelluksesta. Jos et ole tallentanut niitä, saat ne Volvon portaalista:
+
+1. Kirjaudu osoitteessa [developer.volvocars.com](https://developer.volvocars.com), napsauta omaa nimeäsi ja avaa sovelluksesi nuolesta sivulla **Your API applications**.
+2. **VCC API key** on aina nähtävissä: paina silmäkuvaketta kohdassa **VCC API key - Primary** tai kopioi avain sen viereisestä kuvakkeesta.
+3. **Client ID ja Client Secret:** avaa kohta **Application Client Details** (sen edessä on sovelluksesi nimi) ja paina **Generate new client secret**. Avautuu ikkuna **Your client credentials**, jossa ovat Client ID ja uusi Client Secret. Kopioi molemmat talteen ennen kuin suljet ikkunan.
+4. Liitä arvot Lataamoon kohdassa **Volvon tunnukset**, paina **Tallenna** ja kirjaudu tarvittaessa uudelleen painamalla **Kirjaudu Volvoon**.
+
+Uusi Client Secret korvaa vanhan. Volvo suosittelee ottamaan uuden käyttöön heti, joten vanha voi lakata toimimasta. Jos käytät samaa Volvon sovellusta muuallakin, päivitä uusi Client Secret myös sinne.
 
 ## Jos jokin ei toimi
 
