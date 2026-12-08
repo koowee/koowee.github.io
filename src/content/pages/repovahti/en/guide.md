@@ -327,7 +327,7 @@ Include some landscape, trees, a fell or a person. The sky alone rarely looks as
 
 #### Share your sighting
 
-You can report an aurora sighting with photos to [Taivaanvahti](https://www.taivaanvahti.fi/observations/report/cat/revontuli), the observation service of the Finnish astronomical association Ursa. Sightings that hobbyists reported there led to the discovery of a new auroral form, the dunes, and researchers look there for photos of rare forms.
+You can report an aurora sighting with photos to [Taivaanvahti](https://www.taivaanvahti.fi/), the observation service of the Finnish astronomical association Ursa. Sightings that hobbyists reported there led to the discovery of a new auroral form, the dunes, and researchers look there for photos of rare forms.
 
 **Remember:** Phone steady, flash off and timer on. Keep the phone warm.
 

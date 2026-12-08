@@ -327,7 +327,7 @@ Ota kuvaan mukaan maisemaa, puita, tunturi tai ihminen. Pelkkä taivas näyttä�
 
 #### Jaa havaintosi
 
-Ursan [Taivaanvahtiin](https://www.taivaanvahti.fi/observations/report/cat/revontuli) voi ilmoittaa revontulihavainnon kuvineen. Harrastajien sinne kirjaamista havainnoista on löydetty uusi revontulimuoto, dyynit, ja tutkijat etsivät sieltä kuvia harvinaisista muodoista.
+Ursan [Taivaanvahtiin](https://www.taivaanvahti.fi/) voi ilmoittaa revontulihavainnon kuvineen. Harrastajien sinne kirjaamista havainnoista on löydetty uusi revontulimuoto, dyynit, ja tutkijat etsivät sieltä kuvia harvinaisista muodoista.
 
 **Muista:** Puhelin tukevasti paikalleen, salama pois ja ajastin päälle. Pidä puhelin lämpimänä.
 
