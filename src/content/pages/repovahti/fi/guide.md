@@ -65,7 +65,9 @@ Kaaviossa palkit ovat tunnin arvio ja katkoviiva pilvisyys. Vihreä katkoviiva o
 
 Jokaiselle tunnille lasketaan neljä tekijää, ja arvio on niiden tulo: aktiivisuus, selkeys, pimeys ja kuunvalo.
 
-- **Aktiivisuus** tulee NOAA:n Kp-ennusteesta ja siitä, kuinka lähellä revontulivyöhykettä paikka on. Kuluvalle ja seuraavalle tunnille mukaan tulevat myös lähimmän Ilmatieteen laitoksen magnetometrin R-luku, jos asema on alle 300 km päässä, ja NOAA:n reaaliaikainen OVATION-malli. Etelään kääntynyt aurinkotuulen Bz nostaa näiden tuntien Kp:tä.
+- **Aktiivisuus** tulee NOAA:n Kp-ennusteesta ja siitä, kuinka lähellä revontulivyöhykettä paikka on. Kuluvalle ja seuraavalle tunnille mukaan tulevat myös mittaukset: Ilmatieteen laitoksen magnetometrin R-luku, NOAA:n reaaliaikainen OVATION-malli ja aurinkotuuli. R-luku ja OVATION nostavat kuluvan tunnin arviota kokonaan ja seuraavan tunnin puoliksi.
+
+  R-luku luetaan asemalta, joka on magneettiselta leveydeltään lähimpänä paikkaa, alle 300 km:n päässä ja jonka lukema on enintään puoli tuntia vanha. Aseman alarajalla revontulia näkyy noin puolessa taivaskameroiden kuvista, joten aktiivisuus on silloin noin 50 % ja kaksinkertaisella lukemalla noin 80 %. OVATION-mallin arvo luetaan revontulien energiavuona paikan kohdalta ja 8 asteen matkalta pohjoiseen ja etelään, koska revontulet näkyvät kaukaa sivulta.
 - **Selkeys** on 100 % miinus pilvisyys Ilmatieteen laitoksen ennusteesta, joka ulottuu noin 9 vuorokauden päähän ja kattaa suunnilleen Suomen, Skandinavian, Baltian ja lähialueet. Kauempana pilvisyydeksi oletetaan 50 %, jolloin arvio on enintään noin 48 % eikä paikasta lähetetä ilmoituksia. Laskennassa käytetään kokonaispilvisyyttä, josta vähennetään puolet pelkän yläpilven osuudesta, koska ohut yläpilvi haittaa vähemmän. Matala ja keskikorkea pilvi lasketaan kokonaan.
 - **Pimeys** lasketaan Auringon korkeudesta: täysin pimeää on, kun Aurinko on yli 12 astetta horisontin alapuolella.
 - **Kuunvalo**: kirkas kuu peittää heikot revontulet. Kuunvalo lasketaan kuun vaiheesta ja korkeudesta, ja se laskee arviota enintään 30 %, eniten heikolla aktiivisuudella.
@@ -82,7 +84,7 @@ Kortin kartta näyttää NOAA:n OVATION-mallin revontulivyöhykkeen noin 30–90
 
 ### Aurinkotuuli
 
-Aurinkotuulen arvot tulevat NOAA:n mittauksista Maan ja Auringon välissä. Kun Bz on etelään (alle −5 nT), revontulet voimistuvat usein noin tunnin päästä. Mittauspiste on noin 1,5 miljoonan kilometrin päässä, joten kortti kertoo nopeudesta lasketun ajan, jolloin mitattu tuuli on Maassa. Käyrä näyttää Bz:n kahden viime tunnin ajalta, ja katkoviiva on −5 nT:n kohdalla. Pisteviiva on alin mahdollinen Bz: Bz voi kääntyä etelään enintään magneettikentän kokonaisvoimakkuuden (Bt) verran. Kun Bz on 15 minuutin keskiarvona alle −5 nT, se nostaa kuluvan ja seuraavan tunnin Kp:tä yhdellä, alle −10 nT kahdella ja alle −15 nT kolmella. Tunti saa silloin salaman (⚡︎). Pohjoiseen osoittava Bz ei laske arviota.
+Aurinkotuulen arvot tulevat NOAA:n mittauksista Maan ja Auringon välissä. Kun Bz on etelään (alle −5 nT), revontulet voimistuvat usein noin tunnin päästä. Mittauspiste on noin 1,5 miljoonan kilometrin päässä, joten kortti kertoo nopeudesta lasketun ajan, jolloin mitattu tuuli on Maassa. Käyrä näyttää Bz:n kahden viime tunnin ajalta, ja katkoviiva on −5 nT:n kohdalla. Pisteviiva on alin mahdollinen Bz: Bz voi kääntyä etelään enintään magneettikentän kokonaisvoimakkuuden (Bt) verran. Tuulen nopeudesta, magneettikentästä ja tiheydestä lasketaan viime tunnin ajalta Kp-arvio (Newell 2008). Kun Bz on etelään ja arvio on vähintään yhden suurempi kuin NOAA:n Kp-ennuste, se nostaa kuluvan ja seuraavan tunnin Kp:tä. Tunti saa silloin salaman (⚡︎). Pohjoiseen osoittava Bz ei laske arviota.
 
 ### Taivaskamera
 
@@ -115,7 +117,7 @@ Näkymän alimmassa kortissa on linkit Euroopan avaruusjärjestön avaruussääp
 Ilmoitukset tulevat suosikeista, kun yön paras tunti saavuttaa ilmoitusrajan (oletuksena 55 %). Rajan voi vaihtaa kohdassa **Asetukset → Ilmoitusraja**. Ilmoitukset suunnitellaan tälle ja seuraavalle yölle.
 
 - **Ennakkoilmoitus** tulee valitsemaasi kellonaikaan (klo 12, 14, 16 tai 18).
-- **Muistutus** tulee 15 minuuttia ennen hyvän ajan alkua.
+- **Muistutus** tulee 15 minuuttia ennen hyvän ajan alkua. Jos hyvän ajan keskellä on vähintään kaksi heikompaa tuntia, hyvä aika jakautuu osiin (esimerkiksi ”klo 19–20 ja 23–02”), ja kukin osa saa oman muistutuksensa, enintään kolme yössä.
 
 Ilmoitukset lasketaan puhelimessasi. Ne ajastetaan aina, kun sovellus, iOS:n taustapäivitys tai Repovahdin widget päivittää ennusteen, joten ne tulevat, vaikka sovellus ei olisi auki. Palvelinta ei ole, joten ilmoitus voi jäädä tulematta, jos ennuste ei ole päivittynyt sinä päivänä tai se muuttuu myöhään illalla.
 
