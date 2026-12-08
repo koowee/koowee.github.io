@@ -10,8 +10,8 @@
     "iPad"
   ],
   "guide": true,
-  "status": "beta",
-  "testFlightUrl": "https://testflight.apple.com/join/pbnaGjNr",
+  "status": "released",
+  "appStoreUrl": "https://apps.apple.com/app/id6836425057",
   "accent": "#3ee8a0",
   "icon": "../../assets/icons/repovahti.png",
   "order": 3,

@@ -16,15 +16,15 @@ test('home pages carry their language', () => {
 
 const ORDER = ['cadence', 'kirjanpainaja', 'repovahti', 'hilpertti', 'braining', 'lataamo', 'keli', 'palat-hukassa', 'hetki'];
 // Released apps show their store badge instead of "Coming soon".
-const RELEASED = new Set(['keli', 'hetki']);
+const RELEASED = new Set(['keli', 'hetki', 'repovahti']);
 // Apps in open beta show "Open beta" and link to TestFlight on their own page.
-const BETA = new Set(['cadence', 'repovahti']);
+const BETA = new Set(['cadence']);
 // Invitation only: the badge shows, the TestFlight link never does.
 const CLOSED_BETA = new Set(['kirjanpainaja', 'braining', 'lataamo']);
 
 const HOME = {
-  en: { dir: '', prefix: '/', hero: 'Apps for iPhone, iPad, Mac and Garmin watches', status: 'Coming soon', released: 'On Connect IQ Store', beta: 'Open beta', closedBeta: 'Closed beta' },
-  fi: { dir: 'fi', prefix: '/fi/', hero: 'Sovelluksia iPhonelle, iPadille, Macille ja Garmin-kelloihin', status: 'Tulossa', released: 'Connect IQ -kaupassa', beta: 'Avoin beta', closedBeta: 'Suljettu beta' },
+  en: { dir: '', prefix: '/', hero: 'Apps for iPhone, iPad, Mac and Garmin watches', status: 'Coming soon', released: 'On Connect IQ Store', releasedIos: 'On the App Store', beta: 'Open beta', closedBeta: 'Closed beta' },
+  fi: { dir: 'fi', prefix: '/fi/', hero: 'Sovelluksia iPhonelle, iPadille, Macille ja Garmin-kelloihin', status: 'Tulossa', released: 'Connect IQ -kaupassa', releasedIos: 'App Storessa', beta: 'Avoin beta', closedBeta: 'Suljettu beta' },
 };
 const PLATFORM_TAGS: Record<string, string> = {
   cadence: 'iPhone · iPad',
@@ -50,8 +50,13 @@ test('home lists all apps in order', () => {
     for (const slug of ORDER) {
       const card = html.slice(html.indexOf(`href="${h.prefix}${slug}/"`), html.indexOf('</a>', html.indexOf(`href="${h.prefix}${slug}/"`)));
       assert.ok(card.includes(PLATFORM_TAGS[slug]), `${slug} platforms`);
-      assert.ok(card.includes(RELEASED.has(slug) ? h.released : BETA.has(slug) ? h.beta : CLOSED_BETA.has(slug) ? h.closedBeta : h.status), `${slug} status`);
+      assert.ok(card.includes(RELEASED.has(slug) ? (PLATFORM_TAGS[slug] === 'Garmin' ? h.released : h.releasedIos) : BETA.has(slug) ? h.beta : CLOSED_BETA.has(slug) ? h.closedBeta : h.status), `${slug} status`);
       if (BETA.has(slug)) assert.ok(readPage(`${h.dir ? h.dir + '/' : ''}${slug}`).includes('href="https://testflight.apple.com/join/'), `${slug} TestFlight link`);
+      if (RELEASED.has(slug) && PLATFORM_TAGS[slug] !== 'Garmin') {
+        const own = readPage(`${h.dir ? h.dir + '/' : ''}${slug}`);
+        assert.ok(own.includes('href="https://apps.apple.com/app/id'), `${slug} App Store link`);
+        assert.ok(!own.includes('testflight.apple.com/join/'), `${slug} has no TestFlight link`);
+      }
       if (CLOSED_BETA.has(slug)) assert.ok(!readPage(`${h.dir ? h.dir + '/' : ''}${slug}`).includes('testflight.apple.com/join/'), `${slug} has no TestFlight link`);
     }
   }
