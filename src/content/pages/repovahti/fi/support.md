@@ -45,12 +45,6 @@ Sovellus näyttää taivaskameran kuvan vain, kun lähimmällä, enintään 300 
 </details>
 
 <details>
-<summary>Miten pääsen testaamaan betaa?</summary>
-
-Repovahti on avoimessa beta-testissä ennen App Store -julkaisua. Asenna iPhoneen tai iPadiin ilmainen [TestFlight](https://apps.apple.com/app/testflight/id899247664) App Storesta ja avaa sitten laitteellasi [beta-linkki](https://testflight.apple.com/join/pbnaGjNr). Testiversio päivittyy TestFlightin kautta. Palautetta voit lähettää ottamalla sovelluksessa kuvakaappauksen ja valitsemalla Jaa beta-palaute, tai sähköpostilla alla olevaan osoitteeseen.
-</details>
-
-<details>
 <summary>Tarvitsenko tilin?</summary>
 
 Et. Repovahdissa ei ole tilejä eikä kirjautumista.
