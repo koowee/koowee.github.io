@@ -151,7 +151,7 @@ When the sighting log is on (**Settings → Sighting log**), the tonight card ha
 
 **Show log** tells how often you saw the aurora at each estimate, and the entries can be exported as a CSV file. The log stays on the device and in its backups.
 
-After an **I saw the aurora** entry and at the end of the log there is a link to [Taivaanvahti](https://www.taivaanvahti.fi/), the observation service of the Finnish astronomical association Ursa, where you can report the sighting with photos. The app sends nothing there.
+After an **I saw the aurora** entry and at the end of the log there is a link to [Taivaanvahti](https://www.taivaanvahti.fi/observations/report/cat/revontuli), the observation service of the Finnish astronomical association Ursa, where you can report the sighting with photos. The app sends nothing there.
 
 ## Night mode
 
@@ -327,7 +327,7 @@ Include some landscape, trees, a fell or a person. The sky alone rarely looks as
 
 #### Share your sighting
 
-You can report an aurora sighting with photos to [Taivaanvahti](https://www.taivaanvahti.fi/), the observation service of the Finnish astronomical association Ursa. Sightings that hobbyists reported there led to the discovery of a new auroral form, the dunes, and researchers look there for photos of rare forms.
+You can report an aurora sighting with photos to [Taivaanvahti](https://www.taivaanvahti.fi/observations/report/cat/revontuli), the observation service of the Finnish astronomical association Ursa. Sightings that hobbyists reported there led to the discovery of a new auroral form, the dunes, and researchers look there for photos of rare forms.
 
 **Remember:** Phone steady, flash off and timer on. Keep the phone warm.
 
