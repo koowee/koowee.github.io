@@ -70,7 +70,7 @@ Jokaiselle tunnille lasketaan neljä tekijää, ja arvio on niiden tulo: aktiivi
 - **Pimeys** lasketaan Auringon korkeudesta: täysin pimeää on, kun Aurinko on yli 12 astetta horisontin alapuolella.
 - **Kuunvalo**: kirkas kuu peittää heikot revontulet. Kuunvalo lasketaan kuun vaiheesta ja korkeudesta, ja se laskee arviota enintään 30 %, eniten heikolla aktiivisuudella.
 
-Malli on sovitettu Lapin oloihin. Kaukana Pohjolasta se on karkeampi.
+Malli on sovitettu Ilmatieteen laitoksen tilastoon siitä, kuinka usein revontulia näkyy selkeänä yönä eri puolilla Suomea. Arvio on suurimmillaan puolenyön tienoilla. Kaukana Pohjolasta se on karkeampi.
 
 ## Juuri nyt
 
@@ -108,7 +108,7 @@ Käyrät ovat 10 minuutin keskiarvoja samoista NOAA:n mittauksista kuin Juuri ny
 
 ## Ilmoitukset
 
-Ilmoitukset tulevat suosikeista, kun yön paras tunti saavuttaa ilmoitusrajan (oletuksena 65 %). Rajan voi vaihtaa kohdassa **Asetukset → Ilmoitusraja**.
+Ilmoitukset tulevat suosikeista, kun yön paras tunti saavuttaa ilmoitusrajan (oletuksena 65 %). Rajan voi vaihtaa kohdassa **Asetukset → Ilmoitusraja**. Ilmoitukset suunnitellaan tälle ja seuraavalle yölle.
 
 - **Ennakkoilmoitus** tulee valitsemaasi kellonaikaan (klo 12, 14, 16 tai 18).
 - **Muistutus** tulee 15 minuuttia ennen hyvän ajan alkua.

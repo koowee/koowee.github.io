@@ -70,7 +70,7 @@ Four factors are computed for each hour, and the estimate is their product: acti
 - **Darkness** comes from the Sun's elevation: it is fully dark when the Sun is more than 12 degrees below the horizon.
 - **Moonlight**: a bright moon hides a faint aurora. Moonlight is computed from the moon's phase and elevation, and it lowers the estimate by up to 30 %, most when activity is low.
 
-The model is tuned for Finnish Lapland. Far from the Nordic countries it is rougher.
+The model is fitted to the Finnish Meteorological Institute's statistics on how often auroras are seen on a clear night in different parts of Finland. The estimate is highest around midnight. Far from the Nordic countries it is rougher.
 
 ## Right now
 
@@ -108,7 +108,7 @@ The 27-day outlook gives only each day's largest Kp, so the figure is the night'
 
 ## Alerts
 
-Notifications are sent for favourites when the night's best hour reaches your alert threshold (65 % by default). Change it in **Settings → Alert threshold**.
+Notifications are sent for favourites when the night's best hour reaches your alert threshold (65 % by default). Change it in **Settings → Alert threshold**. Alerts are planned for tonight and tomorrow night.
 
 - The **Advance alert** arrives at the time you choose (12, 14, 16 or 18).
 - The **reminder** arrives 15 minutes before the good window starts.
