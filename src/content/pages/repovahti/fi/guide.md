@@ -108,7 +108,7 @@ Käyrät ovat 10 minuutin keskiarvoja samoista NOAA:n mittauksista kuin Juuri ny
 
 ## Ilmoitukset
 
-Ilmoitukset tulevat suosikeista, kun yön paras tunti saavuttaa ilmoitusrajan (oletuksena 65 %). Rajan voi vaihtaa kohdassa **Asetukset → Ilmoitusraja**. Ilmoitukset suunnitellaan tälle ja seuraavalle yölle.
+Ilmoitukset tulevat suosikeista, kun yön paras tunti saavuttaa ilmoitusrajan (oletuksena 55 %). Rajan voi vaihtaa kohdassa **Asetukset → Ilmoitusraja**. Ilmoitukset suunnitellaan tälle ja seuraavalle yölle.
 
 - **Ennakkoilmoitus** tulee valitsemaasi kellonaikaan (klo 12, 14, 16 tai 18).
 - **Muistutus** tulee 15 minuuttia ennen hyvän ajan alkua.

@@ -108,7 +108,7 @@ The 27-day outlook gives only each day's largest Kp, so the figure is the night'
 
 ## Alerts
 
-Notifications are sent for favourites when the night's best hour reaches your alert threshold (65 % by default). Change it in **Settings → Alert threshold**. Alerts are planned for tonight and tomorrow night.
+Notifications are sent for favourites when the night's best hour reaches your alert threshold (55 % by default). Change it in **Settings → Alert threshold**. Alerts are planned for tonight and tomorrow night.
 
 - The **Advance alert** arrives at the time you choose (12, 14, 16 or 18).
 - The **reminder** arrives 15 minutes before the good window starts.
