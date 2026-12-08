@@ -106,6 +106,10 @@ The curves are 10-minute means of the same NOAA measurements as on the Right now
 
 The 27-day outlook gives only each day's largest Kp, so the figure is the night's best possible moment. Cloud cover is included for about the first 10 days. Grey nights have no cloud forecast and show activity only.
 
+### More space weather
+
+The screen's bottom card links to the European Space Agency's space weather service (ESA Space Weather) and NOAA's WSA-ENLIL solar wind forecast. ENLIL shows whether a solar eruption (CME) is heading for the Earth and when it arrives. NOAA's Kp forecast already takes the ENLIL model's estimate into account, so Repovahti's estimate includes it. The pages open in Safari.
+
 ## Alerts
 
 Notifications are sent for favourites when the night's best hour reaches your alert threshold (55 % by default). Change it in **Settings → Alert threshold**. Alerts are planned for tonight and tomorrow night.

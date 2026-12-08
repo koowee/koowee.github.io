@@ -106,6 +106,10 @@ Käyrät ovat 10 minuutin keskiarvoja samoista NOAA:n mittauksista kuin Juuri ny
 
 27 vuorokauden ennuste kertoo vain kunkin päivän suurimman Kp-arvon, joten luku on yön paras mahdollinen hetki. Pilvisyys on mukana noin 10 vuorokauden ajalta. Harmaissa öissä ei ole pilviennustetta, vaan ne näyttävät vain aktiivisuuden.
 
+### Lisää avaruussäästä
+
+Näkymän alimmassa kortissa on linkit Euroopan avaruusjärjestön avaruussääpalveluun (ESA Space Weather) ja NOAA:n WSA-ENLIL-aurinkotuuliennusteeseen. ENLIL näyttää, onko Auringon purkaus (CME) tulossa Maata kohti ja milloin se saapuu. NOAA:n Kp-ennuste ottaa ENLIL-mallin arvion jo huomioon, joten Repovahdin arvio sisältää sen. Sivut ovat englanniksi ja avautuvat Safarissa.
+
 ## Ilmoitukset
 
 Ilmoitukset tulevat suosikeista, kun yön paras tunti saavuttaa ilmoitusrajan (oletuksena 55 %). Rajan voi vaihtaa kohdassa **Asetukset → Ilmoitusraja**. Ilmoitukset suunnitellaan tälle ja seuraavalle yölle.
