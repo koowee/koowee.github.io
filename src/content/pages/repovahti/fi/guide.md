@@ -151,6 +151,8 @@ Kun havaintoloki on päällä (**Asetukset → Havaintoloki**), Tänä yönä -k
 
 **Näytä loki** kertoo, kuinka usein näit revontulia eri arvioilla, ja tiedot voi viedä CSV-tiedostona. Loki pysyy laitteella ja sen varmuuskopioissa.
 
+Näin revontulet -kirjauksen jälkeen ja lokin lopussa on linkki [Ursan Taivaanvahtiin](https://www.taivaanvahti.fi/), johon voi ilmoittaa havainnon kuvineen. Sovellus ei lähetä sinne mitään.
+
 ## Yötila
 
 Yötila muuttaa sovelluksen himmeän punaiseksi. Punainen valo ei pilaa silmien pimeään tottumista, johon kuluu 20–30 minuuttia. Kytke se **Ennusteen** kuun kuvakkeesta tai kohdasta **Asetukset → Yötila**. Laske myös näytön kirkkaus pieneksi.
@@ -322,6 +324,10 @@ Kylmä tyhjentää akun nopeasti. Pidä puhelin sisätaskussa ja ota se esiin va
 #### Sommittelu
 
 Ota kuvaan mukaan maisemaa, puita, tunturi tai ihminen. Pelkkä taivas näyttää kuvassa harvoin yhtä hyvältä kuin paikan päällä.
+
+#### Jaa havaintosi
+
+Ursan [Taivaanvahtiin](https://www.taivaanvahti.fi/) voi ilmoittaa revontulihavainnon kuvineen. Harrastajien sinne kirjaamista havainnoista on löydetty uusi revontulimuoto, dyynit, ja tutkijat etsivät sieltä kuvia harvinaisista muodoista.
 
 **Muista:** Puhelin tukevasti paikalleen, salama pois ja ajastin päälle. Pidä puhelin lämpimänä.
 
