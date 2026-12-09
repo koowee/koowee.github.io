@@ -1,8 +1,8 @@
 ---
-title: "Lataamo guide: car connection (Volvo, BMW / MINI)"
-description: "How to connect Lataamo to your Volvo or BMW / MINI: your own credentials from the maker's portal and signing in in the app."
+title: "Lataamo guide: car connection (Volvo)"
+description: "How to connect Lataamo to your Volvo: your own credentials from Volvo's portal and signing in in the app."
 ---
-The car connection is optional. Lataamo supports Volvo and BMW / MINI ([BMW and MINI guide below](#bmw--mini)). Choose the car in **Asetukset → Auton tiedot** (Settings → Car data). When it is on, Lataamo reads your car's battery level and range straight from the car and uses them to estimate how much charge you'll have at a charger and at your destination. Everything else works without it.
+The car connection is optional. Lataamo supports Volvo. Choose the car in **Asetukset → Auton tiedot** (Settings → Car data). When it is on, Lataamo reads your car's battery level and range straight from the car and uses them to estimate how much charge you'll have at a charger and at your destination. Everything else works without it.
 
 Volvo doesn't yet offer a ready-made sign-in for third-party apps, so each user creates their own free developer app in Volvo's portal. It takes about ten minutes, and the keys then work only with your own Volvo ID and your own car.
 
@@ -67,36 +67,3 @@ The new Client Secret replaces the old one. Volvo recommends switching to the ne
 - **The car doesn't show:** make sure the car is linked to the same Volvo ID in the Volvo Cars app.
 
 You can remove the Volvo connection at any time: **Auton tiedot → Volvon tunnukset → Kirjaudu ulos** (Sign out).
-
-## BMW / MINI
-
-BMW and MINI give owners their car data under the EU Data Act through the BMW CarData service. Each owner creates their own free credential (Client ID). No secret keys or redirect address are needed.
-
-### 1. Create a CarData Client ID
-
-1. On a computer, sign in to the MyBMW website (MINI: MyMINI) with the account you use in the My BMW app.
-2. Open your car and then **BMW CarData** (MINI: **MINI CarData**).
-3. Press **Create CarData Client**. The page shows the **Client ID**.
-4. Select **Request access to CarData API**. Lataamo doesn't need CarData Stream.
-5. Wait about a minute before signing in in Lataamo. If the selection gives an error, reload the page and try again.
-
-Don't press the portal's own **Authenticate device** button. Lataamo gives you the code.
-
-**If the CarData section is missing on your country's site:** sign in with the same account on the UK site [bmw.co.uk/en-gb/mybmw/vehicle-overview](https://www.bmw.co.uk/en-gb/mybmw/vehicle-overview) (MINI: [mini.co.uk/en-gb/mymini/vehicle-overview](https://www.mini.co.uk/en-gb/mymini/vehicle-overview)) and create the Client ID there. It works for the whole account.
-
-Only the car's primary user can read its data, and the car needs ConnectedDrive.
-
-### 2. Sign in in Lataamo
-
-1. Open **Asetukset → Auton tiedot**, choose **BMW / MINI** and open **BMW / MINI -tunnukset** (credentials).
-2. Paste the **Client ID** and press **Tallenna** (Save).
-3. Press **Kirjaudu BMW:hen** (Sign in to BMW). Lataamo shows a code.
-4. Press **Avaa BMW:n sivu** (Open BMW's page), sign in and approve the code. Lataamo notices the approval by itself, and the car's charge and range show at the top of Lähellä (Nearby).
-
-### Sign-in and daily limit
-
-- The sign-in lasts two weeks from the last use. If you don't use Lataamo for two weeks, BMW asks you to sign in again.
-- BMW allows 50 data requests a day for the whole account. By default Lataamo uses at most 25 of them, reading the car when the app opens or a route is planned, at most every 20 minutes. You can change the number in the BMW / MINI credentials screen. Leave room if you also read BMW data in, for example, Home Assistant.
-- The counter resets at midnight UTC.
-
-You can remove the BMW connection at any time: **BMW / MINI -tunnukset → Kirjaudu ulos** (Sign out). You can also delete the Client ID on BMW's CarData page.

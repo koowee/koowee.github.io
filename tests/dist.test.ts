@@ -441,15 +441,12 @@ test('lataamo pages credit the data source and say where the location goes', () 
   }
 });
 
-// #595: BMW / MINI CarData in the Lataamo guide (the app links to #bmw--mini) and privacy page.
-test('lataamo guide and privacy cover BMW / MINI', () => {
-  for (const p of ['lataamo/guide', 'fi/lataamo/guide']) {
-    const html = readPage(p);
-    assert.match(html, /id="bmw--mini"/, p);
-    assert.match(html, /Create CarData Client/, p);
-    assert.match(html, /bmw\.co\.uk/, p);
+// #985: version 1.0 leaves BMW / MINI out of the app, so the Lataamo pages don't offer it either.
+test('lataamo pages leave BMW / MINI out in 1.0', () => {
+  for (const p of ['lataamo', 'fi/lataamo', 'lataamo/guide', 'fi/lataamo/guide', 'lataamo/privacy', 'fi/lataamo/privacy',
+                   'lataamo/support', 'fi/lataamo/support']) {
+    assert.doesNotMatch(readPage(p), /BMW|CarData/, p);
   }
-  for (const p of ['lataamo/privacy', 'fi/lataamo/privacy']) assert.match(readPage(p), /CarData/, p);
 });
 
 test('Volvo sign-in returns to the Lataamo app', () => {
