@@ -43,7 +43,7 @@ Voi. Kun reitti on laskettu, napauta reitin tiedoissa ”Avaa Google Mapsissa”
 <details>
 <summary>Mistä akun varaus tulee?</summary>
 
-Jos kirjaudut Volvoon tai BMW:hen / MINIin, Lataamo lukee varauksen ja toimintamatkan autosta. Muuten annat lähtövarauksen itse reitin tiedoissa, ja Lataamo arvioi kulutuksen valitsemasi automallin (Asetukset → Auto) mukaan. Valmiiden automallien akun koko ja latausteho ovat valmistajien ilmoittamia lukuja, ja toimintamatka on arvio: 75 % WLTP-lukemasta. Kun Talviarvio on Sään mukaan, Lataamo vähentää toimintamatkasta 1 % jokaista astetta kohti, jonka reitin sääennuste on alle +15 °C, enintään 40 %. Lämpötila on lähtöpaikan, reitin puolivälin ja määränpään ennusteiden keskiarvo niiltä hetkiltä, kun olet kussakin kohdassa, ja ennuste tulee Ilmatieteen laitokselta. Jos ennustetta ei saada, Lataamo vähentää loka–huhtikuussa toimintamatkasta 20 %, ellet ole muuttanut prosenttia. Asetus on kohdassa Asetukset → Auto → Talviarvio. Voit muuttaa lukuja ja talviarviota itse. Kirjautuminen vaatii omat valmistajan kehittäjätunnukset, ja se on vapaaehtoinen lisäominaisuus. Tunnusten hankkiminen on neuvottu [ohjeessa](/fi/lataamo/guide/). Tunnukset poistetaan auton asetusten napilla ”Poista tunnukset”.
+Jos kirjaudut Volvoon, Lataamo lukee varauksen ja toimintamatkan autosta. Muuten annat lähtövarauksen itse reitin tiedoissa, ja Lataamo arvioi kulutuksen valitsemasi automallin (Asetukset → Auto) mukaan. Valmiiden automallien akun koko ja latausteho ovat valmistajien ilmoittamia lukuja, ja toimintamatka on arvio: 75 % WLTP-lukemasta. Kun Talviarvio on Sään mukaan, Lataamo vähentää toimintamatkasta 1 % jokaista astetta kohti, jonka reitin sääennuste on alle +15 °C, enintään 40 %. Lämpötila on lähtöpaikan, reitin puolivälin ja määränpään ennusteiden keskiarvo niiltä hetkiltä, kun olet kussakin kohdassa, ja ennuste tulee Ilmatieteen laitokselta. Jos ennustetta ei saada, Lataamo vähentää loka–huhtikuussa toimintamatkasta 20 %, ellet ole muuttanut prosenttia. Asetus on kohdassa Asetukset → Auto → Talviarvio. Voit muuttaa lukuja ja talviarviota itse. Kirjautuminen vaatii omat valmistajan kehittäjätunnukset, ja se on vapaaehtoinen lisäominaisuus. Tunnusten hankkiminen on neuvottu [ohjeessa](/fi/lataamo/guide/). Tunnukset poistetaan auton asetusten napilla ”Poista tunnukset”.
 </details>
 
 <details>
@@ -67,7 +67,7 @@ Lataamo on suljetussa beta-testissä ennen App Store -julkaisua. Testiversio jae
 <details>
 <summary>Tarvitsenko tilin?</summary>
 
-Et. Lataamossa ei ole tilejä. Ainoa kirjautuminen on vapaaehtoinen Volvo ID tai BMW CarData auton akkutietoja varten.
+Et. Lataamossa ei ole tilejä. Ainoa kirjautuminen on vapaaehtoinen Volvo ID auton akkutietoja varten.
 </details>
 
 <details>
