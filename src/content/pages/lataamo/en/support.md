@@ -59,12 +59,6 @@ iOS decides when widgets refresh, usually about every 15 minutes. Tap the round 
 </details>
 
 <details>
-<summary>Can I try Lataamo yet?</summary>
-
-Lataamo is in a closed beta before its App Store release. The test version goes to invited testers through TestFlight, and there is no open link. If you are already a tester, updates arrive through TestFlight, and you can send feedback by taking a screenshot in the app and choosing Share Beta Feedback, or by email to the address below.
-</details>
-
-<details>
 <summary>Do I need an account?</summary>
 
 No. Lataamo has no accounts. The only sign-in is the optional Volvo ID for the car's battery data.
