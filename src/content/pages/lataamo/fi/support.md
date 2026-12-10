@@ -59,12 +59,6 @@ iOS päättää, milloin widget päivittyy, yleensä noin vartin välein. Widget
 </details>
 
 <details>
-<summary>Voiko Lataamoa jo kokeilla?</summary>
-
-Lataamo on suljetussa beta-testissä ennen App Store -julkaisua. Testiversio jaetaan vain kutsutuille testaajille TestFlightin kautta, eikä siihen ole avointa linkkiä. Jos olet jo testaaja, testiversio päivittyy TestFlightin kautta ja palautetta voit lähettää ottamalla sovelluksessa kuvakaappauksen ja valitsemalla Jaa beta-palaute, tai sähköpostilla alla olevaan osoitteeseen.
-</details>
-
-<details>
 <summary>Tarvitsenko tilin?</summary>
 
 Et. Lataamossa ei ole tilejä. Ainoa kirjautuminen on vapaaehtoinen Volvo ID auton akkutietoja varten.

@@ -9,7 +9,8 @@
     "iPhone"
   ],
   "guide": true,
-  "status": "closed-beta",
+  "status": "released",
+  "appStoreUrl": "https://apps.apple.com/app/id6836866260",
   "accent": "#3ddc84",
   "icon": "../../assets/icons/lataamo.png",
   "order": 6,
