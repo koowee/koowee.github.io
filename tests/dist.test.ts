@@ -509,6 +509,9 @@ test('Lataamo price supplement is served as a version-1 file (koowee/Apps#1012)'
   const faast = file.operators.find((o: { names: string[] }) => o.names.includes('Faast'));
   assert.ok(faast.dc > 0 && faast.ac > 0);
   assert.match(faast.source, /^https:\/\//);
+  // a text-only entry: the price varies per site (koowee/Apps#1059)
+  const aimo = file.operators.find((o: { names: string[] }) => o.names.includes('Aimo Charge'));
+  assert.ok(aimo.member && aimo.dc === undefined && aimo.ac === undefined);
   assert.match(readPage('fi/lataamo/privacy'), /hintalisa\.json/);
   assert.match(readPage('lataamo/privacy'), /hintalisa\.json/);
 });
