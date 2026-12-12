@@ -2,7 +2,8 @@ name: Lataamo prices
 
 # Checks the Lataamo price supplement against the operators' pages (koowee/Apps#1012).
 # Changed numbers: a PR from branch lataamo-hinnat. A page that can't be read: one issue.
-# Both are assigned to koowee so that GitHub notifies him.
+# Both are assigned to koowee so that GitHub notifies him. Titles start with
+# "[Lataamo-hinnat]" so a mail rule can pick them out.
 on:
   schedule:
     - cron: "0 6 * * 1"   # Mondays 06:00 UTC = 8.00 in Finnish winter time
@@ -52,13 +53,13 @@ jobs:
           if [ -n "$number" ]; then
             gh pr comment "$number" --body "$body"
           else
-            gh pr create --head lataamo-hinnat --base main --title "Lataamo: operaattoreiden hinnat muuttuivat" \
+            gh pr create --head lataamo-hinnat --base main --title "[Lataamo-hinnat] Operaattoreiden hinnat muuttuivat" \
               --body "$body" --assignee koowee
           fi
       - name: Issue for unreadable pages
         run: |
           grep -q "⚠️" "$RUNNER_TEMP/report.md" || exit 0
-          title="Lataamo: hintatarkistus ei saanut lukua sivulta"
+          title="[Lataamo-hinnat] Hintatarkistus ei saanut lukua sivulta"
           body="$(printf 'Viikoittainen hintatarkistus ei saanut lukua luettua:\n\n%s\n\nSivu on ehkä muuttunut. Hinnat jäävät ennalleen, kunnes tools/lataamo_prices.py:n hakulauseke korjataan.\n\nAjo: %s' "$(cat "$RUNNER_TEMP/report.md")" "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID")"
           number=$(gh issue list --state open --search "in:title \"$title\"" --json number --jq '.[0].number')
           if [ -n "$number" ]; then
