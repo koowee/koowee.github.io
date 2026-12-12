@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "operators": [
+    {
+      "names": ["Faast", "Faast Charging Point"],
+      "dc": 0.39,
+      "ac": 0.20,
+      "member": "Rekisteröityneenä Virta-sovelluksessa ja Motonetin kanta-asiakkaana 0,33 €/kWh (AC 0,15 €/kWh).",
+      "source": "https://faast.fi/latauksen-hinta",
+      "checked": "2026-12-12"
+    },
+    {
+      "names": ["K Auto Oy"],
+      "member": "K-Lataus-sovelluksessa rekisteröityneenä 0,35 €/kWh päivällä ja 0,30 €/kWh yöllä.",
+      "source": "https://www.k-lataus.fi/",
+      "checked": "2026-12-06"
+    }
+  ]
+}
