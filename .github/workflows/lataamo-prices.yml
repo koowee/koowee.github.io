@@ -1,15 +1,68 @@
 name: Lataamo prices
 
+# Checks the Lataamo price supplement against the operators' pages (koowee/Apps#1012).
+# Changed numbers: a PR from branch lataamo-hinnat. A page that can't be read: one issue.
+# Both are assigned to koowee so that GitHub notifies him.
 on:
+  schedule:
+    - cron: "0 6 * * 1"   # Mondays 06:00 UTC = 8.00 in Finnish winter time
+  workflow_dispatch:
   pull_request:
-    paths: ["tools/lataamo_prices.py", "tools/test_lataamo_prices.py", "public/lataamo/hintalisa.json", ".github/workflows/lataamo-prices.yml"]
+    paths: ["tools/lataamo_prices.py", "tools/test_lataamo_prices.py", "tools/fixtures/**",
+            "public/lataamo/hintalisa.json", ".github/workflows/lataamo-prices.yml"]
 
 permissions:
   contents: read
 
 jobs:
-  check:
+  test:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 tools/lataamo_prices.py --dump https://faast.fi/latauksen-hinta
+      - run: python3 -m unittest -v test_lataamo_prices
+        working-directory: tools
+      # on a PR: read the live pages without writing anything
+      - if: github.event_name == 'pull_request'
+        run: python3 tools/lataamo_prices.py
+
+  check:
+    if: github.event_name != 'pull_request'
+    needs: test
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+      issues: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check the pages
+        run: python3 tools/lataamo_prices.py --write --report "$RUNNER_TEMP/report.md"
+      - name: PR for changed prices
+        run: |
+          if git diff --quiet -- public/lataamo/hintalisa.json; then echo "No changes."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -C lataamo-hinnat
+          git commit -m "Lataamo: operators' prices changed" -- public/lataamo/hintalisa.json
+          git push --force origin lataamo-hinnat
+          body="$(printf 'Viikoittainen hintatarkistus löysi muutoksia:\n\n%s\n\nYhdistä, niin Lataamo näyttää uudet hinnat seuraavan päivän aikana. Tarkista luvut lähdesivulta ennen yhdistämistä.' "$(cat "$RUNNER_TEMP/report.md")")"
+          number=$(gh pr list --head lataamo-hinnat --state open --json number --jq '.[0].number')
+          if [ -n "$number" ]; then
+            gh pr comment "$number" --body "$body"
+          else
+            gh pr create --head lataamo-hinnat --base main --title "Lataamo: operaattoreiden hinnat muuttuivat" \
+              --body "$body" --assignee koowee
+          fi
+      - name: Issue for unreadable pages
+        run: |
+          grep -q "⚠️" "$RUNNER_TEMP/report.md" || exit 0
+          title="Lataamo: hintatarkistus ei saanut lukua sivulta"
+          body="$(printf 'Viikoittainen hintatarkistus ei saanut lukua luettua:\n\n%s\n\nSivu on ehkä muuttunut. Hinnat jäävät ennalleen, kunnes tools/lataamo_prices.py:n hakulauseke korjataan.\n\nAjo: %s' "$(cat "$RUNNER_TEMP/report.md")" "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID")"
+          number=$(gh issue list --state open --search "in:title \"$title\"" --json number --jq '.[0].number')
+          if [ -n "$number" ]; then
+            gh issue comment "$number" --body "$body"
+          else
+            gh issue create --title "$title" --body "$body" --assignee koowee
+          fi

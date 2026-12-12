@@ -502,3 +502,13 @@ test('levi map page ships with its data', () => {
   assert.ok(levi.pistes.features.some((f: any) => f.properties.ref === 'E.1'), 'piste refs');
   assert.ok(levi.lifts.features.some((f: any) => f.properties.ref === 'GE'), 'lift refs');
 });
+
+test('Lataamo price supplement is served as a version-1 file (koowee/Apps#1012)', () => {
+  const file = JSON.parse(readFileSync(join(DIST, 'lataamo', 'hintalisa.json'), 'utf8'));
+  assert.equal(file.version, 1);
+  const faast = file.operators.find((o: { names: string[] }) => o.names.includes('Faast'));
+  assert.ok(faast.dc > 0 && faast.ac > 0);
+  assert.match(faast.source, /^https:\/\//);
+  assert.match(readPage('fi/lataamo/privacy'), /hintalisa\.json/);
+  assert.match(readPage('lataamo/privacy'), /hintalisa\.json/);
+});
