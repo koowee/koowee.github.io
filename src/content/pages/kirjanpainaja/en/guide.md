@@ -27,7 +27,7 @@ Kirjanpainaja is not tax or accounting advice. Check the figures before you file
 2. Choose your line of business in Settings. It sets the starting categories. The calculations are the same for every line of business.
 3. Choose the year you are booking from the **Vuosi** (Year) menu in the toolbar.
 4. Check the year's settings: mileage allowance, small-purchase limits, deadlines and machine hourly rates. They are copied from the previous year.
-5. If you depreciate equipment, set each section's starting year and undepreciated balance (menojäännös).
+5. If you depreciate equipment, set the sole trader pool's starting year and undepreciated balance (menojäännös). Add forestry machines, buildings and forest roads and ditches as items, each with its own balance.
 6. Make your first entry: **Kirjaukset → Uusi kirjaus** (Entries → New entry).
 
 A year kept in the old Excel template can be imported on the **Tuonti** (Import) page with **Tuo Excel-työkirja…** (Import Excel workbook). You see a preview before saving, and the import can be undone.
@@ -102,7 +102,7 @@ The **Maksut** (Payments) page suggests which statement row pays which entry. A 
 
 - **Matkat** (Trips): business trips in your own car. The allowance comes from the year's rate per kilometre, plus a trailer supplement. A forestry trip can be linked to a forest property, which fills in its distance.
 - **Konetunnit** (Machine hours): use of your own machines, such as a quad bike. The value is the hours times the machine's hourly rate for the year.
-- **Poistot** (Depreciation): each section's depreciation pool and the year's equipment purchases. Leaving the depreciation empty means the maximum (25 %).
+- **Poistot** (Depreciation): the sole trader's depreciation pool (maximum 25 %) and the forestry asset register, where depreciation is worked out item by item in three groups: machines and equipment (25 %), buildings (10 %) and forest roads and ditches (15 %). Form 2C gets the group totals. Leaving the depreciation empty means the maximum.
 
 ## Tax returns
 

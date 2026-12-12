@@ -27,7 +27,7 @@ Kirjanpainaja ei ole vero- tai kirjanpitoneuvontaa. Tarkista luvut ennen ilmoitt
 2. Valitse Asetuksissa toimiala. Se määrää aloituskategoriat. Laskenta on kaikilla toimialoilla sama.
 3. Valitse työkalupalkin **Vuosi**-valikosta vuosi, jota kirjaat.
 4. Tarkista vuoden asetukset: kilometrikorvaus, pienhankintarajat, määräpäivät ja koneiden tuntihinnat. Ne kopioituvat edelliseltä vuodelta.
-5. Jos teet poistoja, aseta kummankin osion poistopohjan aloitusvuosi ja menojäännös.
+5. Jos teet poistoja, aseta toiminimen poistopohjan aloitusvuosi ja menojäännös. Lisää metsätalouden koneet, rakennukset ja metsätiet ja -ojat hyödykkeinä omine menojäännöksineen.
 6. Tee ensimmäinen kirjaus: **Kirjaukset → Uusi kirjaus**.
 
 Vanhan Excel-pohjan vuoden voi tuoda **Tuonti**-sivulla painikkeella **Tuo Excel-työkirja…**. Ennen tallennusta näet esikatselun, ja tuonnin voi perua.
@@ -102,7 +102,7 @@ Muiden pankkien ja korttien CSV- tai Excel-otteet tuodaan samalla tavalla. Jos m
 
 - **Matkat**: työajot omalla autolla. Korvaus lasketaan vuoden kilometrikorvauksesta, ja peräkärrystä tulee lisä. Metsätalouden matkalle voi valita metsätilan, jolloin kilometrit täyttyvät tilan matkasta.
 - **Konetunnit**: omien koneiden, esimerkiksi mönkijän, käyttö. Arvo on tunnit kertaa koneen vuoden tuntihinta.
-- **Poistot**: kummankin osion poistopohja ja vuoden kalustohankinnat. Tyhjä poisto tarkoittaa enimmäispoistoa (25 %).
+- **Poistot**: toiminimen poistopohja (enimmäispoisto 25 %) ja metsätalouden hyödykeluettelo, jossa poistot lasketaan hyödykkeittäin ryhmissä koneet ja laitteet (25 %), rakennukset (10 %) sekä metsätiet ja -ojat (15 %). Lomakkeelle 2C siirtyvät ryhmien summat. Tyhjä poisto tarkoittaa enimmäispoistoa.
 
 ## Veroilmoitukset
 
