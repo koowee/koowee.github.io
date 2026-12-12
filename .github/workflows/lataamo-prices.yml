@@ -1,0 +1,15 @@
+name: Lataamo prices
+
+on:
+  pull_request:
+    paths: ["tools/lataamo_prices.py", "tools/test_lataamo_prices.py", "public/lataamo/hintalisa.json", ".github/workflows/lataamo-prices.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/lataamo_prices.py --dump https://faast.fi/latauksen-hinta
