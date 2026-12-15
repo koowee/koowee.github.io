@@ -1,7 +1,7 @@
 ---
 title: "Kirjanpainajan tietosuojaseloste"
 description: "Miten Kirjanpainaja käsittelee tietojasi: kirjanpitosi pysyy Macillasi ja valitsemassasi kansiossa."
-lastUpdated: 2026-12-12
+lastUpdated: 2026-12-15
 ---
 ## Lyhyesti
 
@@ -20,14 +20,19 @@ Päiväkirjamerkinnässä **Ehdota sijainnista** pyytää luvan sijaintiin, kun 
 
 ## Missä tiedot säilyvät
 
-Kirjanpidon tietokanta on sovelluksen omassa säilössä Macillasi. Kuitit, varmuuskopiot ja mobiilisovelluksen tilannekuva tallennetaan valitsemaasi tallennuskansioon. Jos kansiota synkronoi palvelu, kuten iCloud Drive, Dropbox, Google Drive tai OneDrive, palvelu säilyttää ja synkronoi tiedostot omien ehtojensa mukaan. Mac-sovellus ottaa yhteyttä internetiin vain Metsätilat-sivun kartan takia (katso alta).
+Kirjanpidon tietokanta on sovelluksen omassa säilössä Macillasi. Kuitit, varmuuskopiot ja mobiilisovelluksen tilannekuva tallennetaan valitsemaasi tallennuskansioon. Jos kansiota synkronoi palvelu, kuten iCloud Drive, Dropbox, Google Drive tai OneDrive, palvelu säilyttää ja synkronoi tiedostot omien ehtojensa mukaan. Mac-sovellus ottaa yhteyttä internetiin vain Metsätilat-sivun kartan ja, jos otat mobiilisovelluksen käyttöön, iCloud-yhteyden takia (katso alta).
 
 ## Ulkopuoliset palvelut
 
 Sovelluksessa ei ole mainonta-, analytiikka- tai virheraportointipalveluja. Mukana ovat vain nämä:
 
 - Itse valitsemasi kansion synkronointi.
-- Metsätilat-sivun kartta. Applen kartta ladataan Applen karttapalvelusta. Jos tallennat asetuksiin oman Maanmittauslaitoksen API-avaimesi, maastokartta, taustakartta ja ortokuva ladataan Maanmittauslaitoksen avoimesta karttapalvelusta. Palvelut näkevät, mitä karttaruutuja haetaan, eli suunnilleen katsomasi alueen, mutta eivät kirjanpitoasi. Avain säilyy vain Macin Avainnipussa.
+- iCloud (Applen CloudKit, oma yksityinen tietokantasi), jos käytät mobiilisovellusta iCloud-yhteydellä: Macin tilannekuva luvuista, puhelimesta lähetetyt kuitit ja päiväkirjamerkinnät kuvineen sekä kuvien pienet esikatselukuvat kulkevat Apple ID:si iCloudin kautta. Ne näkyvät vain samalla Apple ID:llä kirjautuneille laitteillesi, eivät meille. Lähetetyt kuitit ja merkinnät poistuvat iCloudista, kun Mac on tuonut ne.
+- Metsätilat-sivun kartta. Applen kartta ladataan Applen karttapalvelusta. Jos tallennat asetuksiin oman Maanmittauslaitoksen API-avaimesi, maastokartta, taustakartta ja ortokuva ladataan Maanmittauslaitoksen avoimesta karttapalvelusta. Palvelut näkevät, mitä karttaruutuja haetaan, eli suunnilleen katsomasi alueen, mutta eivät kirjanpitoasi. Avain säilyy Macin Avainnipussa, ja jos käytät mobiilisovellusta iCloud-yhteydellä, se kulkee puhelimen karttaa varten salattuna iCloudissa ja säilyy puhelimessa.
+
+## Vikailmoitus
+
+Ohje-valikon **Ilmoita viasta…** ja puhelimen **Tietoja → Ilmoita viasta** kokoavat tukeen lähetettävän viestin valmiiksi: sovelluksen, käyttöjärjestelmän ja tietokannan versiot, laitemallin, asetusten tilan ja viimeisimpien virheiden ajan, paikan ja tyypin. Kirjauksia, summia, kuittien tekstejä, tiedostonimiä tai kansiopolkuja ei ole mukana. Näet viestin ennen lähettämistä ja voit muokata sitä. Tiedot lähtevät vain, kun itse lähetät viestin omasta sähköpostistasi.
 
 ## Lapset
 

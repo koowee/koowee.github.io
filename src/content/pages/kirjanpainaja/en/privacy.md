@@ -1,7 +1,7 @@
 ---
 title: "Kirjanpainaja privacy policy"
 description: "How Kirjanpainaja handles your data: your books stay on your Mac and in the folder you choose."
-lastUpdated: 2026-12-12
+lastUpdated: 2026-12-15
 ---
 ## Summary
 
@@ -20,14 +20,19 @@ In a diary entry, **Ehdota sijainnista** (suggest from location) asks for locati
 
 ## Where it is stored
 
-The bookkeeping database is stored in the app's own container on your Mac. Receipts, backups and the mobile snapshot are stored in the storage folder you choose. If that folder is synced by a service such as iCloud Drive, Dropbox, Google Drive or OneDrive, that service stores and syncs the files under its own terms. The Mac app connects to the internet only for the map on the Metsätilat page (see below).
+The bookkeeping database is stored in the app's own container on your Mac. Receipts, backups and the mobile snapshot are stored in the storage folder you choose. If that folder is synced by a service such as iCloud Drive, Dropbox, Google Drive or OneDrive, that service stores and syncs the files under its own terms. The Mac app connects to the internet only for the map on the Metsätilat page and, if you turn on the mobile app, for its iCloud connection (see below).
 
 ## Third-party services
 
 The app contains no advertising, analytics or crash-reporting services. Only these are involved:
 
 - The folder sync you choose yourself.
-- The map on the Metsätilat page. Apple's map is loaded from Apple's map service. If you save your own National Land Survey of Finland (Maanmittauslaitos) API key in Settings, the topographic map, background map and orthophoto are loaded from its open map service. These services see which map tiles are fetched, roughly the area you look at, but not your books. The key stays only in your Mac's Keychain.
+- iCloud (Apple's CloudKit, your own private database), if you use the mobile app with the iCloud connection: the Mac's snapshot of the figures, receipts and diary entries with photos sent from the phone, and small previews of the photos travel through your Apple ID's iCloud. Only your devices signed in with the same Apple ID can see them, not us. Sent receipts and entries are removed from iCloud once the Mac has imported them.
+- The map on the Metsätilat page. Apple's map is loaded from Apple's map service. If you save your own National Land Survey of Finland (Maanmittauslaitos) API key in Settings, the topographic map, background map and orthophoto are loaded from its open map service. These services see which map tiles are fetched, roughly the area you look at, but not your books. The key stays in your Mac's Keychain, and if you use the mobile app with the iCloud connection it travels encrypted in iCloud for the phone's map and is kept on the phone.
+
+## Bug reports
+
+**Ilmoita viasta…** in the Help menu, and **Tietoja → Ilmoita viasta** on the phone, prepare a message to support: the app, system and database versions, the device model, the state of the settings, and the time, place and kind of the latest errors. Entries, amounts, receipt text, file names and folder paths are never included. You see the message before sending and can edit it. Nothing is sent unless you send the message yourself from your own email.
 
 ## Children
 
