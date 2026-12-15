@@ -18,6 +18,8 @@ Receipt text is read on the device, and receipts are never sent anywhere to be r
 
 In a diary entry, **Ehdota sijainnista** (suggest from location) asks for location access the first time you use it (only while the app is in use). The location is read once on the device to pick a forest stand. It is never stored or sent anywhere; only the chosen stand's id goes to the Mac.
 
+In the diary, **Mittaa ala** (measure area) uses your location to measure an area while you walk its boundary or the work area. Measuring can go on with the screen off (iOS then shows the blue location indicator), but the permission is still only while the app is in use. The walked track is kept only on the phone until the measurement is done or discarded, and is then deleted. Only the area figure goes to the Mac. The track is never sent anywhere.
+
 ## Where it is stored
 
 The bookkeeping database is stored in the app's own container on your Mac. Receipts, backups and the mobile snapshot are stored in the storage folder you choose. If that folder is synced by a service such as iCloud Drive, Dropbox, Google Drive or OneDrive, that service stores and syncs the files under its own terms. The Mac app connects to the internet only for the map on the Metsätilat page and, if you turn on the mobile app, for its iCloud connection (see below).

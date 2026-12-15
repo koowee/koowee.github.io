@@ -18,6 +18,8 @@ Kuitin tekstin lukeminen tehdään laitteella, eikä kuittia lähetetä minnekä
 
 Päiväkirjamerkinnässä **Ehdota sijainnista** pyytää luvan sijaintiin, kun käytät sitä ensimmäisen kerran (vain sovelluksen ollessa käytössä). Sijainti katsotaan kerran laitteella, ja sen perusteella valitaan metsäkuvio. Sijaintia ei tallenneta eikä lähetetä minnekään, vaan Macille menee vain valitun kuvion tunnus.
 
+Päiväkirjan **Mittaa ala** käyttää sijaintia pinta-alan mittaamiseen, kun kierrät alueen rajan tai kuljet työalueen. Mittaus voi jatkua näytön ollessa pois päältä (iOS näyttää silloin sinisen sijaintimerkin), mutta lupa on edelleen vain sovelluksen käytön ajaksi. Kuljettu reitti tallennetaan vain puhelimeen siihen asti, kun mittaus on valmis tai hylätty, ja poistetaan sitten. Macille menee vain pinta-alan luku. Reittiä ei lähetetä minnekään.
+
 ## Missä tiedot säilyvät
 
 Kirjanpidon tietokanta on sovelluksen omassa säilössä Macillasi. Kuitit, varmuuskopiot ja mobiilisovelluksen tilannekuva tallennetaan valitsemaasi tallennuskansioon. Jos kansiota synkronoi palvelu, kuten iCloud Drive, Dropbox, Google Drive tai OneDrive, palvelu säilyttää ja synkronoi tiedostot omien ehtojensa mukaan. Mac-sovellus ottaa yhteyttä internetiin vain Metsätilat-sivun kartan ja, jos otat mobiilisovelluksen käyttöön, iCloud-yhteyden takia (katso alta).
