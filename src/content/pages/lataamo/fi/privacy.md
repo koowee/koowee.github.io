@@ -1,7 +1,7 @@
 ---
 title: "Lataamon tietosuojaseloste"
 description: "Miten Lataamo käsittelee tietojasi: ei tilejä, ei Lataamon omia palvelimia, ei mainoksia eikä seurantaa."
-lastUpdated: 2026-12-09
+lastUpdated: 2026-12-12
 ---
 ## Lyhyesti
 
@@ -21,6 +21,7 @@ Kaikki pysyy iPhonessasi. Widget ja Siri lukevat samoja tietoja puhelimen sisäl
 ## Ulkopuoliset palvelut
 
 - **Digitraffic** (Fintraffic) tarjoaa avoimen latausdatan. Sovellus lataa samat julkiset listat jokaiselle käyttäjälle, eikä pyynnöissä ole sijaintia tai muita tietoja sinusta. Kuten missä tahansa internetpyynnössä, Fintrafficin palvelimet näkevät IP-osoitteesi. Siihen sovelletaan Fintrafficin tietosuojakäytäntöä.
+- **Lataamon verkkosivu** (koowee.github.io, GitHub Pages) jakaa hintalisän: tiedoston [hintalisa.json](https://koowee.github.io/lataamo/hintalisa.json), jossa on niiden operaattoreiden omat hinnat, jotka eivät ilmoita hintaa avoimeen dataan. Sovellus lataa saman tiedoston kerran päivässä jokaiselle käyttäjälle, eikä pyynnössä ole sijaintia tai muita tietoja sinusta. Kuten missä tahansa internetpyynnössä, GitHubin palvelimet näkevät IP-osoitteesi. Siihen sovelletaan GitHubin tietosuojakäytäntöä.
 - **Ilmatieteen laitos** (avoin data, lisenssi CC BY 4.0) antaa sääennusteen. Sään mukaan on Talviarvion oletusvalinta, ja sen voi vaihtaa kohdassa Asetukset → Auto → Talviarvio. Kun Talviarvio on Sään mukaan eikä auton omaa toimintamatkaa ole käytössä, sovellus hakee ennusteen reitin kolmelle pisteelle: lähtöpaikalle, reitin keskikohdalle ja määränpäälle. Pisteet pyöristetään noin kilometrin tarkkuuteen (kaksi desimaalia). Pyynnössä on myös tunti, jona olet kussakin pisteessä. Pyynnössä ei ole tiliä, avainta eikä tunnistetta. Kuten missä tahansa internetpyynnössä, Ilmatieteen laitoksen palvelimet näkevät IP-osoitteesi. Siihen sovelletaan Ilmatieteen laitoksen tietosuojakäytäntöä.
 - **Applen karttapalvelut** (MapKit) laskevat ajomatkat latureille, matkan reitin ja taukopaikkojen kahvilat ja ravintolat sekä hakevat kirjoittamasi paikan tai kartalta valitsemasi paikan osoitteen. Näissä pyynnöissä Applelle lähtevät reitin alku- ja loppupiste, hakusana ja sijainnin lähialue tai kartalta valitun kohdan sijainti. Apple Kartat avautuu myös, kun pyydät reittiohjeet. Niihin sovelletaan Applen tietosuojakäytäntöä.
 - **Google Maps** (vapaaehtoinen): jos valitset asetuksista navigointisovellukseksi Google Mapsin, Navigoi-napit ja Siri avaavat reittiohjeet asemalle Google Mapsissa. Kun napautat reitillä ”Avaa Google Mapsissa”, reitin kohde ja latauspaikat (ja kirjoittamasi lähtöpaikka) avautuvat Google Mapsissa. Lataamo ei lähetä Googlelle mitään muuten. Google Mapsiin sovelletaan Googlen tietosuojakäytäntöä.

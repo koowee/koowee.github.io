@@ -1,7 +1,7 @@
 ---
 title: "Kirjanpainajan tietosuojaseloste"
 description: "Miten Kirjanpainaja käsittelee tietojasi: kirjanpitosi pysyy Macillasi ja valitsemassasi kansiossa."
-lastUpdated: 2026-11-10
+lastUpdated: 2026-12-12
 ---
 ## Lyhyesti
 
@@ -9,19 +9,25 @@ Kirjanpainaja säilyttää kirjanpitosi omalla Macillasi ja valitsemassasi kansi
 
 ## Käsiteltävät tiedot
 
-- Kirjanpitosi: kirjaukset, kategoriat, matkat, konetunnit, poistot ja vuosiasetukset.
+- Kirjanpitosi: kirjaukset, kategoriat, matkat ja päiväkirjamerkinnät, konetunnit, poistot ja vuosiasetukset.
+- Metsätilojesi metsäsuunnitelma, jos tuot sen Metsään.fi-tiedostosta: kuviot rajoineen ja toimenpiteet. Omistajatietoja ei lueta eikä tallenneta.
 - Kuitit, jotka liität, skannaat tai kuvaat.
-- iPhonessa ja iPadissa: skannaamasi tai valitsemasi kuitit sekä Macin kirjoittama lukujen tilannekuva.
+- iPhonessa ja iPadissa: skannaamasi tai valitsemasi kuitit, päiväkirjamerkinnät kuvineen sekä Macin kirjoittama lukujen tilannekuva.
 
-Kuitin tekstin lukeminen tehdään laitteella, eikä kuittia lähetetä minnekään luettavaksi. iPhone ja iPad pyytävät kameran käyttöoikeutta vain kuittien skannaamiseen.
+Kuitin tekstin lukeminen tehdään laitteella, eikä kuittia lähetetä minnekään luettavaksi. iPhone ja iPad pyytävät kameran käyttöoikeutta vain kuittien skannaamiseen ja päiväkirjamerkinnän kuvaan.
+
+Päiväkirjamerkinnässä **Ehdota sijainnista** pyytää luvan sijaintiin, kun käytät sitä ensimmäisen kerran (vain sovelluksen ollessa käytössä). Sijainti katsotaan kerran laitteella, ja sen perusteella valitaan metsäkuvio. Sijaintia ei tallenneta eikä lähetetä minnekään, vaan Macille menee vain valitun kuvion tunnus.
 
 ## Missä tiedot säilyvät
 
-Kirjanpidon tietokanta on sovelluksen omassa säilössä Macillasi. Kuitit, varmuuskopiot ja mobiilisovelluksen tilannekuva tallennetaan valitsemaasi tallennuskansioon. Jos kansiota synkronoi palvelu, kuten iCloud Drive, Dropbox, Google Drive tai OneDrive, palvelu säilyttää ja synkronoi tiedostot omien ehtojensa mukaan. Mac-sovellus itse ei ota yhteyttä internetiin.
+Kirjanpidon tietokanta on sovelluksen omassa säilössä Macillasi. Kuitit, varmuuskopiot ja mobiilisovelluksen tilannekuva tallennetaan valitsemaasi tallennuskansioon. Jos kansiota synkronoi palvelu, kuten iCloud Drive, Dropbox, Google Drive tai OneDrive, palvelu säilyttää ja synkronoi tiedostot omien ehtojensa mukaan. Mac-sovellus ottaa yhteyttä internetiin vain Metsätilat-sivun kartan takia (katso alta).
 
 ## Ulkopuoliset palvelut
 
-Sovellukseen ei ole rakennettu yhtään. Siinä ei ole mainonta-, analytiikka- tai virheraportointipalveluja. Ainoa mukana oleva palvelu on itse valitsemasi kansion synkronointi.
+Sovelluksessa ei ole mainonta-, analytiikka- tai virheraportointipalveluja. Mukana ovat vain nämä:
+
+- Itse valitsemasi kansion synkronointi.
+- Metsätilat-sivun kartta. Applen kartta ladataan Applen karttapalvelusta. Jos tallennat asetuksiin oman Maanmittauslaitoksen API-avaimesi, maastokartta, taustakartta ja ortokuva ladataan Maanmittauslaitoksen avoimesta karttapalvelusta. Palvelut näkevät, mitä karttaruutuja haetaan, eli suunnilleen katsomasi alueen, mutta eivät kirjanpitoasi. Avain säilyy vain Macin Avainnipussa.
 
 ## Lapset
 
