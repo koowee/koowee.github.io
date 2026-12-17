@@ -2,7 +2,7 @@
 title: "Kirjanpainajan tuki"
 description: "Kirjanpainajan käyttöönotto Macilla, iPhonella ja iPadilla, usein kysyttyä ja yhteystiedot."
 ---
-[Ohje](/fi/kirjanpainaja/guide/) kertoo sovelluksen kaikista osista. Se on tiivistelmä Mac-sovelluksen omasta ohjeesta, joka on kohdassa **Ohje → Kirjanpainajan ohje**.
+[Ohje](/fi/kirjanpainaja/guide/) kertoo sovelluksen kaikista osista, myös iPhonen ja iPadin sovelluksesta. Se on tiivistelmä Mac-sovelluksen omasta ohjeesta, joka on kohdassa **Ohje → Kirjanpainajan ohje**.
 
 ## Aloitus
 
@@ -29,7 +29,7 @@ Tietokanta on sovelluksen omassa säilössä Macillasi, ja kuitit ovat tallennus
 <details>
 <summary>Miksi iPhone tai iPad ei näytä uusimpia lukuja?</summary>
 
-Mobiilisovellus näyttää tilannekuvan, jonka Mac kirjoittaa kohdassa Asetukset → Yleiset → Mobiilisovellus. Päivitä se Macilla, odota kansion synkronointia ja vedä mobiilisovelluksessa alas päivittääksesi. Dropbox, Google Drive ja OneDrive voivat näyttää puhelimelle vanhaa versiota. Silloin luvuille kannattaa valita iCloud Driven mobiilikansio, katso [ohje](/fi/kirjanpainaja/guide/#iphone-ja-ipad).
+Mobiilisovellus näyttää tilannekuvan, jonka Mac kirjoittaa kohdassa Asetukset → Mobiili ja iCloud → Mobiilisovellus. Päivitä se Macilla, odota kansion synkronointia ja vedä mobiilisovelluksessa alas päivittääksesi. Dropbox, Google Drive ja OneDrive voivat näyttää puhelimelle vanhaa versiota. Silloin luvuille kannattaa valita iCloud Driven mobiilikansio, katso [ohje](/fi/kirjanpainaja/guide/#iphone-ja-ipad).
 </details>
 
 <details>
