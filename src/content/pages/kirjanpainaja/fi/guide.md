@@ -126,6 +126,7 @@ Metsätalouden pysty- tai hankintakauppa on **puukauppa**. Sille annetaan metsä
 - **Kuvat…** näyttää kaikki tilan kuvat vuosittain, ja sieltä voi tuoda tilan omia kuvia.
 - **Vuosikooste** näyttää vuoden käynnit, kilometrit, rahat ja tehdyt työt kuvioittain.
 - **Vuosikello** näyttää tulevat, vuodettomat ja tehdyt työt vuosittain ja työlajeittain, myös kaikilta tiloilta yhdessä. Myöhästyneet työt, avoimet havainnot ja puukaupat näkyvät omina riveinään.
+- **Puusto** näyttää tilan puuston kuutiot, vuotuisen kasvun ja suuntaa-antavan hakkuuarvon kuvioittain. Kantohinnat haetaan hinta-alueittain Luken tilastotietokannasta (lähde Metsäteollisuus ry, CC BY 4.0), ja omat hinnat menevät niiden edelle. Arvo ei ole kauppahinta. Yleiskatsauksen kortti **Metsävarallisuus (arvio)** laskee tilat yhteen.
 - Metsätalouden kirjaukselle voi valita metsätilan ja kuvion. **Tilojen rahat** vertaa tilojen tuloja ja kuluja. Summat ovat tuloverosummia, eikä tila muuta veroilmoitusten lukuja.
 
 ### Metsäsuunnitelma ja kartta

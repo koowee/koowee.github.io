@@ -34,6 +34,7 @@ Sovelluksessa ei ole mainonta-, analytiikka- tai virheraportointipalveluja. Muka
 - Itse valitsemasi kansion synkronointi.
 - iCloud (Applen CloudKit, oma yksityinen tietokantasi), jos käytät mobiilisovellusta iCloud-yhteydellä: Macin tilannekuva luvuista, puhelimesta lähetetyt kuitit ja päiväkirjamerkinnät kuvineen sekä kuvien pienet esikatselukuvat kulkevat Apple ID:si iCloudin kautta. Ne näkyvät vain samalla Apple ID:llä kirjautuneille laitteillesi, eivät meille. Lähetetyt kuitit ja merkinnät poistuvat iCloudista, kun Mac on tuonut ne.
 - Metsätilat-sivun kartta. Applen kartta ladataan Applen karttapalvelusta. Jos tallennat asetuksiin oman Maanmittauslaitoksen API-avaimesi, maastokartta, taustakartta ja ortokuva ladataan Maanmittauslaitoksen avoimesta karttapalvelusta. Palvelut näkevät, mitä karttaruutuja haetaan, eli suunnilleen katsomasi alueen, mutta eivät kirjanpitoasi. Avain säilyy Macin Avainnipussa, ja jos käytät mobiilisovellusta iCloud-yhteydellä, se kulkee puhelimen karttaa varten salattuna iCloudissa ja säilyy puhelimessa.
+- Puusto-näkymän kantohinnat. Kun painat **Päivitä hinnat Lukesta**, sovellus hakee valitsemasi hinta-alueen kantohinnat Luonnonvarakeskuksen avoimesta tilastotietokannasta (statdb.luke.fi). Pyynnössä lähtee vain hinta-alue, ei tilojesi, puustosi tai kirjanpitosi tietoja.
 
 ## Vikailmoitus
 

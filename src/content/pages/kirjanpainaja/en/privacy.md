@@ -34,6 +34,7 @@ The app contains no advertising, analytics or crash-reporting services. Only the
 - The folder sync you choose yourself.
 - iCloud (Apple's CloudKit, your own private database), if you use the mobile app with the iCloud connection: the Mac's snapshot of the figures, receipts and diary entries with photos sent from the phone, and small previews of the photos travel through your Apple ID's iCloud. Only your devices signed in with the same Apple ID can see them, not us. Sent receipts and entries are removed from iCloud once the Mac has imported them.
 - The map on the Metsätilat page. Apple's map is loaded from Apple's map service. If you save your own National Land Survey of Finland (Maanmittauslaitos) API key in Settings, the topographic map, background map and orthophoto are loaded from its open map service. These services see which map tiles are fetched, roughly the area you look at, but not your books. The key stays in your Mac's Keychain, and if you use the mobile app with the iCloud connection it travels encrypted in iCloud for the phone's map and is kept on the phone.
+- Stumpage prices in the Puusto view. When you press **Päivitä hinnat Lukesta**, the app fetches the stumpage prices of the price region you chose from the open statistics database of Natural Resources Institute Finland (statdb.luke.fi). The request carries only the price region, nothing about your estates, timber or books.
 
 ## Bug reports
 
