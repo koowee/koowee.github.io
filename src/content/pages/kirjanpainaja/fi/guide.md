@@ -142,6 +142,7 @@ Kuviot tuodaan Metsään.fi:stä tai lisätään itse. Jokaisella kuviolla on om
 - **Havainnot** pitää kirjaa tuhoista ja muista maastossa nähdyistä asioista vakavuuksineen. Avoimen havainnon kuviossa on kartalla varoitusmerkki. Myrsky- ja hyönteishavainnossa on linkki Metsäkeskuksen sivulle Tuhot metsissä.
 - **Kuvat** kokoaa kuvion kuvat vuosittain. **Vertaa…** näyttää kaksi kuvaa vierekkäin, ja **Tuo kuvia…** tuo vanhoja kuvia ilman päiväkirjamerkintää.
 - **Lisätaso** näyttää kartalla Suomen metsäkeskuksen avoimen tason: puuston pituuden, maaston kosteuden tai korjuukelpoisuuden. Selitteessä ovat värit, peittävyys ja klikatun kohdan arvo (puhelimessa pidä sormea kartalla). Tasot eivät tarvitse avainta.
+- **Metsätuhot**: Lisätasoissa ovat myös Hyönteistuhohakkuut ja Myrskytuhohakkuut (Metsäkeskukselle ilmoitetut tuhohakkuut tältä ja kahdelta edelliseltä vuodelta) sekä Kirjanpainajariski (Metsäkeskuksen riskiruudut). Tilan tiedoissa on kohta Metsätuhot lähistöllä: tuhohakkuut 5 km säteellä ja kuvioille osuva riski, haettuna kerran päivässä. Varttuneelle kuusikuviolle, jonka lähellä on tuore hyönteistuhohakkuu tai merkittävä riski, tulee kuvion tietoihin ja Vuosikelloon rivi Tarkista kirjanpainaja. Sama näkyy puhelimessa ja iPadissa.
 
 ### Konetunnit
 
