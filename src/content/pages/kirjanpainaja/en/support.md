@@ -2,7 +2,7 @@
 title: "Kirjanpainaja support"
 description: "Getting started with Kirjanpainaja on the Mac, iPhone and iPad, common questions and how to get help."
 ---
-The [guide](/kirjanpainaja/guide/) covers every part of the app. It is a summary of the Mac app's own guide, under **Ohje → Kirjanpainajan ohje** (Help → Kirjanpainaja guide).
+The [guide](/kirjanpainaja/guide/) sums up the app in English. The [full guide](/fi/kirjanpainaja/guide/) is in Finnish, like the app, and covers every part of it, the iPhone and iPad app included. It is a summary of the Mac app's own guide, under **Ohje → Kirjanpainajan ohje** (Help → Kirjanpainaja guide).
 
 ## Getting started
 
@@ -29,7 +29,7 @@ The database is stored in the app's own container on your Mac, and receipts are 
 <details>
 <summary>Why does the iPhone or iPad app not show my latest figures?</summary>
 
-The mobile app shows a snapshot that the Mac writes under Asetukset → Yleiset → Mobiilisovellus. Update it on the Mac, wait for your folder to sync, then pull down to reload in the mobile app. Dropbox, Google Drive and OneDrive can show the phone an older copy. In that case choose an iCloud Drive mobile folder for the figures, see the [guide](/kirjanpainaja/guide/#iphone-and-ipad).
+The mobile app shows a snapshot that the Mac writes under Asetukset → Mobiili ja iCloud → Mobiilisovellus. Update it on the Mac, wait for your folder to sync, then pull down to reload in the mobile app. Dropbox, Google Drive and OneDrive can show the phone an older copy. In that case choose an iCloud Drive mobile folder for the figures, see the [guide (in Finnish)](/fi/kirjanpainaja/guide/#iphone-ja-ipad).
 </details>
 
 <details>
@@ -47,7 +47,7 @@ Only by unlocking it with a written reason. The reason and the earlier figures a
 <details>
 <summary>Can I import my old bookkeeping from another program?</summary>
 
-You can import past years as history on the Import page with Tuo vanha vuosi taulukosta… (Import an earlier year from a spreadsheet). Export the old bookkeeping from the program as a CSV or Excel file. History appears in Analysis for comparison, but has no tax returns. See the [guide](/kirjanpainaja/guide/#getting-started).
+You can import past years as history on the Import page with Tuo vanha vuosi taulukosta… (Import an earlier year from a spreadsheet). Export the old bookkeeping from the program as a CSV or Excel file. History appears in Analysis for comparison, but has no tax returns. See the [guide (in Finnish)](/fi/kirjanpainaja/guide/).
 </details>
 
 <details>

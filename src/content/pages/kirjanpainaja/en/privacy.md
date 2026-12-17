@@ -1,7 +1,7 @@
 ---
 title: "Kirjanpainaja privacy policy"
 description: "How Kirjanpainaja handles your data: your books stay on your Mac and in the folder you choose."
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-17
 ---
 ## Summary
 
@@ -11,12 +11,15 @@ Kirjanpainaja keeps your bookkeeping on your own Mac and in a folder you choose.
 
 - Your bookkeeping: entries, categories, trips and diary entries, machine hours, depreciation and year settings.
 - Your forest estates' forest plan, if you import it from a Metsään.fi file: stands with their outlines and planned work. Owner details are neither read nor stored.
+- Your forest estates' own details that you type or attach: property ID, municipality, area, ownership share, documents, observations, timber sales and photos.
 - Receipts you attach, scan or photograph.
 - On the iPhone and iPad: receipts you scan or pick, diary entries with their photos, and a read-only snapshot of the figures that your Mac writes.
 
 Receipt text is read on the device, and receipts are never sent anywhere to be read. The iPhone and iPad ask for camera access only to scan receipts and to photograph a diary entry.
 
 In a diary entry, **Ehdota sijainnista** (suggest from location) asks for location access the first time you use it (only while the app is in use). The location is read once on the device to pick a forest stand. It is never stored or sent anywhere; only the chosen stand's id goes to the Mac.
+
+A watch or workout track (GPX, FIT or TCX) that you use to work out an area is read on the device. The track is not sent anywhere and is not saved in the entry.
 
 In the diary, **Mittaa ala** (measure area) uses your location to measure an area while you walk its boundary or the work area. Measuring can go on with the screen off (iOS then shows the blue location indicator), but the permission is still only while the app is in use. The walked track is kept only on the phone until the measurement is done or discarded, and is then deleted. Only the area figure goes to the Mac. The track is never sent anywhere.
 

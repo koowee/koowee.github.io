@@ -1,7 +1,7 @@
 ---
 title: "Kirjanpainajan tietosuojaseloste"
 description: "Miten Kirjanpainaja käsittelee tietojasi: kirjanpitosi pysyy Macillasi ja valitsemassasi kansiossa."
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-17
 ---
 ## Lyhyesti
 
@@ -11,12 +11,15 @@ Kirjanpainaja säilyttää kirjanpitosi omalla Macillasi ja valitsemassasi kansi
 
 - Kirjanpitosi: kirjaukset, kategoriat, matkat ja päiväkirjamerkinnät, konetunnit, poistot ja vuosiasetukset.
 - Metsätilojesi metsäsuunnitelma, jos tuot sen Metsään.fi-tiedostosta: kuviot rajoineen ja toimenpiteet. Omistajatietoja ei lueta eikä tallenneta.
+- Metsätilojen omat tiedot, jotka kirjoitat tai liität: kiinteistötunnus, kunta, pinta-ala, omistusosuus, asiakirjat, havainnot, puukaupat ja kuvat.
 - Kuitit, jotka liität, skannaat tai kuvaat.
 - iPhonessa ja iPadissa: skannaamasi tai valitsemasi kuitit, päiväkirjamerkinnät kuvineen sekä Macin kirjoittama lukujen tilannekuva.
 
 Kuitin tekstin lukeminen tehdään laitteella, eikä kuittia lähetetä minnekään luettavaksi. iPhone ja iPad pyytävät kameran käyttöoikeutta vain kuittien skannaamiseen ja päiväkirjamerkinnän kuvaan.
 
 Päiväkirjamerkinnässä **Ehdota sijainnista** pyytää luvan sijaintiin, kun käytät sitä ensimmäisen kerran (vain sovelluksen ollessa käytössä). Sijainti katsotaan kerran laitteella, ja sen perusteella valitaan metsäkuvio. Sijaintia ei tallenneta eikä lähetetä minnekään, vaan Macille menee vain valitun kuvion tunnus.
+
+Kellon tai liikuntasovelluksen jälki (GPX, FIT tai TCX), josta lasket pinta-alan, luetaan laitteella. Jälkeä ei lähetetä minnekään, eikä sitä tallenneta merkintään.
 
 Päiväkirjan **Mittaa ala** käyttää sijaintia pinta-alan mittaamiseen, kun kierrät alueen rajan tai kuljet työalueen. Mittaus voi jatkua näytön ollessa pois päältä (iOS näyttää silloin sinisen sijaintimerkin), mutta lupa on edelleen vain sovelluksen käytön ajaksi. Kuljettu reitti tallennetaan vain puhelimeen siihen asti, kun mittaus on valmis tai hylätty, ja poistetaan sitten. Macille menee vain pinta-alan luku. Reittiä ei lähetetä minnekään.
 
