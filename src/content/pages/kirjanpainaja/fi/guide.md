@@ -141,6 +141,7 @@ Kuviot tuodaan Metsään.fi:stä tai lisätään itse. Jokaisella kuviolla on om
 - Kuvion **Suunnitelma**-osassa työn vuoden voi muuttaa, ja **Lisää oma…** lisää oman työn. Työ on tehty, kun päiväkirjamerkintä kuittaa sen tai Metsään.fi on merkinnyt sen tehdyksi.
 - **Havainnot** pitää kirjaa tuhoista ja muista maastossa nähdyistä asioista vakavuuksineen. Avoimen havainnon kuviossa on kartalla varoitusmerkki. Myrsky- ja hyönteishavainnossa on linkki Metsäkeskuksen sivulle Tuhot metsissä.
 - **Kuvat** kokoaa kuvion kuvat vuosittain. **Vertaa…** näyttää kaksi kuvaa vierekkäin, ja **Tuo kuvia…** tuo vanhoja kuvia ilman päiväkirjamerkintää.
+- **Lisätaso** näyttää kartalla Suomen metsäkeskuksen avoimen tason: puuston pituuden, maaston kosteuden tai korjuukelpoisuuden. Selitteessä ovat värit, peittävyys ja klikatun kohdan arvo (puhelimessa pidä sormea kartalla). Tasot eivät tarvitse avainta.
 
 ### Konetunnit
 
