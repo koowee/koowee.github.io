@@ -2,7 +2,7 @@
 title: "Kirjanpainajan tuki"
 description: "Kirjanpainajan käyttöönotto Macilla, iPhonella ja iPadilla, usein kysyttyä ja yhteystiedot."
 ---
-[Ohje](/fi/kirjanpainaja/guide/) kertoo sovelluksen kaikista osista. Se on tiivistelmä Mac-sovelluksen omasta ohjeesta, joka on kohdassa **Ohje → Kirjanpainajan ohje**.
+[Ohje](/fi/kirjanpainaja/guide/) kertoo sovelluksen kaikista osista, myös iPhonen ja iPadin sovelluksesta. Se on tiivistelmä Mac-sovelluksen omasta ohjeesta, joka on kohdassa **Ohje → Kirjanpainajan ohje**.
 
 ## Aloitus
 
@@ -10,7 +10,7 @@ description: "Kirjanpainajan käyttöönotto Macilla, iPhonella ja iPadilla, use
 2. Valitse toimialasi, joka määrää aloituskategoriat.
 3. Lisää kirjauksia, liitä kuitit ja tarkista luvut kohdasta **Veroilmoitukset**.
 
-iPhone- ja iPad-sovellusta varten valitse sama tallennuskansio Tiedostoissa. Skannaamasi kuitit menevät kansion kohtaan *Kirjanpainaja/Saapuneet*, ja Mac kirjaa ne tavalliseen tapaan.
+iPhone- ja iPad-sovellusta varten laita Macilla päälle **Asetukset → Mobiili ja iCloud → Mobiilisovellus** ja paina puhelimessa **Etsi Mac iCloudista**. Laitteilla pitää olla sama Apple ID. Lähettämäsi kuitit tulevat Macin **Saapuneet**-sivulle ja päiväkirjamerkinnät Macin päiväkirjaan. Yhteyden voi tehdä myös yhteisen tallennuskansion kautta, katso [ohje](/fi/kirjanpainaja/guide/#iphone-ja-ipad).
 
 ## Usein kysyttyä
 
@@ -29,7 +29,7 @@ Tietokanta on sovelluksen omassa säilössä Macillasi, ja kuitit ovat tallennus
 <details>
 <summary>Miksi iPhone tai iPad ei näytä uusimpia lukuja?</summary>
 
-Mobiilisovellus näyttää tilannekuvan, jonka Mac kirjoittaa kohdassa Asetukset → Yleiset → Mobiilisovellus. Päivitä se Macilla, odota kansion synkronointia ja vedä mobiilisovelluksessa alas päivittääksesi. Dropbox, Google Drive ja OneDrive voivat näyttää puhelimelle vanhaa versiota. Silloin luvuille kannattaa valita iCloud Driven mobiilikansio, katso [ohje](/fi/kirjanpainaja/guide/#iphone-ja-ipad).
+Mobiilisovellus näyttää tilannekuvan, jonka Mac kirjoittaa kohdassa Asetukset → Mobiili ja iCloud → Mobiilisovellus. Avaa Kirjanpainaja Macilla ja vedä mobiilisovelluksessa alas päivittääksesi. iCloud-yhteydellä luvut tulevat yleensä muutamassa sekunnissa. Jos yhteys on tallennuskansion kautta, odota kansion synkronointia: Dropbox, Google Drive ja OneDrive voivat näyttää puhelimelle vanhaa versiota. Silloin luvuille kannattaa valita iCloud Driven mobiilikansio, katso [ohje](/fi/kirjanpainaja/guide/#iphone-ja-ipad).
 </details>
 
 <details>

@@ -253,18 +253,18 @@ test('Revontulet guide has the eleven in-app topics, the aurora guide, and its s
   }
 });
 
-// Kirjanpainaja guide: a summary of the Mac app's Help, one section per area.
+// Kirjanpainaja guide (koowee/Apps#1171): the Finnish guide follows the Mac app's Help and sidebar and has the
+// whole iPhone and iPad help, since the phone app has none of its own; the English page is a short summary.
 const KIRJANPAINAJA_TOPICS = {
-  en: ['What Kirjanpainaja is', 'Getting started', 'The year from January to closing', 'Overview and analysis',
-    'Entries and receipts', 'VAT', 'Invoicing', 'Contracts and warranties', 'Payments and bank statements',
-    'Trips, machine hours and depreciation', 'Tax returns', 'Closing and locking the year', 'iPhone and iPad',
-    'Data, backups and restoring'],
-  fi: ['Mikä Kirjanpainaja on', 'Käyttöönotto', 'Vuoden kulku', 'Yleiskatsaus ja Analyysi', 'Kirjaukset ja kuitit',
-    'ALV', 'Laskutus', 'Sopimukset ja takuut', 'Maksut ja tiliotteet', 'Matkat, konetunnit ja poistot',
-    'Veroilmoitukset', 'Vuoden päättäminen ja lukitus', 'iPhone ja iPad', 'Tiedot, varmuuskopiot ja palautus'],
+  en: ['What Kirjanpainaja is', 'Kirjanpainaja Mobiili on iPhone and iPad', 'Your data'],
+  fi: ['Mikä Kirjanpainaja on', 'Käyttöönotto', 'Vuoden kulku', 'Yleiskatsaus ja Analyysi', 'Kirjanpito', 'Myynti',
+    'Metsä', 'Omaisuus', 'Verotus', 'Asetukset', 'iPhone ja iPad', 'Tiedot, varmuuskopiot ja palautus'],
 };
+const KIRJANPAINAJA_FI_SUBTOPICS = ['Päiväkirja ja matkat', 'Metsätilat', 'Metsäsuunnitelma ja kartta',
+  'Sopimukset ja puukaupat', 'Käyttöönotto ja yhteys Maciin', 'Kuitit ja päiväkirja puhelimessa',
+  'Metsä puhelimessa ja iPadilla'];
 
-test('Kirjanpainaja guide has its fourteen topics and its support page links to it', () => {
+test('Kirjanpainaja guide has its topics, the whole phone help in Finnish, and its support page links to it', () => {
   for (const [lang, topics] of Object.entries(KIRJANPAINAJA_TOPICS)) {
     const prefix = lang === 'en' ? '/' : '/fi/';
     const rel = `${prefix.slice(1)}kirjanpainaja/guide`;
@@ -274,6 +274,8 @@ test('Kirjanpainaja guide has its fourteen topics and its support page links to 
     assert.equal([...toc![0].matchAll(/href="#([^"]+)"/g)].length, topics.length, `${rel} toc entries`);
     const plain = text(rel);
     for (const topic of topics) assert.ok(plain.includes(topic), `${rel}: ${topic}`);
+    if (lang === 'fi') for (const topic of KIRJANPAINAJA_FI_SUBTOPICS) assert.ok(plain.includes(topic), `${rel}: ${topic}`);
+    else assert.ok(html.includes('href="/fi/kirjanpainaja/guide/"'), `${rel} links to the Finnish guide`);
     assert.ok(readPage(`${prefix.slice(1)}kirjanpainaja/support`).includes(`href="${prefix}kirjanpainaja/guide/`), `${rel} support → guide`);
   }
 });
