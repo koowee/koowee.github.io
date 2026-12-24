@@ -10,7 +10,7 @@ The [guide](/kirjanpainaja/guide/) sums up the app in English. The [full guide](
 2. Choose your line of business, which sets the starting categories.
 3. Add entries, attach receipts and check the figures under **Veroilmoitukset**.
 
-To use the iPhone or iPad app, choose the same storage folder in Files. Receipts you scan go into the folder's *Kirjanpainaja/Saapuneet*, and the Mac books them as usual.
+To use the iPhone or iPad app, turn on **Asetukset → Mobiili ja iCloud → Mobiilisovellus** on the Mac and press **Etsi Mac iCloudista** (find the Mac in iCloud) on the phone. Both need the same Apple ID. Receipts you send arrive on the Mac's **Saapuneet** page and diary entries in its diary. A shared storage folder works too, see the [guide (in Finnish)](/fi/kirjanpainaja/guide/#iphone-ja-ipad).
 
 ## Frequently asked questions
 
@@ -29,7 +29,7 @@ The database is stored in the app's own container on your Mac, and receipts are 
 <details>
 <summary>Why does the iPhone or iPad app not show my latest figures?</summary>
 
-The mobile app shows a snapshot that the Mac writes under Asetukset → Mobiili ja iCloud → Mobiilisovellus. Update it on the Mac, wait for your folder to sync, then pull down to reload in the mobile app. Dropbox, Google Drive and OneDrive can show the phone an older copy. In that case choose an iCloud Drive mobile folder for the figures, see the [guide (in Finnish)](/fi/kirjanpainaja/guide/#iphone-ja-ipad).
+The mobile app shows a snapshot that the Mac writes under Asetukset → Mobiili ja iCloud → Mobiilisovellus. Open Kirjanpainaja on the Mac, then pull down to reload in the mobile app. Over the iCloud connection the figures usually arrive in seconds. If the connection goes through a storage folder, wait for the folder to sync: Dropbox, Google Drive and OneDrive can show the phone an older copy. In that case choose an iCloud Drive mobile folder for the figures, see the [guide (in Finnish)](/fi/kirjanpainaja/guide/#iphone-ja-ipad).
 </details>
 
 <details>
