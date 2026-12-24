@@ -143,7 +143,7 @@ Kuviot tuodaan Metsään.fi:stä tai lisätään itse. Jokaisella kuviolla on om
 - Tiedoston voi tuoda uudelleen, kun tiedot päivittyvät. Omat työt, siirretyt vuodet ja päiväkirjan kytkennät säilyvät.
 - **Uusi kuvio…** lisää oman kuvion ilman Metsään.fi-tietoja. Myöhemmässä tuonnissa se yhdistyy saman numeron kuvioon.
 - Kartta värittää kuviot kehitysluokan tai **hoitotarpeen** mukaan: punainen myöhässä tai avoin vakava havainto, oranssi tänä vuonna, keltainen 1–2 vuoden päästä ja vihreä tehty kolmen viime vuoden aikana. **Tehdyt työt** piirtää päiväkirjaan tallentuneet työalat kartalle.
-- Maanmittauslaitoksen maastokartta, taustakartta ja ortokuva tarvitsevat oman, maksuttoman **API-avaimen** (omatili.maanmittauslaitos.fi), joka liitetään kohtaan **Asetukset → Metsä → Kartta**. Avain tallentuu Macin Avainnippuun.
+- Maanmittauslaitoksen maastokartta, taustakartta, ortokuva ja **Kiinteistörajat** (tilojen rajat minkä tahansa pohjakartan päällä) tarvitsevat oman, maksuttoman **API-avaimen** (omatili.maanmittauslaitos.fi), joka liitetään kohtaan **Asetukset → Metsä → Kartta**. Avain tallentuu Macin Avainnippuun.
 - Kuvion **Suunnitelma**-osassa työn vuoden voi muuttaa, ja **Lisää oma…** lisää oman työn. Työ on tehty, kun päiväkirjamerkintä kuittaa sen tai Metsään.fi on merkinnyt sen tehdyksi.
 - **Havainnot** pitää kirjaa tuhoista ja muista maastossa nähdyistä asioista vakavuuksineen. Avoimen havainnon kuviossa on kartalla varoitusmerkki. Myrsky- ja hyönteishavainnossa on linkki Metsäkeskuksen sivulle Tuhot metsissä.
 - Kartan yläreunan **Kuvat** näyttää päiväkirjan kuvat siinä kohdassa, jossa ne on otettu, jos kuvassa on sijainti.
