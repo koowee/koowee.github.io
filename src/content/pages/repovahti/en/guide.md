@@ -96,6 +96,12 @@ The cameras are in Kilpisjärvi, Kevo, Muonio and Helsinki, and they take images
 
 **Space weather** opens from the solar wind panel of the **Right now** card or from the card's bottom row, which shows Kp now and the largest Kp of the 3-day forecast. The screen shows Kp, the last day of solar wind and the long-range outlook. Pull down to update it.
 
+### Solar eruption on its way
+
+When a strong solar eruption (CME) is heading for the Earth, a card about it is at the top of the screen. On the **Forecast** tab the **Next nights** card has a line on the night when the eruption may arrive. Weak eruptions and glancing blows are not shown.
+
+The arrival time is an estimate from NASA's WSA-ENLIL model. In 2024–2026 about half of such eruptions arrived within half a day of the estimate, and a little under half brought a geomagnetic storm (Kp 5 or more). You don't get an alert about an eruption, and it doesn't change Repovahti's estimate separately, because NOAA's Kp forecast already takes eruptions into account.
+
 ### Kp: measured and forecast
 
 The bars are Kp's three-hour periods over the last three days and NOAA's forecast for the next three. Solid bars are measured, faded bars are the forecast, and the vertical line is now. The dashed line is Kp 5, where a geomagnetic storm (G1) begins. A bar's colour shows the level in the same colours as the estimate: grey is quiet, green a storm.
