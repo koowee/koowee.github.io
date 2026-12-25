@@ -65,12 +65,14 @@ In the chart, the bars are the hourly estimate and the dashed line is the cloud 
 
 Four factors are computed for each hour, and the estimate is their product: activity, clear sky, darkness and moonlight.
 
-- **Activity** comes from NOAA's Kp forecast and how close the place is to the auroral oval. For the current and next hour it also uses the R-index of the nearest Finnish Meteorological Institute magnetometer, if one is within 300 km, and NOAA's real-time OVATION model. A southward solar wind Bz raises the Kp of these hours.
+- **Activity** comes from NOAA's Kp forecast and how close the place is to the auroral oval. For the current and next hour the measurements count too: the Finnish Meteorological Institute's magnetometer R-index, NOAA's real-time OVATION model and the solar wind. The R-index and OVATION raise the current hour in full and the next hour by half.
+
+  The R-index is read from the station closest to the place in magnetic latitude, less than 300 km away and with a reading at most half an hour old. At the station's lower limit aurora shows in about half of the all-sky camera images, so the activity is then about 50 %, and about 80 % at twice the limit. The OVATION value is read as the aurora's energy flux at the place and up to 8 degrees north and south, because the aurora is seen from far to the side.
 - **Clear sky** is 100 % minus cloud cover from the Finnish Meteorological Institute's forecast, which reaches about 9 days ahead and covers roughly Finland, Scandinavia, the Baltic countries and nearby areas. Farther away 50 % cloud is assumed, so the estimate is at most about 48 % and no alerts are sent for the place. The estimate uses total cloud cover less half of the part that is high cloud only, because thin high cloud hides less. Low and middle cloud count in full.
 - **Darkness** comes from the Sun's elevation: it is fully dark when the Sun is more than 12 degrees below the horizon.
 - **Moonlight**: a bright moon hides a faint aurora. Moonlight is computed from the moon's phase and elevation, and it lowers the estimate by up to 30 %, most when activity is low.
 
-The model is tuned for Finnish Lapland. Far from the Nordic countries it is rougher.
+The model is fitted to the Finnish Meteorological Institute's statistics on how often auroras are seen on a clear night in different parts of Finland. The estimate is highest around midnight. Far from the Nordic countries it is rougher.
 
 ## Right now
 
@@ -82,7 +84,7 @@ The map on the card shows the aurora oval from NOAA's OVATION model about 30–9
 
 ### Solar wind
 
-The solar wind values come from NOAA's measurements between the Earth and the Sun. When Bz points south (below −5 nT), the aurora often strengthens about an hour later. The spacecraft is about 1.5 million km away, so the card gives the time, worked out from the speed, when the measured wind reaches the Earth. The curve shows Bz over the last two hours, with a dashed line at −5 nT. The dotted line is the lowest possible Bz, the total field strength (Bt) with a minus sign: Bz can turn south at most that far. When the 15-minute mean Bz is below −5 nT, it raises the Kp of the current and the next hour by one, below −10 nT by two and below −15 nT by three. The hour then gets a lightning mark (⚡︎). A northward Bz never lowers the estimate.
+The solar wind values come from NOAA's measurements between the Earth and the Sun. When Bz points south (below −5 nT), the aurora often strengthens about an hour later. The spacecraft is about 1.5 million km away, so the card gives the time, worked out from the speed, when the measured wind reaches the Earth. The curve shows Bz over the last two hours, with a dashed line at −5 nT. The dotted line is the lowest possible Bz, the total field strength (Bt) with a minus sign: Bz can turn south at most that far. A Kp estimate (Newell 2008) is worked out from the wind's speed, magnetic field and density over the last hour. When Bz points south and the estimate is at least one above NOAA's Kp forecast, it raises the Kp of the current and the next hour. The hour then gets a lightning mark (⚡︎). A northward Bz never lowers the estimate.
 
 ### Sky camera
 
@@ -106,12 +108,16 @@ The curves are 10-minute means of the same NOAA measurements as on the Right now
 
 The 27-day outlook gives only each day's largest Kp, so the figure is the night's best possible moment. Cloud cover is included for about the first 10 days. Grey nights have no cloud forecast and show activity only.
 
+### More space weather
+
+The screen's bottom card links to the European Space Agency's space weather service (ESA Space Weather) and NOAA's WSA-ENLIL solar wind forecast. ENLIL shows whether a solar eruption (CME) is heading for the Earth and when it arrives. NOAA's Kp forecast already takes the ENLIL model's estimate into account, so Repovahti's estimate includes it. The pages open in Safari.
+
 ## Alerts
 
-Notifications are sent for favourites when the night's best hour reaches your alert threshold (65 % by default). Change it in **Settings → Alert threshold**.
+Notifications are sent for favourites when the night's best hour reaches your alert threshold (55 % by default). Change it in **Settings → Alert threshold**. Alerts are planned for tonight and tomorrow night.
 
 - The **Advance alert** arrives at the time you choose (12, 14, 16 or 18).
-- The **reminder** arrives 15 minutes before the good window starts.
+- The **reminder** arrives 15 minutes before the good window starts. If two or more weaker hours fall in the middle of the good window, it splits into parts (for example "19–20 and 23–02"), and each part gets its own reminder, at most three a night.
 
 Notifications are worked out on your phone. They are scheduled whenever the app, iOS background refresh or a Repovahti widget updates the forecast, so they arrive even when the app is not open. There is no server, so a notification may not arrive if the forecast has not been updated that day or if it changes late in the evening.
 
@@ -150,6 +156,8 @@ Orange text, such as *no cloud forecast*, means the estimate was computed withou
 When the sighting log is on (**Settings → Sighting log**), the tonight card has the buttons **I saw the aurora** and **Didn't see it**. An entry saves the estimate of that moment, and you can add the strength.
 
 **Show log** tells how often you saw the aurora at each estimate, and the entries can be exported as a CSV file. The log stays on the device and in its backups.
+
+After an **I saw the aurora** entry and at the end of the log there is a link to [Taivaanvahti](https://www.taivaanvahti.fi/observations/report/cat/revontuli), the observation service of the Finnish astronomical association Ursa, where you can report the sighting with photos. The app sends nothing there.
 
 ## Night mode
 
@@ -322,6 +330,10 @@ Cold drains the battery fast. Keep the phone in an inner pocket and take it out 
 #### Composition
 
 Include some landscape, trees, a fell or a person. The sky alone rarely looks as good in a photo as it does in person.
+
+#### Share your sighting
+
+You can report an aurora sighting with photos to [Taivaanvahti](https://www.taivaanvahti.fi/), the observation service of the Finnish astronomical association Ursa. Sightings that hobbyists reported there led to the discovery of a new auroral form, the dunes, and researchers look there for photos of rare forms.
 
 **Remember:** Phone steady, flash off and timer on. Keep the phone warm.
 

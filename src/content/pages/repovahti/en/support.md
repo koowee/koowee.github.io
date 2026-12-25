@@ -20,7 +20,7 @@ The estimate combines NOAA's Kp forecast and live readings from NOAA and the Fin
 <details>
 <summary>Why did I not get a notification?</summary>
 
-Notifications are sent for your favourites and, if you have turned it on, for your current location, when the best hour of tonight reaches your alert threshold (65 % by default). If one did not arrive, the reason is usually one of these:
+Notifications are sent for your favourites and, if you have turned it on, for your current location, when the best hour of tonight reaches your alert threshold (55 % by default). If one did not arrive, the reason is usually one of these:
 
 - **Notifications are blocked.** Check that notifications are allowed for Repovahti in iOS Settings. The Favourites tab says so at the top if they are off.
 - **The forecast had not been updated.** Repovahti has no server. Notifications are worked out on your phone whenever the app, iOS background refresh or a Repovahti widget updates the forecast. iOS decides when background refresh runs, and it gives few runs to an app that is seldom opened. In Low Power Mode, or with Background App Refresh turned off, there are none. Notifications work most reliably when you add a Repovahti widget to your Home or Lock Screen, or open the app in the afternoon.
