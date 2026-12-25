@@ -84,7 +84,7 @@ The map on the card shows the aurora oval from NOAA's OVATION model about 30–9
 
 ### Solar wind
 
-The solar wind values come from NOAA's measurements between the Earth and the Sun. When Bz points south (below −5 nT), the aurora often strengthens about an hour later. The spacecraft is about 1.5 million km away, so the card gives the time, worked out from the speed, when the measured wind reaches the Earth. The curve shows Bz over the last two hours, with a dashed line at −5 nT. The dotted line is the lowest possible Bz, the total field strength (Bt) with a minus sign: Bz can turn south at most that far. A Kp estimate (Newell 2008) is worked out from the wind's speed, magnetic field and density over the last hour. When Bz points south and the estimate is at least one above NOAA's Kp forecast, it raises the Kp of the current and the next hour. The hour then gets a lightning mark (⚡︎). A northward Bz never lowers the estimate.
+The solar wind values come from NOAA's measurements between the Earth and the Sun. When Bz points south (below −5 nT), the aurora often strengthens about an hour later. The spacecraft is about 1.5 million km away, so the card gives the time when the measured wind reaches the Earth. The time is NOAA's estimate or, when it isn't available, worked out from the wind's speed. The curve shows Bz over the last two hours, with a dashed line at −5 nT. The dotted line is the lowest possible Bz, the total field strength (Bt) with a minus sign: Bz can turn south at most that far. A Kp estimate (Newell 2008) is worked out from the wind's speed, magnetic field and density over the last hour. When Bz points south and the estimate is at least one above NOAA's Kp forecast, it raises the Kp of the current and the next hour. The hour then gets a lightning mark (⚡︎). A northward Bz never lowers the estimate.
 
 ### Sky camera
 
@@ -125,6 +125,12 @@ iOS decides when the app may update in the background. Notifications work most r
 
 Notifications are sent only for places that the Finnish Meteorological Institute's cloud forecast covers. For a place farther away you see the estimate, but no notifications are sent for it.
 
+### Alert when the aurora may strengthen
+
+The aurora often strengthens suddenly after the solar wind has blown hard for a while with Bz pointing south. When that happens and a favourite's estimate reaches the alert threshold at that strength, you get the alert **The aurora may strengthen**. It tells about the conditions for about an hour ahead and doesn't promise aurora. All the favourites are in the same alert.
+
+At most two alerts come in a night, at least three hours apart. Most strengthenings come without an alert, because not all of them can be seen in the solar wind in advance. The solar wind is followed in the background only when iOS refreshes a Repovahti widget or the app, so add a widget to the Home Screen or Lock Screen. You can turn the alert off in **Settings → Alert when the aurora may strengthen**.
+
 ### Current location
 
 When **Settings → Also alert for current location** is on, you also get alerts for where you are, say on a trip to Lapland. They are the same as a favourite's, with (current location) after the place's name. Tapping the alert opens that place's forecast.
@@ -147,7 +153,7 @@ The Favourites tab says at the top if notifications are off in the app or in the
 
 Tapping a widget opens the app on that place. Widgets update on iOS's schedule, so they can lag a little behind the app.
 
-Widgets don't fetch the solar wind or the OVATION model themselves. When the app has raised the estimate for the current or next hour with them, the widget shows the same estimate for up to an hour more. Otherwise the widget's estimate can be lower than the app's.
+Widgets fetch the last hour of the solar wind themselves but not the OVATION model. When the app has raised the estimate for the current or next hour with the measurements, the widget shows the same estimate for up to an hour more. Otherwise the widget's estimate can be lower than the app's.
 
 Orange text, such as *no cloud forecast*, means the estimate was computed without that data and is therefore uncertain.
 
