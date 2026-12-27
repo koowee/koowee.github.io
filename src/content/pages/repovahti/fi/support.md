@@ -20,7 +20,7 @@ Arvio yhdistää NOAA:n Kp-ennusteen sekä Ilmatieteen laitoksen ja NOAA:n reaal
 <details>
 <summary>Miksi en saanut ilmoitusta?</summary>
 
-Ilmoitus tulee suosikeista ja, jos olet kytkenyt sen päälle, nykyisestä sijainnistasi, kun yön paras tunti saavuttaa ilmoitusrajasi (oletuksena 65 %). Jos ilmoitus jäi tulematta, syy on yleensä jokin näistä:
+Ilmoitus tulee suosikeista ja, jos olet kytkenyt sen päälle, nykyisestä sijainnistasi, kun yön paras tunti saavuttaa ilmoitusrajasi (oletuksena 55 %). Jos ilmoitus jäi tulematta, syy on yleensä jokin näistä:
 
 - **Ilmoitukset on estetty.** Tarkista, että Repovahdin ilmoitukset on sallittu iOS:n asetuksissa. Suosikit-välilehti kertoo ylhäällä, jos ne ovat pois päältä.
 - **Ennuste ei ollut päivittynyt.** Repovahdilla ei ole palvelinta. Ilmoitukset lasketaan puhelimessasi aina, kun sovellus, iOS:n taustapäivitys tai Repovahdin widget päivittää ennusteen. iOS päättää, milloin taustapäivitys ajetaan, ja harvoin avatulle sovellukselle se antaa niitä vähän. Virransäästötilassa tai taustapäivityksen ollessa pois päältä niitä ei tule lainkaan. Varmimmin ilmoitukset toimivat, kun lisäät koti- tai lukitusnäytölle Repovahti-widgetin tai avaat sovelluksen iltapäivällä.
