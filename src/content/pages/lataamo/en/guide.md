@@ -1,8 +1,8 @@
 ---
-title: "Lataamo guide: car connection (Volvo)"
-description: "How to connect Lataamo to your Volvo: your own credentials from Volvo's portal and signing in in the app."
+title: "Lataamo guide: car connection (Volvo and Polestar)"
+description: "How to connect Lataamo to your Volvo or Polestar: your own credentials from the maker's portal and entering them in the app."
 ---
-The car connection is optional. Lataamo supports Volvo. Choose the car in **Asetukset → Auton tiedot** (Settings → Car data). When it is on, Lataamo reads your car's battery level and range straight from the car and uses them to estimate how much charge you'll have at a charger and at your destination. Everything else works without it.
+The car connection is optional. Lataamo supports Volvo and Polestar. Steps 1–4 are for Volvo, and the Polestar guide is [at the end of the page](#polestar). Choose the car in **Asetukset → Auton tiedot** (Settings → Car data). When it is on, Lataamo reads your car's battery level and range straight from the car and uses them to estimate how much charge you'll have at a charger and at your destination. Everything else works without it.
 
 Volvo doesn't yet offer a ready-made sign-in for third-party apps, so each user creates their own free developer app in Volvo's portal. It takes about ten minutes, and the keys then work only with your own Volvo ID and your own car.
 
@@ -67,3 +67,24 @@ The new Client Secret replaces the old one. Volvo recommends switching to the ne
 - **The car doesn't show:** make sure the car is linked to the same Volvo ID in the Volvo Cars app.
 
 You can remove the Volvo connection at any time: **Auton tiedot → Volvon tunnukset → Kirjaudu ulos** (Sign out).
+
+## Polestar
+
+Polestar has its own official service, the Data Portal, where an owner can create a free key to their own car's data. Volvo credentials don't work for a Polestar. The service covers cars in the EU and EEA: Polestar 2, 3 and 4.
+
+1. Sign in at [data-portal.polestar.com](https://data-portal.polestar.com) with the Polestar account your car is linked to.
+2. Open **Data Portal API → Credential** and create a new key. Give it the right to battery data. Lataamo needs no other rights.
+3. Keep the **App client ID** and the **Client secret**. The client secret is shown only once. If you lose it, create a new key.
+4. Open [your Polestar account page](https://www.polestar.com/login/account) and copy the **Account ID** under **Advanced** at the bottom. It is not the same as the App client ID.
+5. In Lataamo, open **Asetukset → Auton tiedot → Polestarin tunnukset** (Settings → Car data → Polestar credentials), paste the three values and tap **Tallenna ja tarkista** (Save and check). The car's charge appears at once, and there is no separate sign-in.
+
+The credentials are stored only in the phone's keychain and go nowhere but to Polestar.
+
+If something doesn't work:
+
+- **“Polestar ei hyväksynyt tunnuksia” (credentials not accepted):** check the App client ID and the client secret, or create a new key.
+- **“Polestar ei antanut lupaa auton tietoihin” (no permission):** check that the key has the right to battery data and that the Account ID is your own account's.
+- **“Polestar-tililtä ei löytynyt autoa” (no car found):** make sure the car is linked to the same Polestar account.
+- **“Polestar ei ole vielä saanut auton tietoja” (no data yet):** try again after the car has been driven.
+
+You can remove the connection at any time: **Auton tiedot → Polestarin tunnukset → Poista tunnukset** (Remove credentials). The key itself can be deleted in Polestar's Data Portal.

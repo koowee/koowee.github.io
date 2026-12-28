@@ -1,8 +1,8 @@
 ---
-title: "Lataamon ohje: auton yhteys (Volvo)"
-description: "Näin yhdistät Lataamon Volvoosi: omat tunnukset Volvon portaalista ja kirjautuminen sovelluksessa."
+title: "Lataamon ohje: auton yhteys (Volvo ja Polestar)"
+description: "Näin yhdistät Lataamon Volvoosi tai Polestariisi: omat tunnukset valmistajan portaalista ja niiden syöttäminen sovellukseen."
 ---
-Auton yhteys on vapaaehtoinen. Lataamo tukee Volvoa. Valitse auto kohdassa **Asetukset → Auton tiedot**. Kun yhteys on päällä, Lataamo lukee auton akun varauksen ja toimintamatkan suoraan autosta ja arvioi niiden avulla, paljonko akkua on jäljellä laturilla ja perillä. Kaikki muu toimii ilman sitä.
+Auton yhteys on vapaaehtoinen. Lataamo tukee Volvoa ja Polestaria. Vaiheet 1–4 koskevat Volvoa, ja Polestarin ohje on [sivun lopussa](#polestar). Valitse auto kohdassa **Asetukset → Auton tiedot**. Kun yhteys on päällä, Lataamo lukee auton akun varauksen ja toimintamatkan suoraan autosta ja arvioi niiden avulla, paljonko akkua on jäljellä laturilla ja perillä. Kaikki muu toimii ilman sitä.
 
 Volvo ei vielä tarjoa valmista kirjautumista kolmannen osapuolen sovelluksille, joten jokainen käyttäjä tekee itselleen oman maksuttoman kehittäjäsovelluksen Volvon portaalissa. Se vie noin kymmenen minuuttia, ja sen jälkeen tunnukset toimivat vain omalla Volvo ID:lläsi ja omalla autollasi.
 
@@ -67,3 +67,24 @@ Uusi Client Secret korvaa vanhan. Volvo suosittelee ottamaan uuden käyttöön h
 - **Auto ei näy:** varmista, että auto on liitetty samaan Volvo ID:hen Volvo Cars -sovelluksessa.
 
 Volvo-yhteyden voi poistaa milloin tahansa: **Asetukset → Auton tiedot → Volvon tunnukset → Kirjaudu ulos**.
+
+## Polestar
+
+Polestarilla on oma virallinen palvelunsa, Data Portal, josta omistaja voi luoda maksuttoman avaimen oman autonsa tietoihin. Volvon tunnukset eivät käy Polestariin. Palvelu koskee EU- ja ETA-alueen autoja: Polestar 2, 3 ja 4.
+
+1. Kirjaudu osoitteessa [data-portal.polestar.com](https://data-portal.polestar.com) sillä Polestar-tilillä, johon auto on liitetty.
+2. Avaa **Data Portal API → Credential** ja luo uusi avain. Anna sille oikeus akun tietoihin (battery). Muita oikeuksia Lataamo ei tarvitse.
+3. Ota talteen **App client ID** ja **Client secret**. Client secret näytetään vain kerran. Jos se katoaa, luo uusi avain.
+4. Avaa [Polestar-tilisi sivu](https://www.polestar.com/login/account) ja kopioi alareunasta kohdasta **Advanced** tilin tunnus (**Account ID**). Se on eri tunnus kuin App client ID.
+5. Avaa Lataamossa **Asetukset → Auton tiedot → Polestarin tunnukset**, liitä kolme tunnusta ja paina **Tallenna ja tarkista**. Auton varaus tulee näkyviin heti, eikä erillistä kirjautumista ole.
+
+Tunnukset tallennetaan vain puhelimen avainnippuun, eivätkä ne lähde muualle kuin Polestarille.
+
+Jos jokin ei toimi:
+
+- **Polestar ei hyväksynyt tunnuksia:** tarkista App client ID ja Client secret, tai luo uusi avain.
+- **Polestar ei antanut lupaa auton tietoihin:** tarkista, että avaimella on oikeus akun tietoihin ja että Account ID on oman tilisi tunnus.
+- **Polestar-tililtä ei löytynyt autoa:** varmista, että auto on liitetty samaan Polestar-tiliin.
+- **Polestar ei ole vielä saanut auton tietoja:** yritä uudelleen, kun autolla on ajettu.
+
+Yhteyden voi poistaa milloin tahansa: **Asetukset → Auton tiedot → Polestarin tunnukset → Poista tunnukset**. Itse avaimen voi poistaa Polestarin Data Portalissa.
