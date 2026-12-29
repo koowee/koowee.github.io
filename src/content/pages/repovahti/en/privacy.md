@@ -1,7 +1,7 @@
 ---
 title: "Repovahti privacy policy"
 description: "How Repovahti handles your data: no accounts, no servers of our own, and your places are stored only on your device."
-lastUpdated: 2026-12-04
+lastUpdated: 2026-12-29
 ---
 ## Summary
 
@@ -23,6 +23,7 @@ To make the forecast, the app requests open data directly from these services:
 
 - **Finnish Meteorological Institute open data**, for the cloud forecast. The request contains the place's coordinates rounded to about one kilometre, as any weather request does. A request is made when you view a place's forecast. In addition, the widgets (about every half hour) and iOS background refresh fetch the cloud forecast for your favourites and the place chosen for a widget even when the app is not open. With alerts for your current location on, the cloud forecast is also fetched for your current location, at the same accuracy, after you move, in background refresh and when a widget updates. When clouds lower a place's estimate a lot, the app also fetches the cloud forecast for 16 points 30 and 60 km away to find a clearer spot. The requests contain no account or device identifier, but the service sees the IP address, as with any web request. See FMI's [privacy notice](https://en.ilmatieteenlaitos.fi/data-protection).
 - **NOAA Space Weather Prediction Center** and the **Finnish Meteorological Institute**, for space weather, the Kp forecast and sky camera images. These requests contain no information about you and no coordinates of your place. The request for a camera image shows only which of the Finnish Meteorological Institute's cameras is nearest to the chosen place.
+- **NASA CCMC** (the DONKI service), for the arrival estimates of solar eruptions while a forecast or Space weather is open. The request contains no information about you and no coordinates of your place.
 - **Apple Maps**, when you search for a place or use your current location (to find the place's name, also for each new place while alerts for your current location are on), when the aurora map loads the map tiles of the area shown, and when you open a clearer spot in Maps. Apple's privacy policy applies.
 
 The app contains no advertising, analytics or crash-reporting services.
