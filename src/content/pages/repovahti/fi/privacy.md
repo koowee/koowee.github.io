@@ -1,7 +1,7 @@
 ---
 title: "Repovahdin tietosuojaseloste"
 description: "Miten Repovahti käsittelee tietojasi: ei tilejä, ei omia palvelimia, ja paikkasi tallennetaan vain laitteellesi."
-lastUpdated: 2026-12-25
+lastUpdated: 2026-12-29
 ---
 ## Lyhyesti
 

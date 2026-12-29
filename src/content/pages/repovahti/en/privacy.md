@@ -1,7 +1,7 @@
 ---
 title: "Repovahti privacy policy"
 description: "How Repovahti handles your data: no accounts, no servers of our own, and your places are stored only on your device."
-lastUpdated: 2026-12-25
+lastUpdated: 2026-12-29
 ---
 ## Summary
 
