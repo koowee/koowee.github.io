@@ -84,7 +84,7 @@ Kortin kartta näyttää NOAA:n OVATION-mallin revontulivyöhykkeen noin 30–90
 
 ### Aurinkotuuli
 
-Aurinkotuulen arvot tulevat NOAA:n mittauksista Maan ja Auringon välissä. Kun Bz on etelään (alle −5 nT), revontulet voimistuvat usein noin tunnin päästä. Mittauspiste on noin 1,5 miljoonan kilometrin päässä, joten kortti kertoo nopeudesta lasketun ajan, jolloin mitattu tuuli on Maassa. Käyrä näyttää Bz:n kahden viime tunnin ajalta, ja katkoviiva on −5 nT:n kohdalla. Pisteviiva on alin mahdollinen Bz: Bz voi kääntyä etelään enintään magneettikentän kokonaisvoimakkuuden (Bt) verran. Tuulen nopeudesta, magneettikentästä ja tiheydestä lasketaan viime tunnin ajalta Kp-arvio (Newell 2008). Kun Bz on etelään ja arvio on vähintään yhden suurempi kuin NOAA:n Kp-ennuste, se nostaa kuluvan ja seuraavan tunnin Kp:tä. Tunti saa silloin salaman (⚡︎). Pohjoiseen osoittava Bz ei laske arviota.
+Aurinkotuulen arvot tulevat NOAA:n mittauksista Maan ja Auringon välissä. Kun Bz on etelään (alle −5 nT), revontulet voimistuvat usein noin tunnin päästä. Mittauspiste on noin 1,5 miljoonan kilometrin päässä, joten kortti kertoo ajan, jolloin mitattu tuuli on Maassa. Aika on NOAA:n arvio, tai jos sitä ei saada, se lasketaan tuulen nopeudesta. Käyrä näyttää Bz:n kahden viime tunnin ajalta, ja katkoviiva on −5 nT:n kohdalla. Pisteviiva on alin mahdollinen Bz: Bz voi kääntyä etelään enintään magneettikentän kokonaisvoimakkuuden (Bt) verran. Tuulen nopeudesta, magneettikentästä ja tiheydestä lasketaan viime tunnin ajalta Kp-arvio (Newell 2008). Kun Bz on etelään ja arvio on vähintään yhden suurempi kuin NOAA:n Kp-ennuste, se nostaa kuluvan ja seuraavan tunnin Kp:tä. Tunti saa silloin salaman (⚡︎). Pohjoiseen osoittava Bz ei laske arviota.
 
 ### Taivaskamera
 
@@ -95,6 +95,12 @@ Kamerat ovat Kilpisjärvellä, Kevossa, Muoniossa ja Helsingissä, ja ne kuvaava
 ## Avaruussää
 
 **Avaruussää** aukeaa **Juuri nyt** -kortin aurinkotuuliruudusta tai kortin alimmalta riviltä, jossa näkyvät Kp nyt ja kolmen vuorokauden ennusteen suurin Kp. Näkymässä ovat Kp, aurinkotuulen vuorokausi ja pidemmän aikavälin ennuste. Vedä alas, niin tiedot päivittyvät.
+
+### Auringon purkaus matkalla
+
+Kun voimakas Auringon purkaus (CME) on tulossa kohti Maata, näkymän ylimpänä on siitä kortti. **Ennuste**-välilehdellä **Seuraavat yöt** -kortissa on rivi sen yön kohdalla, jona purkaus voi saapua. Heikoista purkauksista ja sivuosumista ei kerrota.
+
+Saapumisaika on NASAn WSA-ENLIL-mallin arvio. Vuosina 2024–2026 noin puolet tällaisista purkauksista saapui puolen vuorokauden sisällä arviosta, ja vajaa puolet toi magneettisen myrskyn (Kp 5 tai enemmän). Purkauksesta ei tule ilmoitusta, eikä se muuta Repovahdin arviota erikseen, koska NOAA:n Kp-ennuste ottaa purkaukset jo huomioon.
 
 ### Kp: mitattu ja ennuste
 
@@ -125,6 +131,12 @@ iOS päättää, milloin sovellus saa päivittää taustalla. Varmimmin ilmoituk
 
 Ilmoituksia tulee vain paikoista, jotka Ilmatieteen laitoksen pilviennuste kattaa. Kauempana olevasta paikasta näet arvion, mutta ilmoituksia siitä ei lähetetä.
 
+### Varoitus voimistuvista revontulista
+
+Revontulet voimistuvat usein äkillisesti, kun aurinkotuuli on puhaltanut jonkin aikaa voimakkaasti ja Bz on ollut etelään. Kun näin on ja suosikkisi arvio saavuttaa ilmoitusrajan sillä voimakkuudella, saat ilmoituksen **Revontulet voivat voimistua**. Se kertoo olosuhteista noin tunniksi eteenpäin eikä lupaa revontulia. Kaikki suosikit ovat samassa ilmoituksessa.
+
+Varoituksia tulee enintään kaksi yössä ja vähintään kolmen tunnin välein. Useimmat voimistumiset tulevat ilman varoitusta, koska kaikkia ei voi nähdä aurinkotuulesta etukäteen. Aurinkotuulta voi seurata taustalla vain, kun iOS päivittää Repovahdin widgetin tai sovelluksen, joten lisää widget koti- tai lukitusnäytölle. Varoituksen saa pois kohdassa **Asetukset → Varoita voimistuvista revontulista**.
+
 ### Nykyinen sijainti
 
 Kun **Asetukset → Ilmoita myös nykyisestä sijainnista** on päällä, saat ilmoitukset myös siitä paikasta, jossa olet, esimerkiksi reissussa Lapissa. Ilmoitukset ovat samat kuin suosikilla, ja paikan nimen perässä lukee (nykyinen sijainti). Ilmoituksen napautus avaa sen paikan ennusteen.
@@ -147,7 +159,7 @@ Suosikit-välilehti kertoo ylhäällä, jos ilmoitukset ovat pois päältä sove
 
 Widgetin napautus avaa sovelluksen sen paikan kohdalta. Widgetit päivittyvät iOS:n aikataulussa, joten ne voivat olla hetken sovellusta jäljessä.
 
-Widgetit eivät itse hae aurinkotuulta eivätkä OVATION-mallia. Kun sovellus on nostanut niillä kuluvan tai seuraavan tunnin arviota, widget näyttää saman arvion vielä enintään tunnin. Muuten widgetin arvio voi olla sovelluksen arviota pienempi.
+Widgetit hakevat itse viime tunnin aurinkotuulen mutta eivät OVATION-mallia. Kun sovellus on nostanut mittauksilla kuluvan tai seuraavan tunnin arviota, widget näyttää saman arvion vielä enintään tunnin. Muuten widgetin arvio voi olla sovelluksen arviota pienempi.
 
 Oranssi teksti, kuten *pilviennuste puuttuu*, kertoo, että arvio on laskettu ilman sitä tietoa ja on siksi epävarma.
 
