@@ -64,6 +64,7 @@ Uusi Client Secret korvaa vanhan. Volvo suosittelee ottamaan uuden käyttöön h
 - **Volvo sanoo ”invalid redirect_uri”:** tarkista, että paluuosoite on portaalissa täsmälleen `https://koowee.github.io/lataamo/volvo/`.
 - **Volvo sanoo ”invalid scope”:** tarkista, että molemmat oikeudet on valittu. Jos Volvo ei salli pidempää kirjautumista (`offline_access`), Lataamo kirjautuu ilman sitä, mutta kirjautuminen vanhenee nopeammin. Volvon tunnukset -näkymä kertoo, kuinka kauan kirjautuminen on voimassa.
 - **Lataamo pyytää kirjautumaan Volvoon uudelleen:** Volvo vaatii uuden kirjautumisen ajoittain. Paina oranssia riviä ja kirjaudu uudelleen.
+- **”Auto ilmoitti 2 h sitten”:** aika kertoo, milloin auto viimeksi lähetti tietonsa Volvolle. Pysäköity auto lähettää niitä harvoin, joten aika voi pysyä samana, vaikka haet tiedot uudelleen. Volvon tunnukset -näkymässä näet, milloin Lataamo haki ne.
 - **Auto ei näy:** varmista, että auto on liitetty samaan Volvo ID:hen Volvo Cars -sovelluksessa.
 
 Volvo-yhteyden voi poistaa milloin tahansa: **Asetukset → Auton tiedot → Volvon tunnukset → Kirjaudu ulos**.

@@ -35,6 +35,12 @@ Type a destination in the map's search, or press and hold the map at the destina
 </details>
 
 <details>
+<summary>How is the charging cost estimate worked out?</summary>
+
+The route details show the energy and price of each charge and the total for the trip. Lataamo works out the energy from the battery size (Asetukset → Auto) and the charge you arrive and leave with. The price is the one the operator reports for the time you arrive, without a membership, and it includes per-minute and start fees. As a registered customer you may pay less. If a charger's price isn't in the open data, the total says “vähintään” (at least). Electricity charged at home or at a waypoint isn't included. A station's details show the same kind of estimate for one charge there.
+</details>
+
+<details>
 <summary>Can I open the route in Google Maps?</summary>
 
 Yes. Once the route is worked out, tap “Open in Google Maps” in the route details. Google Maps gets the destination and the suggested charging stops as waypoints in the same order (up to nine), and navigation also works in CarPlay. If you start from your current location, Google Maps starts from where the phone is at that moment. To have the chargers' Navigate button and Siri open Google Maps too, choose Google Maps as the navigation app in the settings.

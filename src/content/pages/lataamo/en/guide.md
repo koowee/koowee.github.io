@@ -64,6 +64,7 @@ The new Client Secret replaces the old one. Volvo recommends switching to the ne
 - **Volvo says “invalid redirect_uri”:** check that the redirect address in the portal is exactly `https://koowee.github.io/lataamo/volvo/`.
 - **Volvo says “invalid scope”:** check that both scopes are selected. If Volvo doesn't allow `offline_access`, Lataamo signs in without it, but the sign-in expires sooner. The Volvo credentials screen shows how long it lasts.
 - **Lataamo asks you to sign in to Volvo again:** Volvo asks for a new sign-in from time to time. Tap the orange row and sign in again.
+- **“Auto ilmoitti 2 h sitten” (car reported 2 h ago):** this is when the car last sent its data to Volvo. A parked car sends rarely, so the time may stay the same even after you fetch the data again. The Volvo credentials screen shows when Lataamo last fetched it.
 - **The car doesn't show:** make sure the car is linked to the same Volvo ID in the Volvo Cars app.
 
 You can remove the Volvo connection at any time: **Auton tiedot → Volvon tunnukset → Kirjaudu ulos** (Sign out).

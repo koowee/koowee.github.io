@@ -35,6 +35,12 @@ Anna kohde kartan hakuun tai paina karttaa pitkään kohteen kohdalla ja valitse
 </details>
 
 <details>
+<summary>Miten latausten hinta-arvio lasketaan?</summary>
+
+Reitin tiedoissa näkyy jokaisen latauksen energia ja hinta sekä matkan latausten yhteishinta. Lataamo laskee ladattavan energian akun koosta (Asetukset → Auto) ja siitä, millä varauksella saavut laturille ja lähdet siitä. Hinta on operaattorin ilmoittama saapumishetken hinta ilman rekisteröitymistä, ja minuutti- ja aloitusmaksut ovat mukana. Rekisteröityneenä voit maksaa vähemmän. Jos jonkin laturin hintaa ei ole avoimessa datassa, summan kohdalla lukee ”vähintään”. Kotona tai välipisteellä ladattu sähkö ei ole mukana. Aseman tiedoissa näet samalla tavalla arvion, paljonko lataus siinä maksaisi.
+</details>
+
+<details>
 <summary>Voiko reitin avata Google Mapsissa?</summary>
 
 Voi. Kun reitti on laskettu, napauta reitin tiedoissa ”Avaa Google Mapsissa”. Google Maps saa kohteen ja ehdotetut latauspaikat välietappeina samassa järjestyksessä (enintään yhdeksän), ja navigointi toimii myös CarPlayssä. Jos lähdet nykyisestä sijainnista, Google Maps aloittaa puhelimen sen hetken sijainnista. Jos haluat myös asemien Navigoi-napin ja Sirin avaavan Google Mapsin, valitse Asetuksista Navigointisovellus: Google Maps.
