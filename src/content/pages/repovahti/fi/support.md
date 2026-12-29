@@ -33,9 +33,9 @@ Asetuksissa näkyy, milloin suosikit tarkistettiin viimeksi. **Tarkista suosikit
 <details>
 <summary>Miksi sovellus pyytää sijaintilupaa Aina?</summary>
 
-Vain jos kytket päälle **Asetukset → Ilmoita myös nykyisestä sijainnista**. Silloin iOS kertoo sovellukselle taustalla, kun olet siirtynyt selvästi, ja saat ilmoitukset siitä paikasta, jossa olet, vaikka et avaisi sovellusta. Sijaintia ei seurata jatkuvasti, ja laitteelle tallennetaan vain viimeisin sijainti. Pilviennustetta varten Ilmatieteen laitokselle lähtee sijainti noin kilometrin tarkkuudella. Ilman tätä toimintoa sovellus ei pyydä Aina-lupaa, ja paikkahaun **Oma sijainti** lukee sijainnin vain kerran.
+Vain jos kytket päälle **Asetukset → Ilmoita myös nykyisestä sijainnista**. Silloin iOS kertoo sovellukselle taustalla, kun olet siirtynyt selvästi, ja saat ilmoitukset siitä paikasta, jossa olet, vaikka et avaisi sovellusta. Sijaintia ei seurata jatkuvasti, ja laitteelle tallennetaan vain viimeisin sijainti. Pilviennustetta varten Ilmatieteen laitokselle lähtee sijainti noin kilometrin tarkkuudella. Ilman tätä toimintoa sovellus ei pyydä Aina-lupaa, ja paikkahaun **Oma sijainti** lukee sijainnin vain, kun valitset sen ja kun avaat sovelluksen.
 
-Toiminnon saat pois samasta kytkimestä, jolloin tallennettu sijainti poistetaan. Luvan voit muuttaa iOS:n asetuksista: **Asetukset → Tietosuoja ja suojaus → Sijaintipalvelut → Repovahti**. Jos valitset siellä Appia käytettäessä, paikka päivittyy vain, kun avaat sovelluksen.
+Toiminnon saat pois samasta kytkimestä, jolloin ilmoituksia varten tallennettu sijainti poistetaan. Luvan voit muuttaa iOS:n asetuksista: **Asetukset → Tietosuoja ja suojaus → Sijaintipalvelut → Repovahti**. Jos valitset siellä Appia käytettäessä, paikka päivittyy vain, kun avaat sovelluksen.
 </details>
 
 <details>

@@ -12,6 +12,10 @@ Repovahti estimates, hour by hour, how good the chances are of seeing the aurora
 
 On the **Forecast** tab, tap the magnifying glass. Search by name, use your current location or pick one of the suggested aurora spots.
 
+When you pick **My location** in the search, the main page (the Forecast tab) follows you: the place updates when you open the app and have moved more than 2 km. Any other place picked in the search stays until you change it.
+
+If you open a favourite, an alert or a widget in between, the main page shows that place. When you leave the app and open it again, the main page is back at your location. In the background the place moves only if **Also alert for current location** is on.
+
 ### Favourites
 
 Star a place to make it a favourite. Favourites get notifications, and the **Favourites** tab shows their night at a glance. Tap a favourite to open its forecast.
@@ -145,7 +149,7 @@ This needs the location permission **Always**. iOS then wakes the app after you 
 
 While you stay put, the forecast updates when a Repovahti widget updates (about every half hour), in iOS background refresh or when you open the app. Add a Repovahti widget to your Home or Lock Screen so the alerts follow the evening's forecast.
 
-Within 30 km of one of your favourites, the alert comes only for the favourite, so you don't get the same alert twice. A location more than a day old gets no alerts. When you move more than 30 km, the new place may alert again the same evening. Turning the setting off deletes the saved location. The setting also turns off if you block Repovahti's notifications in the device's settings.
+Within 30 km of one of your favourites, the alert comes only for the favourite, so you don't get the same alert twice. A location more than a day old gets no alerts. When you move more than 30 km, the new place may alert again the same evening. Turning the setting off deletes the location saved for the alerts. The setting also turns off if you block Repovahti's notifications in the device's settings.
 
 **Check favourites now** fetches the favourites' forecast and schedules their notifications again. It also sends a test notification right away if a favourite's night reaches the alert threshold. No test notification is sent for a place without a cloud or Kp forecast. If the advance alert time has already passed, the advance alert may also arrive right away.
 

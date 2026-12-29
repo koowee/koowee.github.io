@@ -33,9 +33,9 @@ Settings shows when the favourites were last checked. **Check favourites now** f
 <details>
 <summary>Why does the app ask for Always location?</summary>
 
-Only if you turn on **Settings → Also alert for current location**. iOS then tells the app in the background when you have moved a fair distance, so you get notifications for where you are without opening the app. Your location is not followed all the time, and only the latest location is stored on the device. For the cloud forecast, the location goes to the Finnish Meteorological Institute rounded to about one kilometre. Without this setting the app does not ask for Always, and **My location** in the place search reads your location only once.
+Only if you turn on **Settings → Also alert for current location**. iOS then tells the app in the background when you have moved a fair distance, so you get notifications for where you are without opening the app. Your location is not followed all the time, and only the latest location is stored on the device. For the cloud forecast, the location goes to the Finnish Meteorological Institute rounded to about one kilometre. Without this setting the app does not ask for Always, and **My location** in the place search reads your location only when you pick it and when you open the app.
 
-Turn the feature off with the same switch, and the saved location is deleted. You can change the permission in iOS Settings: **Settings → Privacy & Security → Location Services → Repovahti**. If you choose While Using the App there, the place updates only when you open the app.
+Turn the feature off with the same switch, and the location saved for the alerts is deleted. You can change the permission in iOS Settings: **Settings → Privacy & Security → Location Services → Repovahti**. If you choose While Using the App there, the place updates only when you open the app.
 </details>
 
 <details>

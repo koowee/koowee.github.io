@@ -12,6 +12,10 @@ Repovahti arvioi tunti tunnilta, kuinka hyvin revontulia voi nähdä valitsemass
 
 Paina **Ennuste**-välilehdellä suurennuslasia. Hae paikkaa nimellä, käytä omaa sijaintiasi tai valitse jokin ehdotetuista revontulipaikoista.
 
+Kun valitset haussa **Oma sijainti**, pääsivu eli Ennuste-välilehti seuraa sinua: paikka päivittyy, kun avaat sovelluksen ja olet siirtynyt yli 2 km. Muu haussa valittu paikka pysyy, kunnes vaihdat sen.
+
+Jos avaat välillä suosikin, ilmoituksen tai widgetin, pääsivu näyttää sen paikan. Kun poistut sovelluksesta ja avaat sen uudelleen, pääsivu on taas omassa sijainnissasi. Taustalla paikka siirtyy vain, jos **Ilmoita myös nykyisestä sijainnista** on päällä.
+
 ### Suosikit
 
 Merkitse paikka suosikiksi tähdellä. Suosikeista tulee ilmoitukset, ja **Suosikit**-välilehdellä näet niiden tämän yön yhdellä silmäyksellä. Napauta suosikkia, niin sen ennuste aukeaa.
@@ -145,7 +149,7 @@ Toiminto vaatii sijaintiluvan **Aina**. Silloin iOS herättää sovelluksen, kun
 
 Kun olet paikallaan, ennuste päivittyy Repovahdin widgetin päivittyessä (noin puolen tunnin välein), iOS:n taustapäivityksessä tai kun avaat sovelluksen. Lisää koti- tai lukitusnäytölle jokin Repovahti-widget, niin ilmoitukset seuraavat illan ennustetta.
 
-Jos olet alle 30 km:n päässä jostain suosikistasi, ilmoitus tulee vain suosikista, ettei samaa ilmoitusta tule kahdesti. Yli vuorokauden vanhasta sijainnista ei ilmoiteta. Kun siirryt yli 30 km, uusi paikka voi ilmoittaa samana iltana uudelleen. Kun kytket toiminnon pois, tallennettu sijainti poistetaan. Toiminto kytkeytyy pois myös, jos estät Repovahdin ilmoitukset laitteen asetuksista.
+Jos olet alle 30 km:n päässä jostain suosikistasi, ilmoitus tulee vain suosikista, ettei samaa ilmoitusta tule kahdesti. Yli vuorokauden vanhasta sijainnista ei ilmoiteta. Kun siirryt yli 30 km, uusi paikka voi ilmoittaa samana iltana uudelleen. Kun kytket toiminnon pois, ilmoituksia varten tallennettu sijainti poistetaan. Toiminto kytkeytyy pois myös, jos estät Repovahdin ilmoitukset laitteen asetuksista.
 
 **Tarkista suosikit nyt** hakee suosikkien ennusteen ja ajastaa niiden ilmoitukset uudelleen. Lisäksi se lähettää testi-ilmoituksen heti, jos jonkin suosikin tämä yö saavuttaa ilmoitusrajan. Paikasta, jolle ei ole pilvi- tai Kp-ennustetta, testi-ilmoitusta ei lähetetä. Jos ennakkoilmoituksen aika on jo ohi, myös ennakkoilmoitus voi tulla heti.
 
