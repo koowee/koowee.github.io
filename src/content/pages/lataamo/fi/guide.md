@@ -75,16 +75,17 @@ Polestarilla on oma virallinen palvelunsa, Data Portal, josta omistaja voi luoda
 
 1. Kirjaudu osoitteessa [data-portal.polestar.com](https://data-portal.polestar.com) sillä Polestar-tilillä, johon auto on liitetty.
 2. Avaa **Data Portal API → Credential** ja luo uusi avain. Anna sille oikeus akun tietoihin (battery). Muita oikeuksia Lataamo ei tarvitse.
-3. Ota talteen **App client ID** ja **Client secret**. Client secret näytetään vain kerran. Jos se katoaa, luo uusi avain.
-4. Avaa [Polestar-tilisi sivu](https://www.polestar.com/login/account) ja kopioi alareunasta kohdasta **Advanced** tilin tunnus (**Account ID**). Se on eri tunnus kuin App client ID.
-5. Avaa Lataamossa **Asetukset → Auton tiedot → Polestarin tunnukset**, liitä kolme tunnusta ja paina **Tallenna ja tarkista**. Auton varaus tulee näkyviin heti, eikä erillistä kirjautumista ole.
+3. Ota talteen samalta sivulta kolme tunnusta: **App client ID**, **Expected x-client-id header** ja **Client secret**. Client secret näytetään vain kerran. Jos se katoaa, luo uusi avain.
+4. Avaa Lataamossa **Asetukset → Auton tiedot → Polestarin tunnukset**, liitä kolme tunnusta ja paina **Tallenna ja tarkista**. Auton varaus tulee näkyviin heti, eikä erillistä kirjautumista ole.
 
 Tunnukset tallennetaan vain puhelimen avainnippuun, eivätkä ne lähde muualle kuin Polestarille.
 
+Avain vanhenee. Portaalissa päivä lukee kohdassa **Expires on**, esimerkiksi 90 päivän päästä. Luo silloin uusi avain ja vaihda Lataamoon uusi App client ID ja Client secret. Yhden tunnuksen voi vaihtaa napista **Vaihda**, ja muut säilyvät.
+
 Jos jokin ei toimi:
 
-- **Polestar ei hyväksynyt tunnuksia:** tarkista App client ID ja Client secret, tai luo uusi avain.
-- **Polestar ei antanut lupaa auton tietoihin:** tarkista, että avaimella on oikeus akun tietoihin ja että Account ID on oman tilisi tunnus.
+- **Polestar ei hyväksynyt tunnuksia:** tarkista App client ID ja Client secret. Avain on voinut myös vanhentua, ja silloin tarvitset uuden.
+- **Polestar ei antanut lupaa auton tietoihin:** tarkista, että avaimella on oikeus akun tietoihin ja että x-client-id on kopioitu portaalin kohdasta Expected x-client-id header. Se ei ole sähköpostiosoitteesi.
 - **Polestar-tililtä ei löytynyt autoa:** varmista, että auto on liitetty samaan Polestar-tiliin.
 - **Polestar ei ole vielä saanut auton tietoja:** yritä uudelleen, kun autolla on ajettu.
 

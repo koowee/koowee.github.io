@@ -75,16 +75,17 @@ Polestar has its own official service, the Data Portal, where an owner can creat
 
 1. Sign in at [data-portal.polestar.com](https://data-portal.polestar.com) with the Polestar account your car is linked to.
 2. Open **Data Portal API → Credential** and create a new key. Give it the right to battery data. Lataamo needs no other rights.
-3. Keep the **App client ID** and the **Client secret**. The client secret is shown only once. If you lose it, create a new key.
-4. Open [your Polestar account page](https://www.polestar.com/login/account) and copy the **Account ID** under **Advanced** at the bottom. It is not the same as the App client ID.
-5. In Lataamo, open **Asetukset → Auton tiedot → Polestarin tunnukset** (Settings → Car data → Polestar credentials), paste the three values and tap **Tallenna ja tarkista** (Save and check). The car's charge appears at once, and there is no separate sign-in.
+3. Copy three values from the same page: **App client ID**, **Expected x-client-id header** and **Client secret**. The client secret is shown only once. If you lose it, create a new key.
+4. In Lataamo, open **Asetukset → Auton tiedot → Polestarin tunnukset** (Settings → Car data → Polestar credentials), paste the three values and tap **Tallenna ja tarkista** (Save and check). The car's charge appears at once, and there is no separate sign-in.
 
 The credentials are stored only in the phone's keychain and go nowhere but to Polestar.
 
+The key expires. The portal shows the date under **Expires on**, for example 90 days from now. Then create a new key and change the App client ID and Client secret in Lataamo. **Vaihda** (Change) replaces one value, and the others stay.
+
 If something doesn't work:
 
-- **“Polestar ei hyväksynyt tunnuksia” (credentials not accepted):** check the App client ID and the client secret, or create a new key.
-- **“Polestar ei antanut lupaa auton tietoihin” (no permission):** check that the key has the right to battery data and that the Account ID is your own account's.
+- **“Polestar ei hyväksynyt tunnuksia” (credentials not accepted):** check the App client ID and the client secret. The key may also have expired, and then you need a new one.
+- **“Polestar ei antanut lupaa auton tietoihin” (no permission):** check that the key has the right to battery data and that x-client-id was copied from Expected x-client-id header in the portal. It is not your e-mail address.
 - **“Polestar-tililtä ei löytynyt autoa” (no car found):** make sure the car is linked to the same Polestar account.
 - **“Polestar ei ole vielä saanut auton tietoja” (no data yet):** try again after the car has been driven.
 
