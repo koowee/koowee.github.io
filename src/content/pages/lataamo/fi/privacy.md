@@ -1,7 +1,7 @@
 ---
 title: "Lataamon tietosuojaseloste"
 description: "Miten Lataamo käsittelee tietojasi: ei tilejä, ei Lataamon omia palvelimia, ei mainoksia eikä seurantaa."
-lastUpdated: 2026-12-12
+lastUpdated: 2026-12-31
 ---
 ## Lyhyesti
 
@@ -12,6 +12,7 @@ Lataamossa ei ole tilejä eikä omia palvelimia. Se käyttää sijaintiasi iPhon
 - Sijaintisi sovellusta käyttäessäsi, jos annat luvan. Sitä käytetään lähimpien latureiden etsimiseen, ajomatkojen ja reittien laskemiseen ja reitin sääennusteen hakuun.
 - Asetuksesi, kuten käyttämäsi liitintyypit, akun koko, taukotoiveet ja tallentamasi kohteet.
 - Jos kirjaudut Volvoon: omat Volvo-API-avaimesi, kirjautumisen tunnisteet ja auton valmistenumero (VIN) iPhonen avainnippuun sekä auton akun varaus ja toimintamatka.
+- Jos yhdistät Polestarin: Data Portalin avaimesi, tilisi tunnus ja auton valmistenumero (VIN) iPhonen avainnippuun sekä auton akun varaus, toimintamatka ja lataustila.
 - Kopio julkisesta latausdatasta, joka säilytetään iPhonessasi, jotta sovellus toimii myös heikolla yhteydellä.
 
 ## Missä tiedot säilyvät
@@ -26,6 +27,7 @@ Kaikki pysyy iPhonessasi. Widget ja Siri lukevat samoja tietoja puhelimen sisäl
 - **Applen karttapalvelut** (MapKit) laskevat ajomatkat latureille, matkan reitin ja taukopaikkojen kahvilat ja ravintolat sekä hakevat kirjoittamasi paikan tai kartalta valitsemasi paikan osoitteen. Näissä pyynnöissä Applelle lähtevät reitin alku- ja loppupiste, hakusana ja sijainnin lähialue tai kartalta valitun kohdan sijainti. Apple Kartat avautuu myös, kun pyydät reittiohjeet. Niihin sovelletaan Applen tietosuojakäytäntöä.
 - **Google Maps** (vapaaehtoinen): jos valitset asetuksista navigointisovellukseksi Google Mapsin, Navigoi-napit ja Siri avaavat reittiohjeet asemalle Google Mapsissa. Kun napautat reitillä ”Avaa Google Mapsissa”, reitin kohde ja latauspaikat (ja kirjoittamasi lähtöpaikka) avautuvat Google Mapsissa. Lataamo ei lähetä Googlelle mitään muuten. Google Mapsiin sovelletaan Googlen tietosuojakäytäntöä.
 - **Volvo Cars** (vapaaehtoinen): jos kirjaudut Volvo ID:llä, sovellus hakee auton akun tiedot suoraan Volvon rajapinnasta. Kirjautuminen palaa sovellukseen tämän sivuston kautta (koowee.github.io/lataamo/volvo), joka vain ohjaa sen eteenpäin eikä tallenna mitään. Volvon tietosuojakäytäntö koskee Volvo ID:tä ja auton tietoja. Voit kirjautua ulos Lataamon Volvo-asetuksista.
+- **Polestar** (vapaaehtoinen): jos lisäät omat Data Portal -tunnuksesi, sovellus hakee auton akun tiedot suoraan Polestarin rajapinnasta. Lataamo pyytää oikeuden vain akun tietoihin, ei esimerkiksi auton sijaintiin. Polestarin tietosuojakäytäntö koskee Polestar-tiliä ja auton tietoja. Voit poistaa tunnukset Lataamon Polestar-asetuksista.
 
 Sovelluksessa ei ole mainonta-, analytiikka- tai virheraportointipalveluja.
 
@@ -35,6 +37,6 @@ Lataamoa ei ole suunnattu lapsille, eikä se tietoisesti kerää lasten tietoja.
 
 ## Oikeutesi ja yhteystiedot
 
-Koska tietosi pysyvät iPhonessasi, voit muuttaa ja poistaa niitä milloin tahansa. Sovelluksen poistaminen poistaa asetukset ja latausdatan. iOS säilyttää avainnipun tiedot sovelluksen poiston jälkeen, joten auton tunnukset poistetaan napilla ”Poista tunnukset” Lataamon Volvo-asetuksista. Jos asennat Lataamon myöhemmin uudelleen, se poistaa aiemman asennuksen tunnukset ensimmäisellä käynnistyksellä. Sijainnin käyttöoikeuden voit poistaa iPhonen asetuksista. Tietosuojaa koskevat kysymykset: [valkama.app@gmail.com](mailto:valkama.app@gmail.com).
+Koska tietosi pysyvät iPhonessasi, voit muuttaa ja poistaa niitä milloin tahansa. Sovelluksen poistaminen poistaa asetukset ja latausdatan. iOS säilyttää avainnipun tiedot sovelluksen poiston jälkeen, joten auton tunnukset poistetaan napilla ”Poista tunnukset” Lataamon Volvo- tai Polestar-asetuksista. Jos asennat Lataamon myöhemmin uudelleen, se poistaa aiemman asennuksen tunnukset ensimmäisellä käynnistyksellä. Sijainnin käyttöoikeuden voit poistaa iPhonen asetuksista. Tietosuojaa koskevat kysymykset: [valkama.app@gmail.com](mailto:valkama.app@gmail.com).
 
 Jos tämä seloste muuttuu, uusi versio julkaistaan tällä sivulla uudella päivämäärällä.

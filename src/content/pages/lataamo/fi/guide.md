@@ -1,8 +1,8 @@
 ---
-title: "Lataamon ohje: auton yhteys (Volvo)"
-description: "Näin yhdistät Lataamon Volvoosi: omat tunnukset Volvon portaalista ja kirjautuminen sovelluksessa."
+title: "Lataamon ohje: auton yhteys (Volvo ja Polestar)"
+description: "Näin yhdistät Lataamon Volvoosi tai Polestariisi: omat tunnukset valmistajan portaalista ja niiden syöttäminen sovellukseen."
 ---
-Auton yhteys on vapaaehtoinen. Lataamo tukee Volvoa. Valitse auto kohdassa **Asetukset → Auton tiedot**. Kun yhteys on päällä, Lataamo lukee auton akun varauksen ja toimintamatkan suoraan autosta ja arvioi niiden avulla, paljonko akkua on jäljellä laturilla ja perillä. Kaikki muu toimii ilman sitä.
+Auton yhteys on vapaaehtoinen. Lataamo tukee Volvoa ja Polestaria. Vaiheet 1–4 koskevat Volvoa, ja Polestarin ohje on [sivun lopussa](#polestar). Valitse auto kohdassa **Asetukset → Auton tiedot**. Kun yhteys on päällä, Lataamo lukee auton akun varauksen ja toimintamatkan suoraan autosta ja arvioi niiden avulla, paljonko akkua on jäljellä laturilla ja perillä. Kaikki muu toimii ilman sitä.
 
 Volvo ei vielä tarjoa valmista kirjautumista kolmannen osapuolen sovelluksille, joten jokainen käyttäjä tekee itselleen oman maksuttoman kehittäjäsovelluksen Volvon portaalissa. Se vie noin kymmenen minuuttia, ja sen jälkeen tunnukset toimivat vain omalla Volvo ID:lläsi ja omalla autollasi.
 
@@ -64,6 +64,29 @@ Uusi Client Secret korvaa vanhan. Volvo suosittelee ottamaan uuden käyttöön h
 - **Volvo sanoo ”invalid redirect_uri”:** tarkista, että paluuosoite on portaalissa täsmälleen `https://koowee.github.io/lataamo/volvo/`.
 - **Volvo sanoo ”invalid scope”:** tarkista, että molemmat oikeudet on valittu. Jos Volvo ei salli pidempää kirjautumista (`offline_access`), Lataamo kirjautuu ilman sitä, mutta kirjautuminen vanhenee nopeammin. Volvon tunnukset -näkymä kertoo, kuinka kauan kirjautuminen on voimassa.
 - **Lataamo pyytää kirjautumaan Volvoon uudelleen:** Volvo vaatii uuden kirjautumisen ajoittain. Paina oranssia riviä ja kirjaudu uudelleen.
+- **”Auto ilmoitti 2 h sitten”:** aika kertoo, milloin auto viimeksi lähetti tietonsa Volvolle. Pysäköity auto lähettää niitä harvoin, joten aika voi pysyä samana, vaikka haet tiedot uudelleen. Volvon tunnukset -näkymässä näet, milloin Lataamo haki ne.
 - **Auto ei näy:** varmista, että auto on liitetty samaan Volvo ID:hen Volvo Cars -sovelluksessa.
 
 Volvo-yhteyden voi poistaa milloin tahansa: **Asetukset → Auton tiedot → Volvon tunnukset → Kirjaudu ulos**.
+
+## Polestar
+
+Polestarilla on oma virallinen palvelunsa, Data Portal, josta omistaja voi luoda maksuttoman avaimen oman autonsa tietoihin. Volvon tunnukset eivät käy Polestariin. Palvelu koskee EU- ja ETA-alueen autoja: Polestar 2, 3 ja 4.
+
+1. Kirjaudu osoitteessa [data-portal.polestar.com](https://data-portal.polestar.com) sillä Polestar-tilillä, johon auto on liitetty.
+2. Avaa **Data Portal API → Credential** ja luo uusi avain. Anna sille oikeus akun tietoihin (battery). Muita oikeuksia Lataamo ei tarvitse.
+3. Ota talteen samalta sivulta kolme tunnusta: **App client ID**, **Expected x-client-id header** ja **Client secret**. Client secret näytetään vain kerran. Jos se katoaa, luo uusi avain.
+4. Avaa Lataamossa **Asetukset → Auton tiedot → Polestarin tunnukset**, liitä kolme tunnusta ja paina **Tallenna ja tarkista**. Auton varaus tulee näkyviin heti, eikä erillistä kirjautumista ole.
+
+Tunnukset tallennetaan vain puhelimen avainnippuun, eivätkä ne lähde muualle kuin Polestarille.
+
+Avain vanhenee. Portaalissa päivä lukee kohdassa **Expires on**, esimerkiksi 90 päivän päästä. Luo silloin uusi avain ja vaihda Lataamoon uusi App client ID ja Client secret. Yhden tunnuksen voi vaihtaa napista **Vaihda**, ja muut säilyvät.
+
+Jos jokin ei toimi:
+
+- **Polestar ei hyväksynyt tunnuksia:** tarkista App client ID ja Client secret. Avain on voinut myös vanhentua, ja silloin tarvitset uuden.
+- **Polestar ei antanut lupaa auton tietoihin:** tarkista, että avaimella on oikeus akun tietoihin ja että x-client-id on kopioitu portaalin kohdasta Expected x-client-id header. Se ei ole sähköpostiosoitteesi.
+- **Polestar-tililtä ei löytynyt autoa:** varmista, että auto on liitetty samaan Polestar-tiliin.
+- **Polestar ei ole vielä saanut auton tietoja:** yritä uudelleen, kun autolla on ajettu.
+
+Yhteyden voi poistaa milloin tahansa: **Asetukset → Auton tiedot → Polestarin tunnukset → Poista tunnukset**. Itse avaimen voi poistaa Polestarin Data Portalissa.

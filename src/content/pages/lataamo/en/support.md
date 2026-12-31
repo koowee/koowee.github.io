@@ -35,6 +35,12 @@ Type a destination in the map's search, or press and hold the map at the destina
 </details>
 
 <details>
+<summary>How is the charging cost estimate worked out?</summary>
+
+The route details show the energy and price of each charge and the total for the trip. Lataamo works out the energy from the battery size (Asetukset → Auto) and the charge you arrive and leave with. The price is the one the operator reports for the time you arrive, without a membership, and it includes per-minute and start fees. As a registered customer you may pay less. If a charger's price isn't in the open data, the total says “vähintään” (at least). Electricity charged at home or at a waypoint isn't included. A station's details show the same kind of estimate for one charge there.
+</details>
+
+<details>
 <summary>Can I open the route in Google Maps?</summary>
 
 Yes. Once the route is worked out, tap “Open in Google Maps” in the route details. Google Maps gets the destination and the suggested charging stops as waypoints in the same order (up to nine), and navigation also works in CarPlay. If you start from your current location, Google Maps starts from where the phone is at that moment. To have the chargers' Navigate button and Siri open Google Maps too, choose Google Maps as the navigation app in the settings.
@@ -43,7 +49,7 @@ Yes. Once the route is worked out, tap “Open in Google Maps” in the route de
 <details>
 <summary>Where does the battery level come from?</summary>
 
-If you sign in to Volvo, Lataamo reads the level and range from the car. Otherwise you enter the starting charge in the route details, and Lataamo estimates the use from the car model you pick (Asetukset → Auto). For the ready-made car models, the battery size and charging power are the figures the makers publish, and the range is an estimate: 75 % of the WLTP figure. When the winter estimate (Talviarvio) is set to “Sään mukaan” (by the weather), Lataamo reduces the range by 1 % for every degree the route's forecast is below +15 °C, at most 40 %. The temperature is the mean of the forecast at the start, the midpoint and the destination, each for the time you are there, and the forecast comes from the Finnish Meteorological Institute. If the forecast cannot be read, Lataamo reduces the range by 20 % from October to April, unless you have changed the percent. The setting is in Asetukset → Auto → Talviarvio. You can change the figures and the winter estimate yourself. The sign-in needs your own developer credentials from the maker and is an optional extra. The [guide](/lataamo/guide/) explains how to get them. Remove them with “Poista tunnukset” (Remove credentials) in the car's settings.
+If you connect a Volvo or Polestar, Lataamo reads the level and range from the car. Otherwise you enter the starting charge in the route details, and Lataamo estimates the use from the car model you pick (Asetukset → Auto). For the ready-made car models, the battery size and charging power are the figures the makers publish, and the range is an estimate: 75 % of the WLTP figure. When the winter estimate (Talviarvio) is set to “Sään mukaan” (by the weather), Lataamo reduces the range by 1 % for every degree the route's forecast is below +15 °C, at most 40 %. The temperature is the mean of the forecast at the start, the midpoint and the destination, each for the time you are there, and the forecast comes from the Finnish Meteorological Institute. If the forecast cannot be read, Lataamo reduces the range by 20 % from October to April, unless you have changed the percent. The setting is in Asetukset → Auto → Talviarvio. You can change the figures and the winter estimate yourself. The connection needs your own credentials from the maker and is an optional extra. The [guide](/lataamo/guide/) explains how to get them. Remove them with “Poista tunnukset” (Remove credentials) in the car's settings.
 </details>
 
 <details>
@@ -61,7 +67,7 @@ iOS decides when widgets refresh, usually about every 15 minutes. Tap the round 
 <details>
 <summary>Do I need an account?</summary>
 
-No. Lataamo has no accounts. The only sign-in is the optional Volvo ID for the car's battery data.
+No. Lataamo has no accounts. For the car's battery data you can, if you like, sign in with Volvo ID or add your own Polestar credentials.
 </details>
 
 <details>

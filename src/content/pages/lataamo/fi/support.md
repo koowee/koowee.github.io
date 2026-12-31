@@ -35,6 +35,12 @@ Anna kohde kartan hakuun tai paina karttaa pitkään kohteen kohdalla ja valitse
 </details>
 
 <details>
+<summary>Miten latausten hinta-arvio lasketaan?</summary>
+
+Reitin tiedoissa näkyy jokaisen latauksen energia ja hinta sekä matkan latausten yhteishinta. Lataamo laskee ladattavan energian akun koosta (Asetukset → Auto) ja siitä, millä varauksella saavut laturille ja lähdet siitä. Hinta on operaattorin ilmoittama saapumishetken hinta ilman rekisteröitymistä, ja minuutti- ja aloitusmaksut ovat mukana. Rekisteröityneenä voit maksaa vähemmän. Jos jonkin laturin hintaa ei ole avoimessa datassa, summan kohdalla lukee ”vähintään”. Kotona tai välipisteellä ladattu sähkö ei ole mukana. Aseman tiedoissa näet samalla tavalla arvion, paljonko lataus siinä maksaisi.
+</details>
+
+<details>
 <summary>Voiko reitin avata Google Mapsissa?</summary>
 
 Voi. Kun reitti on laskettu, napauta reitin tiedoissa ”Avaa Google Mapsissa”. Google Maps saa kohteen ja ehdotetut latauspaikat välietappeina samassa järjestyksessä (enintään yhdeksän), ja navigointi toimii myös CarPlayssä. Jos lähdet nykyisestä sijainnista, Google Maps aloittaa puhelimen sen hetken sijainnista. Jos haluat myös asemien Navigoi-napin ja Sirin avaavan Google Mapsin, valitse Asetuksista Navigointisovellus: Google Maps.
@@ -43,7 +49,7 @@ Voi. Kun reitti on laskettu, napauta reitin tiedoissa ”Avaa Google Mapsissa”
 <details>
 <summary>Mistä akun varaus tulee?</summary>
 
-Jos kirjaudut Volvoon, Lataamo lukee varauksen ja toimintamatkan autosta. Muuten annat lähtövarauksen itse reitin tiedoissa, ja Lataamo arvioi kulutuksen valitsemasi automallin (Asetukset → Auto) mukaan. Valmiiden automallien akun koko ja latausteho ovat valmistajien ilmoittamia lukuja, ja toimintamatka on arvio: 75 % WLTP-lukemasta. Kun Talviarvio on Sään mukaan, Lataamo vähentää toimintamatkasta 1 % jokaista astetta kohti, jonka reitin sääennuste on alle +15 °C, enintään 40 %. Lämpötila on lähtöpaikan, reitin puolivälin ja määränpään ennusteiden keskiarvo niiltä hetkiltä, kun olet kussakin kohdassa, ja ennuste tulee Ilmatieteen laitokselta. Jos ennustetta ei saada, Lataamo vähentää loka–huhtikuussa toimintamatkasta 20 %, ellet ole muuttanut prosenttia. Asetus on kohdassa Asetukset → Auto → Talviarvio. Voit muuttaa lukuja ja talviarviota itse. Kirjautuminen vaatii omat valmistajan kehittäjätunnukset, ja se on vapaaehtoinen lisäominaisuus. Tunnusten hankkiminen on neuvottu [ohjeessa](/fi/lataamo/guide/). Tunnukset poistetaan auton asetusten napilla ”Poista tunnukset”.
+Jos yhdistät Volvon tai Polestarin, Lataamo lukee varauksen ja toimintamatkan autosta. Muuten annat lähtövarauksen itse reitin tiedoissa, ja Lataamo arvioi kulutuksen valitsemasi automallin (Asetukset → Auto) mukaan. Valmiiden automallien akun koko ja latausteho ovat valmistajien ilmoittamia lukuja, ja toimintamatka on arvio: 75 % WLTP-lukemasta. Kun Talviarvio on Sään mukaan, Lataamo vähentää toimintamatkasta 1 % jokaista astetta kohti, jonka reitin sääennuste on alle +15 °C, enintään 40 %. Lämpötila on lähtöpaikan, reitin puolivälin ja määränpään ennusteiden keskiarvo niiltä hetkiltä, kun olet kussakin kohdassa, ja ennuste tulee Ilmatieteen laitokselta. Jos ennustetta ei saada, Lataamo vähentää loka–huhtikuussa toimintamatkasta 20 %, ellet ole muuttanut prosenttia. Asetus on kohdassa Asetukset → Auto → Talviarvio. Voit muuttaa lukuja ja talviarviota itse. Yhteys vaatii omat tunnukset auton valmistajalta, ja se on vapaaehtoinen lisäominaisuus. Tunnusten hankkiminen on neuvottu [ohjeessa](/fi/lataamo/guide/). Tunnukset poistetaan auton asetusten napilla ”Poista tunnukset”.
 </details>
 
 <details>
@@ -61,7 +67,7 @@ iOS päättää, milloin widget päivittyy, yleensä noin vartin välein. Widget
 <details>
 <summary>Tarvitsenko tilin?</summary>
 
-Et. Lataamossa ei ole tilejä. Ainoa kirjautuminen on vapaaehtoinen Volvo ID auton akkutietoja varten.
+Et. Lataamossa ei ole tilejä. Auton akkutietoja varten voit halutessasi kirjautua Volvo ID:llä tai lisätä omat Polestar-tunnuksesi.
 </details>
 
 <details>
