@@ -1,7 +1,7 @@
 ---
 title: "Lataamo privacy policy"
 description: "How Lataamo handles your data: no accounts, no Lataamo servers, no ads and no tracking."
-lastUpdated: 2026-12-12
+lastUpdated: 2026-12-31
 ---
 ## Summary
 

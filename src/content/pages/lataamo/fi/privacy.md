@@ -1,7 +1,7 @@
 ---
 title: "Lataamon tietosuojaseloste"
 description: "Miten Lataamo käsittelee tietojasi: ei tilejä, ei Lataamon omia palvelimia, ei mainoksia eikä seurantaa."
-lastUpdated: 2026-12-12
+lastUpdated: 2026-12-31
 ---
 ## Lyhyesti
 
