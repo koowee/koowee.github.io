@@ -11,7 +11,7 @@ Lataamo has no accounts and no servers of its own. It uses your location on your
 
 - Your location, while you use the app, if you allow it. It is used to find the nearest chargers, to work out driving distances and routes, and to read the weather forecast for a route.
 - Your settings, such as the connector types you use, the battery size, your break preferences and your saved destinations.
-- If you sign in to Volvo: your own Volvo API keys, the sign-in tokens and your car's vehicle identification number (VIN), kept in the iPhone's keychain, and your car's battery level and range.
+- If you sign in to Volvo: your own Volvo credentials, the sign-in tokens and your car's vehicle identification number (VIN), kept in the iPhone's keychain, and your car's battery level and range.
 - If you connect a Polestar: your Data Portal key, your account ID and your car's vehicle identification number (VIN), kept in the iPhone's keychain, and your car's battery level, range and charging state.
 - A copy of the public charger data, kept on your iPhone so the app also works with a weak connection.
 
