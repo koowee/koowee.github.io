@@ -149,7 +149,7 @@ This needs the location permission **Always**. iOS then wakes the app after you 
 
 While you stay put, the forecast updates when a Repovahti widget updates (about every half hour), in iOS background refresh or when you open the app. Add a Repovahti widget to your Home or Lock Screen so the alerts follow the evening's forecast.
 
-Within 30 km of one of your favourites, the alert comes only for the favourite, so you don't get the same alert twice. A location more than a day old gets no alerts. When you move more than 30 km, the new place may alert again the same evening. Turning the setting off deletes the location saved for the alerts. The setting also turns off if you block Repovahti's notifications in the device's settings.
+Within 30 km of one of your favourites, the alert comes only for the favourite, so you don't get the same alert twice. If you stay put and don't open the app, the alerts go on for up to a week with the permission Always, otherwise for a day. When you move more than 30 km, the new place may alert again the same evening. Turning the setting off deletes the location saved for the alerts. The setting also turns off if you block Repovahti's notifications in the device's settings.
 
 **Check favourites now** fetches the favourites' forecast and schedules their notifications again. It also sends a test notification right away if a favourite's night reaches the alert threshold. No test notification is sent for a place without a cloud or Kp forecast. If the advance alert time has already passed, the advance alert may also arrive right away.
 

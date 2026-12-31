@@ -149,7 +149,7 @@ Toiminto vaatii sijaintiluvan **Aina**. Silloin iOS herättää sovelluksen, kun
 
 Kun olet paikallaan, ennuste päivittyy Repovahdin widgetin päivittyessä (noin puolen tunnin välein), iOS:n taustapäivityksessä tai kun avaat sovelluksen. Lisää koti- tai lukitusnäytölle jokin Repovahti-widget, niin ilmoitukset seuraavat illan ennustetta.
 
-Jos olet alle 30 km:n päässä jostain suosikistasi, ilmoitus tulee vain suosikista, ettei samaa ilmoitusta tule kahdesti. Yli vuorokauden vanhasta sijainnista ei ilmoiteta. Kun siirryt yli 30 km, uusi paikka voi ilmoittaa samana iltana uudelleen. Kun kytket toiminnon pois, ilmoituksia varten tallennettu sijainti poistetaan. Toiminto kytkeytyy pois myös, jos estät Repovahdin ilmoitukset laitteen asetuksista.
+Jos olet alle 30 km:n päässä jostain suosikistasi, ilmoitus tulee vain suosikista, ettei samaa ilmoitusta tule kahdesti. Jos pysyt paikallasi etkä avaa sovellusta, ilmoitukset jatkuvat luvalla Aina enintään viikon, muuten vuorokauden. Kun siirryt yli 30 km, uusi paikka voi ilmoittaa samana iltana uudelleen. Kun kytket toiminnon pois, ilmoituksia varten tallennettu sijainti poistetaan. Toiminto kytkeytyy pois myös, jos estät Repovahdin ilmoitukset laitteen asetuksista.
 
 **Tarkista suosikit nyt** hakee suosikkien ennusteen ja ajastaa niiden ilmoitukset uudelleen. Lisäksi se lähettää testi-ilmoituksen heti, jos jonkin suosikin tämä yö saavuttaa ilmoitusrajan. Paikasta, jolle ei ole pilvi- tai Kp-ennustetta, testi-ilmoitusta ei lähetetä. Jos ennakkoilmoituksen aika on jo ohi, myös ennakkoilmoitus voi tulla heti.
 
