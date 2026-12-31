@@ -71,6 +71,12 @@ Et. Lataamossa ei ole tilejä. Auton akkutietoja varten voit halutessasi kirjaut
 </details>
 
 <details>
+<summary>Miten vaihdan kielen?</summary>
+
+Lataamo on suomeksi ja englanniksi, ja se seuraa puhelimen kieltä. Muilla kielillä sovellus on englanniksi. Pelkän Lataamon kielen voi valita puhelimen kohdasta Asetukset → Apit → Lataamo → Kieli. Valinta näkyy, kun molemmat kielet ovat puhelimen kielilistalla.
+</details>
+
+<details>
 <summary>Miten saan yhteyden?</summary>
 
 Lähetä sähköpostia alla olevaan osoitteeseen. Kerro mielellään laitteesi ja järjestelmäversiosi, jos jokin ei toimi.

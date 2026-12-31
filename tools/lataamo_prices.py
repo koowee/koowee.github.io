@@ -23,6 +23,10 @@ PATTERNS = {
 MEMBER = {
     "Faast": "Rekisteröityneenä Virta-sovelluksessa ja Motonetin kanta-asiakkaana {member_dc} €/kWh (AC {member_ac} €/kWh).",
 }
+# The same for the app in English (koowee/Apps#1550), with a decimal point.
+MEMBER_EN = {
+    "Faast": "€{member_dc}/kWh (AC €{member_ac}/kWh) for registered customers in the Virta app and for Motonet's loyalty customers.",
+}
 
 
 class Unreadable(Exception):
@@ -69,6 +73,7 @@ def updated(entry: dict, found: dict, today: str):
             new[key] = found[key]
     if name in MEMBER:
         new["member"] = MEMBER[name].format(**{k: fi(v) for k, v in found.items()})
+        new["memberEn"] = MEMBER_EN[name].format(**{k: f"{v:.2f}" for k, v in found.items()})
     if new == entry:
         return None
     new["checked"] = today
