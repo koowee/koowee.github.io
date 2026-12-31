@@ -2,7 +2,7 @@
 title: "Lataamo guide: car connection (Volvo and Polestar)"
 description: "How to connect Lataamo to your Volvo or Polestar: your own credentials from the maker's portal and entering them in the app."
 ---
-The car connection is optional. Lataamo supports Volvo and Polestar. Steps 1–4 are for Volvo, and the Polestar guide is [at the end of the page](#polestar). Choose the car in **Asetukset → Auton tiedot** (Settings → Car data). When it is on, Lataamo reads your car's battery level and range straight from the car and uses them to estimate how much charge you'll have at a charger and at your destination. Everything else works without it.
+The car connection is optional. Lataamo supports Volvo and Polestar. Steps 1–4 are for Volvo, and the Polestar guide is [at the end of the page](#polestar). Choose the car in **Settings → Car data**. When it is on, Lataamo reads your car's battery level and range straight from the car and uses them to estimate how much charge you'll have at a charger and at your destination. Everything else works without it.
 
 Volvo doesn't yet offer a ready-made sign-in for third-party apps, so each user creates their own free developer app in Volvo's portal. It takes about ten minutes, and the keys then work only with your own Volvo ID and your own car.
 
@@ -40,10 +40,10 @@ Apps made before 2026, whose Client ID starts with `dc-`, work until 31 January 
 
 ## 4. Enter the keys in Lataamo
 
-1. In Lataamo, open **Asetukset → Auton tiedot** (Settings → Car data), choose **Volvo** and open **Volvon tunnukset** (Volvo credentials).
-2. Paste the **VCC API key**, **Client ID** and **Client Secret** and tap **Tallenna** (Save).
-3. Tap **Kirjaudu Volvoon** (Sign in to Volvo). Volvo's sign-in page opens. Sign in and accept the permissions.
-4. The app returns to Lataamo, and the top of the Lähellä (Nearby) screen shows the car's charge and range.
+1. In Lataamo, open **Settings → Car data**, choose **Volvo** and open **Volvo keys**.
+2. Paste the **VCC API key**, **Client ID** and **Client Secret** and tap **Save**.
+3. Tap **Sign in to Volvo**. Volvo's sign-in page opens. Sign in and accept the permissions.
+4. The app returns to Lataamo, and the top of the Nearby screen shows the car's charge and range.
 
 The keys and the sign-in are stored only in the phone's keychain. They go nowhere but to Volvo.
 
@@ -54,20 +54,20 @@ You need the keys again when you change phones, reinstall Lataamo or have remove
 1. Sign in at [developer.volvocars.com](https://developer.volvocars.com), click your name and open your app with its arrow on the **Your API applications** page.
 2. The **VCC API key** can always be seen: tap the eye icon under **VCC API key - Primary**, or copy the key with the icon next to it.
 3. **Client ID and Client Secret:** open **Application Client Details** (your app's name comes before it) and tap **Generate new client secret**. A window called **Your client credentials** opens with the Client ID and a new Client Secret. Copy both before you close the window.
-4. Paste the values in Lataamo under **Volvon tunnukset** (Volvo credentials), tap **Tallenna** (Save) and, if asked, sign in again with **Kirjaudu Volvoon** (Sign in to Volvo).
+4. Paste the values in Lataamo under **Volvo keys**, tap **Save** and, if asked, sign in again with **Sign in to Volvo**.
 
 The new Client Secret replaces the old one. Volvo recommends switching to the new one right away, so the old one may stop working. If you use the same Volvo app somewhere else, update the new Client Secret there too.
 
 ## If something doesn't work
 
-- **You're left on a koowee.github.io page after signing in:** tap **Palaa Lataamoon** (Back to Lataamo) on that page.
+- **You're left on a koowee.github.io page after signing in:** tap **Back to Lataamo** on that page.
 - **Volvo says “invalid redirect_uri”:** check that the redirect address in the portal is exactly `https://koowee.github.io/lataamo/volvo/`.
-- **Volvo says “invalid scope”:** check that both scopes are selected. If Volvo doesn't allow `offline_access`, Lataamo signs in without it, but the sign-in expires sooner. The Volvo credentials screen shows how long it lasts.
+- **Volvo says “invalid scope”:** check that both scopes are selected. If Volvo doesn't allow `offline_access`, Lataamo signs in without it, but the sign-in expires sooner. The Volvo keys screen shows how long it lasts.
 - **Lataamo asks you to sign in to Volvo again:** Volvo asks for a new sign-in from time to time. Tap the orange row and sign in again.
-- **“Auto ilmoitti 2 h sitten” (car reported 2 h ago):** this is when the car last sent its data to Volvo. A parked car sends rarely, so the time may stay the same even after you fetch the data again. The Volvo credentials screen shows when Lataamo last fetched it.
+- **“Car reported 2 h ago”:** this is when the car last sent its data to Volvo. A parked car sends rarely, so the time may stay the same even after you fetch the data again. The Volvo keys screen shows when Lataamo last fetched it.
 - **The car doesn't show:** make sure the car is linked to the same Volvo ID in the Volvo Cars app.
 
-You can remove the Volvo connection at any time: **Auton tiedot → Volvon tunnukset → Kirjaudu ulos** (Sign out).
+You can remove the Volvo connection at any time: **Car data → Volvo keys → Sign out**.
 
 ## Polestar
 
@@ -76,17 +76,17 @@ Polestar has its own official service, the Data Portal, where an owner can creat
 1. Sign in at [data-portal.polestar.com](https://data-portal.polestar.com) with the Polestar account your car is linked to.
 2. Open **Data Portal API → Credential** and create a new key. Give it the right to battery data. Lataamo needs no other rights.
 3. Copy three values from the same page: **App client ID**, **Expected x-client-id header** and **Client secret**. The client secret is shown only once. If you lose it, create a new key.
-4. In Lataamo, open **Asetukset → Auton tiedot → Polestarin tunnukset** (Settings → Car data → Polestar credentials), paste the three values and tap **Tallenna ja tarkista** (Save and check). The car's charge appears at once, and there is no separate sign-in.
+4. In Lataamo, open **Settings → Car data → Polestar keys**, paste the three values and tap **Save and check**. The car's charge appears at once, and there is no separate sign-in.
 
 The credentials are stored only in the phone's keychain and go nowhere but to Polestar.
 
-The key expires. The portal shows the date under **Expires on**, for example 90 days from now. Then create a new key and change the App client ID and Client secret in Lataamo. **Vaihda** (Change) replaces one value, and the others stay.
+The key expires. The portal shows the date under **Expires on**, for example 90 days from now. Then create a new key and change the App client ID and Client secret in Lataamo. **Change** replaces one value, and the others stay.
 
 If something doesn't work:
 
-- **“Polestar ei hyväksynyt tunnuksia” (credentials not accepted):** check the App client ID and the client secret. The key may also have expired, and then you need a new one.
-- **“Polestar ei antanut lupaa auton tietoihin” (no permission):** check that the key has the right to battery data and that x-client-id was copied from Expected x-client-id header in the portal. It is not your e-mail address.
-- **“Polestar-tililtä ei löytynyt autoa” (no car found):** make sure the car is linked to the same Polestar account.
-- **“Polestar ei ole vielä saanut auton tietoja” (no data yet):** try again after the car has been driven.
+- **“Polestar did not accept the keys”:** check the App client ID and the client secret. The key may also have expired, and then you need a new one.
+- **“Polestar did not give access to the car’s data”:** check that the key has the right to battery data and that x-client-id was copied from Expected x-client-id header in the portal. It is not your e-mail address.
+- **“No car found on the Polestar account”:** make sure the car is linked to the same Polestar account.
+- **“Polestar has no data from the car yet”:** try again after the car has been driven.
 
-You can remove the connection at any time: **Auton tiedot → Polestarin tunnukset → Poista tunnukset** (Remove credentials). The key itself can be deleted in Polestar's Data Portal.
+You can remove the connection at any time: **Car data → Polestar keys → Remove keys**. The key itself can be deleted in Polestar's Data Portal.

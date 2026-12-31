@@ -31,6 +31,8 @@ class UpdateTests(unittest.TestCase):
         self.assertEqual(new["checked"], "2027-01-04")
         self.assertEqual(new["member"],
                          "Rekisteröityneenä Virta-sovelluksessa ja Motonetin kanta-asiakkaana 0,35 €/kWh (AC 0,15 €/kWh).")
+        self.assertEqual(new["memberEn"],
+                         "€0.35/kWh (AC €0.15/kWh) for registered customers in the Virta app and for Motonet's loyalty customers.")
         self.assertEqual(entry["dc"], 0.39, "the input stays as it was")
 
     def test_check_all_reports_unreadable_and_keeps_entry(self):
@@ -54,6 +56,10 @@ class UpdateTests(unittest.TestCase):
             raise OSError("timed out")
         result = lp.check_all(copy.deepcopy(FILE), fetch=boom, today="2027-01-04")
         self.assertIn("timed out", result.problems[0])
+
+    def test_every_member_sentence_is_also_in_english(self):
+        for e in FILE["operators"]:
+            self.assertEqual("member" in e, "memberEn" in e, e["names"][0])
 
     def test_file_shape(self):
         self.assertEqual(FILE["version"], 1)

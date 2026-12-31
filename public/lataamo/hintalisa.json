@@ -6,18 +6,21 @@
       "dc": 0.39,
       "ac": 0.20,
       "member": "Rekisteröityneenä Virta-sovelluksessa ja Motonetin kanta-asiakkaana 0,33 €/kWh (AC 0,15 €/kWh).",
+      "memberEn": "€0.33/kWh (AC €0.15/kWh) for registered customers in the Virta app and for Motonet's loyalty customers.",
       "source": "https://faast.fi/latauksen-hinta",
       "checked": "2026-12-12"
     },
     {
       "names": ["K Auto Oy"],
       "member": "K-Lataus-sovelluksessa rekisteröityneenä 0,35 €/kWh päivällä ja 0,30 €/kWh yöllä.",
+      "memberEn": "€0.35/kWh by day and €0.30/kWh by night for registered customers in the K-Lataus app.",
       "source": "https://www.k-lataus.fi/",
       "checked": "2026-12-06"
     },
     {
       "names": ["Aimo Charge"],
       "member": "Hinta vaihtelee kohteittain ja näkyy Aimo-sovelluksessa.",
+      "memberEn": "The price varies by site and is shown in the Aimo app.",
       "source": "https://www.aimopark.fi/en/aimo-charge/",
       "checked": "2026-12-12"
     }
