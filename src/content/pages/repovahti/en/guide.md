@@ -139,7 +139,13 @@ Notifications are sent only for places that the Finnish Meteorological Institute
 
 The aurora often strengthens suddenly after the solar wind has blown hard for a while with Bz pointing south. When that happens and a favourite's estimate reaches the alert threshold at that strength, you get the alert **The aurora may strengthen**. It tells about the conditions for about an hour ahead and doesn't promise aurora. All the favourites are in the same alert.
 
-At most two alerts come in a night, at least three hours apart. Most strengthenings come without an alert, because not all of them can be seen in the solar wind in advance. The solar wind is followed in the background only when iOS refreshes a Repovahti widget or the app, so add a widget to the Home Screen or Lock Screen. You can turn the alert off in **Settings → Alert when the aurora may strengthen**.
+At most two of these alerts come in a night, at least three hours apart. Not all strengthenings can be seen in the solar wind in advance.
+
+### Alert from a measured disturbance
+
+When the magnetometer nearest to a place measures high activity (an R-index above the station's upper limit) and the place's estimate reaches the alert threshold, you get the alert **Aurora may be visible now**. It tells about a measurement, not a forecast, and gives the time of the measurement. The same place gets the alert at most twice a night, at least three hours apart. In northernmost Lapland it may come on most clear nights.
+
+The solar wind and the measurements are followed in the background only when iOS refreshes a Repovahti widget or the app, about every half hour. An alert may therefore come late, and a short burst may be missed. Add a widget to the Home Screen or Lock Screen. You can turn both alerts off in **Settings → Alert when the aurora may strengthen**.
 
 ### Current location
 
