@@ -17,9 +17,9 @@ Lataamo shows every charger that its operator has reported to the open data. Not
 </details>
 
 <details>
-<summary>How up to date is “free”?</summary>
+<summary>How up to date is “available”?</summary>
 
-Lataamo fetches the charger statuses when you open the app or pull the list down, and about once a minute on the Map tab. Many operators only report a change, so an old timestamp often just means nothing has changed. If a free charger's status is older than half an hour, the app says so.
+Lataamo fetches the charger statuses when you open the app or pull the list down, and about once a minute on the Map tab. Many operators only report a change, so an old timestamp often just means nothing has changed. If an available charger's status is older than half an hour, the app says so.
 </details>
 
 <details>
@@ -55,13 +55,13 @@ If you connect a Volvo or Polestar, Lataamo reads the level and range from the c
 <details>
 <summary>How do I ask Siri?</summary>
 
-Say “Nearest free charger in Lataamo” and Siri tells you the nearest free charger by road. For a group of favourites, say “Check my group in Lataamo”; Siri asks “Which group?” and you answer with the group's name. To look up a station, say “Find a station in Lataamo”. If Siri's language is Finnish, say “Lähin vapaa laturi Lataamo”, “Lataamo onko vapaata” or “Etsi asema Lataamo”.
+Say “Nearest available charger in Lataamo” and Siri tells you the nearest available charger by road. For a group of favourites, say “Check my group in Lataamo”; Siri asks “Which group?” and you answer with the group's name. To look up a station, say “Find a station in Lataamo”. If Siri's language is Finnish, say “Lähin vapaa laturi Lataamo”, “Lataamo onko vapaata” or “Etsi asema Lataamo”.
 </details>
 
 <details>
 <summary>Why doesn't the widget update right away?</summary>
 
-iOS decides when widgets refresh, usually about every 15 minutes. Tap the round button in the widget's top corner to get the chargers' status right away. The widget shows how old its data is, and an orange count means the charger's own “free” report is old. When it can't get a location of its own, it uses the one the app last used, for up to a week.
+iOS decides when widgets refresh, usually about every 15 minutes. Tap the round button in the widget's top corner to get the chargers' status right away. The widget shows how old its data is, and an orange count means the charger's own “available” report is old. When it can't get a location of its own, it uses the one the app last used, for up to a week.
 </details>
 
 <details>
