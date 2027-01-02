@@ -139,7 +139,13 @@ Ilmoituksia tulee vain paikoista, jotka Ilmatieteen laitoksen pilviennuste katta
 
 Revontulet voimistuvat usein äkillisesti, kun aurinkotuuli on puhaltanut jonkin aikaa voimakkaasti ja Bz on ollut etelään. Kun näin on ja suosikkisi arvio saavuttaa ilmoitusrajan sillä voimakkuudella, saat ilmoituksen **Revontulet voivat voimistua**. Se kertoo olosuhteista noin tunniksi eteenpäin eikä lupaa revontulia. Kaikki suosikit ovat samassa ilmoituksessa.
 
-Varoituksia tulee enintään kaksi yössä ja vähintään kolmen tunnin välein. Useimmat voimistumiset tulevat ilman varoitusta, koska kaikkia ei voi nähdä aurinkotuulesta etukäteen. Aurinkotuulta voi seurata taustalla vain, kun iOS päivittää Repovahdin widgetin tai sovelluksen, joten lisää widget koti- tai lukitusnäytölle. Varoituksen saa pois kohdassa **Asetukset → Varoita voimistuvista revontulista**.
+Näitä varoituksia tulee enintään kaksi yössä ja vähintään kolmen tunnin välein. Kaikkia voimistumisia ei voi nähdä aurinkotuulesta etukäteen.
+
+### Ilmoitus mitatusta häiriöstä
+
+Kun paikan lähin magnetometri mittaa suurta aktiivisuutta (R-luku yli aseman ylärajan) ja paikan arvio saavuttaa ilmoitusrajan, saat ilmoituksen **Revontulia voi näkyä nyt**. Se kertoo mittauksesta, ei ennusteesta, ja mainitsee mittauksen kellonajan. Samasta paikasta ilmoitus tulee enintään kaksi kertaa yössä ja vähintään kolmen tunnin välein. Pohjoisimmassa Lapissa se voi tulla useimpina selkeinä öinä.
+
+Aurinkotuulta ja mittauksia voi seurata taustalla vain, kun iOS päivittää Repovahdin widgetin tai sovelluksen, noin puolen tunnin välein. Ilmoitus voi siksi tulla myöhässä, ja lyhyt voimistuminen voi jäädä väliin. Lisää widget koti- tai lukitusnäytölle. Molemmat ilmoitukset saa pois kohdassa **Asetukset → Varoita voimistuvista revontulista**.
 
 ### Nykyinen sijainti
 
